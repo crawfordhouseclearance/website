@@ -1,4 +1,5 @@
 import { capturePostHog } from "../analytics/posthog"
+import { PhoneIcon } from "./ContactIcons"
 
 export default function Hero() {
   return (
@@ -21,21 +22,31 @@ export default function Hero() {
         className="relative w-full max-w-md mx-auto md:mx-0 md:ml-12 lg:ml-20 md:max-w-xl text-center md:text-left antialiased"
       >
 
-        <h1 className="text-xl sm:text-4xl md:text-5xl font-medium tracking-tight text-white max-md:leading-[1.06] md:leading-tight drop-shadow-sm">
-          Probate, Domestic & Commercial Clearances
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-white max-md:leading-[1.1] md:leading-tight drop-shadow-sm">
+          Probate & House Clearance
         </h1>
 
-        <p className="mt-2 md:mt-5 text-text-main text-sm md:text-lg max-md:leading-[1.35] md:leading-relaxed drop-shadow-sm">
-          Across Falkirk, Stirling and Central Scotland, with clear pricing agreed upfront.
+        <p className="mt-3 md:mt-5 text-text-main text-base md:text-lg max-md:leading-[1.4] md:leading-relaxed drop-shadow-sm">
+          Respectful clearances for families, executors and solicitors, plus full
+          and partial house clearances across Falkirk, Stirling, Cumbernauld and
+          the outskirts of Glasgow.
         </p>
 
-        <div className="mt-2.5 md:mt-7 flex justify-center md:justify-start">
+        <div className="mt-4 md:mt-7 flex flex-wrap justify-center gap-3 md:justify-start">
           <a
             href="#contact"
             onClick={() => capturePostHog("quote_cta_clicked", { source: "hero" })}
             className="inline-block bg-cta text-brand-deep px-5 py-2 md:px-6 md:py-3 rounded-lg font-medium text-sm md:text-base shadow-xl shadow-black/50 ring-2 ring-white/35 hover:bg-cta-hover hover:shadow-2xl hover:shadow-black/60 hover:ring-white/50 transition-[background-color,box-shadow,ring-color,ring-opacity] duration-200"
           >
             Get a Quote
+          </a>
+          <a
+            href="tel:07459420152"
+            onClick={() => capturePostHog("phone_clicked", { source: "hero" })}
+            className="inline-flex items-center gap-2 rounded-lg border border-white/40 bg-black/30 px-5 py-2 md:px-6 md:py-3 text-sm md:text-base font-medium text-white backdrop-blur-sm transition-colors hover:border-white/70 hover:bg-black/40"
+          >
+            <PhoneIcon className="h-4 w-4" />
+            Call 07459 420152
           </a>
         </div>
 

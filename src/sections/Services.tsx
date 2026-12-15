@@ -1,84 +1,135 @@
+const probateIncludes = [
+  "Working with you directly or through your solicitor",
+  "Fitted around viewings, handover and sale dates",
+  "Usable items separated for donation or resale",
+] as const
+
 export default function Services() {
   return (
-    <section className="section-surface section-divider py-24">
+    <section className="section-surface section-divider py-20 md:py-24">
 
-      <div className="max-w-6xl mx-auto px-6 text-center">
+      <div className="max-w-6xl mx-auto px-6">
 
-        <h2 className="text-2xl font-semibold text-white">
-          House Clearance Services
-        </h2>
+        <div className="text-center">
 
-        <p className="text-stone-400 mt-4 mb-16">
-          Fully insured clearances across{" "}
-          <a
-            href="/house-clearance-falkirk"
-            className="text-stone-200 underline underline-offset-4 hover:text-white"
-          >
-            Falkirk
-          </a>
-          , Stirling, Larbert, Grangemouth and Central Scotland.
-        </p>
+          <h2 className="text-3xl font-semibold text-white">
+            How We Can Help
+          </h2>
 
-        <div className="grid md:grid-cols-3 gap-10">
-
-          <a
-            href="/probate-house-clearance"
-            className="card-surface p-8 shadow-lg transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl block"
-          >
-            <h3 className="text-lg font-semibold text-white mb-4">
-              Probate House Clearance
-            </h3>
-
-            <p className="text-stone-400 text-sm leading-relaxed">
-              Probate clearances handled with care, working with families,
-              solicitors and estate agents where needed.
-            </p>
-
-            <span className="mt-5 inline-block text-sm font-medium text-stone-200">
-              View probate clearance details →
-            </span>
-
-          </a>
-
-          <a
-            href="/house-clearance"
-            className="card-surface p-8 shadow-lg transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl block"
-          >
-            <h3 className="text-lg font-semibold text-white mb-4">
-              Domestic House Clearance
-            </h3>
-
-            <p className="text-stone-400 text-sm leading-relaxed">
-              Full and partial clearances for homeowners, landlords and
-              tenants, with clear pricing agreed in advance.
-            </p>
-
-            <span className="mt-5 inline-block text-sm font-medium text-stone-200">
-              View house clearance details →
-            </span>
-
-          </a>
-
-          <a
-            href="/commercial-clearance"
-            className="card-surface p-8 shadow-lg transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl block"
-          >
-            <h3 className="text-lg font-semibold text-white mb-4">
-              Commercial Clearance
-            </h3>
-
-            <p className="text-stone-400 text-sm leading-relaxed">
-              Offices, retail and industrial premises cleared, with waste
-              disposed of in line with SEPA requirements.
-            </p>
-
-            <span className="mt-5 inline-block text-sm font-medium text-stone-200">
-              View commercial clearance details →
-            </span>
-
-          </a>
+          <p className="text-text-main/85 mt-4 mb-12 md:mb-14 max-w-2xl mx-auto leading-relaxed">
+            Fully insured, SEPA-registered clearances across{" "}
+            <a href="/house-clearance-falkirk" className="text-white underline underline-offset-4 hover:text-cta">
+              Falkirk
+            </a>
+            ,{" "}
+            <a href="/house-clearance-stirling" className="text-white underline underline-offset-4 hover:text-cta">
+              Stirling
+            </a>
+            ,{" "}
+            <a href="/house-clearance-cumbernauld" className="text-white underline underline-offset-4 hover:text-cta">
+              Cumbernauld
+            </a>{" "}
+            and the outskirts of Glasgow.
+          </p>
 
         </div>
+
+        <div className="grid gap-6 md:grid-cols-5">
+
+          <article id="probate" className="scroll-mt-28 card-surface overflow-hidden shadow-lg md:col-span-3">
+
+            <img
+              src="/images/web/service_probate_04.webp"
+              alt="Bedroom cleared and swept after a probate clearance"
+              className="aspect-[16/9] w-full object-cover"
+              loading="lazy"
+            />
+
+            <div className="p-7 md:p-9">
+
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cta/80">
+                Our main service
+              </p>
+
+              <h3 className="mt-3 text-2xl font-semibold text-white">
+                Probate &amp; Executry House Clearance
+              </h3>
+
+              <p className="mt-4 text-text-main/85 leading-relaxed">
+                Clearing a loved one&rsquo;s home, handled with care. We agree what
+                stays and what goes before we start, and work to the timetable the
+                family or executor needs. In Scotland the legal process is called
+                executry, though most people know it as probate.
+              </p>
+
+              <ul className="mt-5 space-y-2 text-text-main/85">
+                {probateIncludes.map((item) => (
+                  <li key={item} className="flex gap-3">
+                    <span aria-hidden="true" className="text-cta">✓</span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+
+              <a
+                href="/probate-house-clearance"
+                className="mt-7 inline-flex rounded-lg bg-cta px-5 py-3 text-sm font-semibold text-brand-deep transition hover:bg-cta-hover"
+              >
+                Probate &amp; executry clearance
+              </a>
+
+            </div>
+
+          </article>
+
+          <article id="domestic" className="scroll-mt-28 card-surface overflow-hidden shadow-lg md:col-span-2 flex flex-col">
+
+            <img
+              src="/images/web/service_domestic_1.webp"
+              alt="Living room with furniture and belongings before a house clearance"
+              className="aspect-[16/9] w-full object-cover"
+              loading="lazy"
+            />
+
+            <div className="p-7 md:p-9 flex flex-1 flex-col">
+
+              <h3 className="text-2xl font-semibold text-white">
+                Full &amp; Partial House Clearance
+              </h3>
+
+              <p className="mt-4 text-text-main/85 leading-relaxed">
+                Whole homes or single rooms, including lofts, garages and sheds,
+                for moves, downsizing or between tenancies. Tell us what must stay
+                and we work to that list.
+              </p>
+
+              <div className="mt-auto pt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+                <a
+                  href="/house-clearance"
+                  className="inline-flex rounded-lg border border-border-soft px-5 py-3 text-sm font-semibold text-white transition hover:border-stone-400"
+                >
+                  House clearance details
+                </a>
+                <a
+                  href="/landlord-end-of-tenancy-clearance"
+                  className="text-sm text-text-main underline underline-offset-4 hover:text-white"
+                >
+                  Landlord &amp; end-of-tenancy
+                </a>
+              </div>
+
+            </div>
+
+          </article>
+
+        </div>
+
+        <p id="commercial" className="scroll-mt-28 mt-8 text-center text-sm text-text-main/80">
+          We also clear offices, shops and other commercial premises.{" "}
+          <a href="/commercial-clearance" className="text-white underline underline-offset-4 hover:text-cta">
+            Commercial clearance
+          </a>
+        </p>
 
       </div>
 

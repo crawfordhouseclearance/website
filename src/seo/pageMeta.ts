@@ -12,10 +12,9 @@ export type PageMeta = {
 
 /** Mirrors index.html defaults for `/` so client navigation restores head correctly. */
 const home: PageMeta = {
-  title:
-    "Crawford House Clearance | Probate, Domestic & Commercial Clearance",
+  title: "Probate & House Clearance | Falkirk, Stirling & Cumbernauld",
   description:
-    "Probate, domestic and commercial house clearances across Falkirk, Stirling and Central Scotland.",
+    "Probate and executry house clearance, plus full and partial house clearances, across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow. SEPA-registered and fully insured.",
   path: "/",
 }
 

@@ -1,11 +1,12 @@
 import { useState } from "react"
 import CookieConsentBanner from "./CookieConsentBanner"
+import MobileCallBar from "./MobileCallBar"
 
 function Footer() {
   const [settingsOpen, setSettingsOpen] = useState(false)
 
   return (
-    <footer className="bg-[var(--color-chrome)] section-divider mt-24 py-16">
+    <footer className="bg-[var(--color-chrome)] section-divider mt-24 pt-16 pb-36 lg:pb-16">
 
       <div className="max-w-6xl mx-auto px-6 text-center">
 
@@ -22,8 +23,8 @@ function Footer() {
         </h3>
 
         <p className="text-text-muted mb-8">
-          Probate, domestic and commercial clearances across Central
-          Scotland.
+          Probate, executry and house clearances across Falkirk, Stirling,
+          Cumbernauld and the outskirts of Glasgow.
         </p>
 
         <nav
@@ -156,6 +157,8 @@ function Footer() {
         onChoice={() => setSettingsOpen(false)}
         showWhenUndecided={false}
       />
+
+      <MobileCallBar />
 
     </footer>
   )

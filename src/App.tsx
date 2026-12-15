@@ -12,9 +12,6 @@ import {
 } from "./consent/adsConsent"
 
 import Services from "./sections/Services"
-import Probate from "./sections/Probate"
-import Domestic from "./sections/Domestic"
-import Commercial from "./sections/Commercial"
 import Jobs from "./sections/Jobs"
 import WorkingWithProfessionals from "./sections/WorkingWithProfessionals"
 import Contact from "./sections/Contact"
@@ -55,13 +52,24 @@ function LocalBusinessJsonLd() {
     areaServed: [
       "Falkirk",
       "Stirling",
+      "Cumbernauld",
+      "Kilsyth",
+      "Denny",
+      "Bonnybridge",
       "Larbert",
       "Grangemouth",
+      "Kirkintilloch",
+      "Bishopbriggs",
+      "Bearsden",
+      "Milngavie",
+      "Coatbridge",
+      "Airdrie",
       "Central Scotland",
     ],
     serviceType: [
-      "Probate house clearance",
-      "Domestic house clearance",
+      "Probate and executry house clearance",
+      "Full house clearance",
+      "Partial house clearance",
       "Commercial clearance",
     ],
     sameAs: ["https://wa.me/447459420152"],
@@ -107,12 +115,6 @@ function Home() {
         <Hero />
 
         <Services />
-
-        <Probate />
-
-        <Domestic />
-
-        <Commercial />
 
         <Jobs />
 
