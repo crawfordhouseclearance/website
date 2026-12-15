@@ -14,7 +14,8 @@ before(async () => {
   const waitForReady = new Promise((resolve, reject) => {
     const timeout = setTimeout(() => reject(new Error('Preview did not start within 15 seconds')), 15000);
     server.stdout.on('data', chunk => {
-      if (chunk.toString().includes(origin)) { ready = true; clearTimeout(timeout); resolve(); }
+      // Vite colours its output in a terminal, which splits the URL with escape codes.
+      if (chunk.toString().replace(/\u001b\[[0-9;]*m/g, '').includes(origin)) { ready = true; clearTimeout(timeout); resolve(); }
     });
     server.once('exit', () => { clearTimeout(timeout); if (!ready) reject(new Error('Preview exited before startup, possibly port already in use')); });
     server.once('error', reject);
@@ -60,8 +61,11 @@ async function session() {
 
 async function fill(page) {
   await page.locator('#contact-name').fill('Synthetic test');
+  await page.locator('#contact-phone').fill('07000 000000');
   await page.locator('#contact-email').fill('synthetic@example.invalid');
   await page.locator('#contact-location').fill('Test location');
+  await page.locator('#contact-type').selectOption('Probate / executry');
+  await page.locator('#contact-timing').selectOption('Not sure yet');
   await page.locator('#contact-details').fill('Local mock only. No enquiry or email.');
 }
 
@@ -80,6 +84,15 @@ test('homepage CTA, validation and mocked enquiry success', async () => {
     await s.page.locator('form button[type="submit"]').click();
     await s.page.getByText('Message sent', { exact: true }).waitFor();
     assert.equal(s.submissions.length, 1);
+    assert.deepEqual(s.submissions[0], {
+      name: 'Synthetic test',
+      phone: '07000 000000',
+      email: 'synthetic@example.invalid',
+      propertyLocation: 'Test location',
+      clearanceType: 'Probate / executry',
+      timing: 'Not sure yet',
+      details: 'Local mock only. No enquiry or email.',
+    });
     assert.deepEqual(s.external, []);
   } finally { await s.context.close(); }
 });

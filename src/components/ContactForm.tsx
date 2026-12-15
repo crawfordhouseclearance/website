@@ -5,6 +5,25 @@ import { capturePostHog } from "../analytics/posthog"
 const CONTACT_API =
   (import.meta.env.VITE_CONTACT_API_URL ?? "") + "/api/contact"
 
+const CLEARANCE_TYPES = [
+  "Probate / executry",
+  "Full house clearance",
+  "Partial clearance (rooms, loft, garage)",
+  "Landlord / end of tenancy",
+  "Something else",
+] as const
+
+const TIMINGS = [
+  "As soon as possible",
+  "Within a month",
+  "In 1 to 3 months",
+  "Not sure yet",
+] as const
+
+const labelClass = "block text-sm text-text-main mb-2"
+const inputClass =
+  "w-full bg-input-surface border border-[color:var(--color-input-border)] rounded-lg px-4 py-3 text-white placeholder:text-stone-500 shadow-inner disabled:opacity-60"
+
 type ContactFormProps = {
   /**
    * Called after a successful submission. When provided, the inline success
@@ -36,12 +55,20 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
     const fd = new FormData(form)
     const payload = {
       name: String(fd.get("name") ?? "").trim(),
+      phone: String(fd.get("phone") ?? "").trim(),
       email: String(fd.get("email") ?? "").trim(),
       propertyLocation: String(fd.get("propertyLocation") ?? "").trim(),
+      clearanceType: String(fd.get("clearanceType") ?? "").trim(),
+      timing: String(fd.get("timing") ?? "").trim(),
       details: String(fd.get("details") ?? "").trim(),
     }
 
-    if (!payload.name || !payload.email || !payload.details) {
+    if (
+      !payload.name ||
+      !payload.email ||
+      !payload.propertyLocation ||
+      !payload.details
+    ) {
       setErrorMessage("Please fill in all required fields.")
       setStatus("error")
       return
@@ -110,25 +137,45 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
       aria-busy={status === "loading"}
     >
 
-      <div>
-        <label className="block text-sm text-text-muted mb-2" htmlFor="contact-name">
-          Name
-        </label>
+      <div className="grid gap-6 sm:grid-cols-2">
+        <div>
+          <label className={labelClass} htmlFor="contact-name">
+            Name
+          </label>
 
-        <input
-          id="contact-name"
-          type="text"
-          name="name"
-          required
-          autoComplete="name"
-          disabled={status === "loading"}
-          className="w-full bg-input-surface border border-[color:var(--color-input-border)] rounded-lg px-4 py-3 text-white shadow-inner disabled:opacity-60"
-        />
+          <input
+            id="contact-name"
+            type="text"
+            name="name"
+            required
+            autoComplete="name"
+            disabled={status === "loading"}
+            className={inputClass}
+          />
+        </div>
+
+        <div>
+          <label className={labelClass} htmlFor="contact-phone">
+            Phone <span className="text-text-muted">(optional)</span>
+          </label>
+
+          <input
+            id="contact-phone"
+            type="tel"
+            name="phone"
+            autoComplete="tel"
+            inputMode="tel"
+            pattern="[0-9+\(\)\s\-]{7,20}"
+            title="Please enter a phone number using digits, spaces and +"
+            disabled={status === "loading"}
+            className={inputClass}
+          />
+        </div>
       </div>
 
 
       <div>
-        <label className="block text-sm text-text-muted mb-2" htmlFor="contact-email">
+        <label className={labelClass} htmlFor="contact-email">
           Email
         </label>
 
@@ -139,29 +186,76 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
           required
           autoComplete="email"
           disabled={status === "loading"}
-          className="w-full bg-input-surface border border-[color:var(--color-input-border)] rounded-lg px-4 py-3 text-white shadow-inner disabled:opacity-60"
+          className={inputClass}
         />
       </div>
 
 
       <div>
-        <label className="block text-sm text-text-muted mb-2" htmlFor="contact-location">
-          Property Location
+        <label className={labelClass} htmlFor="contact-location">
+          Property town or postcode
         </label>
 
         <input
           id="contact-location"
           type="text"
           name="propertyLocation"
-          autoComplete="street-address"
+          required
+          autoComplete="postal-code"
+          placeholder="e.g. Falkirk or FK1"
           disabled={status === "loading"}
-          className="w-full bg-input-surface border border-[color:var(--color-input-border)] rounded-lg px-4 py-3 text-white shadow-inner disabled:opacity-60"
+          className={inputClass}
         />
       </div>
 
 
+      <div className="grid gap-6 sm:grid-cols-2">
+        <div>
+          <label className={labelClass} htmlFor="contact-type">
+            Type of clearance <span className="text-text-muted">(optional)</span>
+          </label>
+
+          <select
+            id="contact-type"
+            name="clearanceType"
+            defaultValue=""
+            disabled={status === "loading"}
+            className={`${inputClass} [color-scheme:dark]`}
+          >
+            <option value="">Choose one</option>
+            {CLEARANCE_TYPES.map((option) => (
+              <option key={option} value={option}>
+                {option}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div>
+          <label className={labelClass} htmlFor="contact-timing">
+            When does it need clearing? <span className="text-text-muted">(optional)</span>
+          </label>
+
+          <select
+            id="contact-timing"
+            name="timing"
+            defaultValue=""
+            disabled={status === "loading"}
+            className={`${inputClass} [color-scheme:dark]`}
+          >
+            <option value="">Choose one</option>
+            {TIMINGS.map((option) => (
+              <option key={option} value={option}>
+                {option}
+              </option>
+            ))}
+          </select>
+        </div>
+      </div>
+
+
       <div>
-        <label className="block text-sm text-text-muted mb-2" htmlFor="contact-details">
+        <label className={labelClass} htmlFor="contact-details">
           Details
         </label>
 
@@ -170,8 +264,9 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
           name="details"
           rows={5}
           required
+          placeholder="e.g. 3-bedroom house, everything to go except the kitchen appliances. Keys held by the solicitor."
           disabled={status === "loading"}
-          className="w-full bg-input-surface border border-[color:var(--color-input-border)] rounded-lg px-4 py-3 text-white shadow-inner disabled:opacity-60"
+          className={inputClass}
         ></textarea>
       </div>
 

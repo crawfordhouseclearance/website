@@ -14,12 +14,24 @@ import { Resend } from "resend"
 const ADMIN_TO = "Gary@crawfordhouseclearance.co.uk"
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const PHONE_RE = /^[0-9+()\s-]{7,20}$/
+const MAX_CHOICE_LENGTH = 60
 
 type Body = {
   name: string
+  phone: string
   email: string
   propertyLocation: string
+  clearanceType: string
+  timing: string
   details: string
+}
+
+/** Optional text field: trimmed, and dropped when missing, not a string or too long. */
+function optionalText(value: unknown, maxLength: number): string {
+  if (typeof value !== "string") return ""
+  const text = value.trim()
+  return text.length <= maxLength ? text : ""
 }
 
 function parseBody(raw: unknown): Body | null {
@@ -30,9 +42,19 @@ function parseBody(raw: unknown): Body | null {
   const details = typeof o.details === "string" ? o.details.trim() : ""
   const propertyLocation =
     typeof o.propertyLocation === "string" ? o.propertyLocation.trim() : ""
+  const phone = typeof o.phone === "string" ? o.phone.trim() : ""
   if (!name || !email || !details) return null
   if (!EMAIL_RE.test(email)) return null
-  return { name, email, propertyLocation, details }
+  if (phone && !PHONE_RE.test(phone)) return null
+  return {
+    name,
+    phone,
+    email,
+    propertyLocation,
+    clearanceType: optionalText(o.clearanceType, MAX_CHOICE_LENGTH),
+    timing: optionalText(o.timing, MAX_CHOICE_LENGTH),
+    details,
+  }
 }
 
 export default async function handler(
@@ -58,8 +80,8 @@ export default async function handler(
   }
 
   const { name, email, details } = body
-  const locationLine =
-    body.propertyLocation.length > 0 ? body.propertyLocation : "(not provided)"
+  const orNotProvided = (value: string) => (value.length > 0 ? value : "(not provided)")
+  const locationLine = orNotProvided(body.propertyLocation)
 
   const resend = new Resend(apiKey)
   const from =
@@ -72,8 +94,11 @@ export default async function handler(
     "New website enquiry",
     "",
     `Name: ${name}`,
+    `Phone: ${orNotProvided(body.phone)}`,
     `Email: ${email}`,
     `Property location: ${locationLine}`,
+    `Type of clearance: ${orNotProvided(body.clearanceType)}`,
+    `Needs clearing: ${orNotProvided(body.timing)}`,
     "",
     "Details:",
     details,
