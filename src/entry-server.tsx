@@ -16,6 +16,7 @@ export const prerenderPaths = [
   "/house-clearance-cumbernauld",
   "/house-clearance-coatbridge",
   "/executry-house-clearance-guide",
+  "/about",
   "/house-clearance-kirkintilloch",
   "/ad-contact",
   "/ad-contact/thanks",

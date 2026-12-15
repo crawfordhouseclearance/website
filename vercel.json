@@ -27,6 +27,10 @@
       "destination": "/house-clearance-cumbernauld.html"
     },
     {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
       "source": "/executry-house-clearance-guide",
       "destination": "/executry-house-clearance-guide.html"
     },

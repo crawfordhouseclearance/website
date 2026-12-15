@@ -97,6 +97,12 @@ function Footer() {
           >
             For professionals
           </a>
+          <a
+            href="/about"
+            className="underline-offset-4 hover:text-white hover:underline"
+          >
+            About us
+          </a>
         </nav>
 
 

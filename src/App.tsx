@@ -29,6 +29,7 @@ import StirlingHouseClearance from "./pages/StirlingHouseClearance"
 import CumbernauldHouseClearance from "./pages/CumbernauldHouseClearance"
 import CoatbridgeHouseClearance from "./pages/CoatbridgeHouseClearance"
 import ExecutryClearanceGuide from "./pages/ExecutryClearanceGuide"
+import About from "./pages/About"
 import KirkintillochHouseClearance from "./pages/KirkintillochHouseClearance"
 import CommercialClearance from "./pages/CommercialClearance"
 import HouseClearance from "./pages/HouseClearance"
@@ -48,7 +49,10 @@ function LocalBusinessJsonLd() {
   const data = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
+    "@id": "https://www.crawfordhouseclearance.co.uk/#business",
     name: "Crawford House Clearance",
+    founder: { "@type": "Person", name: "Gary Crawford" },
+    foundingDate: "2025",
     url: "https://www.crawfordhouseclearance.co.uk/",
     telephone: "+447459420152",
     email: "gary@crawfordhouseclearance.co.uk",
@@ -84,7 +88,7 @@ function LocalBusinessJsonLd() {
       "Partial house clearance",
       "Commercial clearance",
     ],
-    sameAs: ["https://wa.me/447459420152"],
+    sameAs: ["https://wa.me/447459420152", "https://g.page/r/CXvdBIDOcPqiEAE/"],
   }
   return (
     <script
@@ -163,6 +167,7 @@ export function AppRoutes() {
         element={<LandlordEndOfTenancyClearance />}
       />
       <Route path="/professionals" element={<Professionals />} />
+      <Route path="/about" element={<About />} />
       <Route path="/privacy" element={<Privacy />} />
       <Route path="/ad-contact" element={<AdContact />} />
       <Route path="/ad-contact/thanks" element={<AdContactThanks />} />

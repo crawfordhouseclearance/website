@@ -67,6 +67,13 @@ const coatbridgeHouseClearance: PageMeta = {
   path: "/house-clearance-coatbridge",
 }
 
+const about: PageMeta = {
+  title: "About Crawford House Clearance | Gary Crawford",
+  description:
+    "Crawford House Clearance is run by Gary Crawford from Banknock. Probate, executry and house clearance across Falkirk, Stirling and Cumbernauld.",
+  path: "/about",
+}
+
 const executryHouseClearanceGuide: PageMeta = {
   title: "Clearing a House During Executry in Scotland | Crawford",
   description:
@@ -152,6 +159,7 @@ export type PublicPageMetaKey =
   | "house-clearance-cumbernauld"
   | "house-clearance-coatbridge"
   | "executry-house-clearance-guide"
+  | "about"
   | "house-clearance-kirkintilloch"
   | "commercial-clearance"
   | "landlord-end-of-tenancy-clearance"
@@ -172,6 +180,7 @@ const byKey: Record<PublicPageMetaKey, PageMeta> = {
   "house-clearance-cumbernauld": cumbernauldHouseClearance,
   "house-clearance-coatbridge": coatbridgeHouseClearance,
   "executry-house-clearance-guide": executryHouseClearanceGuide,
+  about,
   "house-clearance-kirkintilloch": kirkintillochHouseClearance,
   "commercial-clearance": commercialClearance,
   "landlord-end-of-tenancy-clearance": landlordEndOfTenancyClearance,

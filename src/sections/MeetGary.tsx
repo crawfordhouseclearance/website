@@ -78,6 +78,14 @@ export default function MeetGary() {
             <PhoneIcon className="h-4 w-4" />
             Call Gary on 07459 420152
           </a>
+          <p className="mt-5">
+            <a
+              href="/about"
+              className="text-stone-200 underline underline-offset-4 hover:text-white"
+            >
+              More about Crawford House Clearance
+            </a>
+          </p>
         </div>
       </div>
     </section>
