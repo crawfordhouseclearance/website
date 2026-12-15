@@ -15,7 +15,7 @@ export default function Hero() {
       />
 
       {/* Gradient Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/28 to-transparent" />
+      <div className="absolute inset-0 bg-black/45 md:bg-transparent md:bg-gradient-to-r md:from-black/65 md:via-black/35 md:to-transparent" />
 
       {/* Hero Content */}
       <div
@@ -50,11 +50,11 @@ export default function Hero() {
           </a>
         </div>
 
-        <ul className="mt-2.5 md:mt-8 flex flex-wrap justify-center md:justify-start gap-x-2.5 md:gap-x-5 gap-y-0.5 md:gap-y-2 text-[0.7rem] md:text-sm text-white/75 max-md:leading-[1.25] list-none px-0">
-          <li>✓ Fully Insured</li>
-          <li>✓ SEPA Registered Waste Carrier</li>
-          <li>✓ Waste Transfer Notes Provided</li>
-          <li>✓ Local & Reliable</li>
+        <ul className="mt-2.5 md:mt-8 flex flex-wrap justify-center md:justify-start gap-x-2.5 md:gap-x-5 gap-y-0.5 md:gap-y-2 text-xs md:text-sm text-white/90 max-md:leading-[1.4] list-none px-0">
+          <li>✓ Fully insured</li>
+          <li>✓ SEPA-registered waste carrier</li>
+          <li>✓ Waste transfer notes</li>
+          <li>✓ Free quotes from photos</li>
         </ul>
 
       </div>

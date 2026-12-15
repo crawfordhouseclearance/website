@@ -94,6 +94,13 @@ section[id] {
   border: 1px solid var(--color-border);
 }
 
+/* Muted text on the lighter card colour falls below WCAG AA (4.2:1).
+   Lighten it inside cards only, mixed from the existing palette. */
+.card-surface,
+.bg-card {
+  --color-text-muted: color-mix(in srgb, var(--color-text) 78%, var(--color-card));
+}
+
 .card-surface:hover {
   border-color: rgba(148, 163, 184, 0.32);
 }

@@ -127,14 +127,14 @@ function Footer() {
 
         {/* Copyright */}
 
-        <div className="mt-12 pt-6 border-t border-border-soft text-xs text-stone-500">
+        <div className="mt-12 pt-6 border-t border-border-soft text-xs text-stone-400">
           © {new Date().getFullYear()} Crawford House Clearance
           <span className="mx-2" aria-hidden="true">
             ·
           </span>
           <a
             href="/privacy"
-            className="text-stone-500 hover:text-stone-400 underline-offset-2 hover:underline"
+            className="text-stone-400 hover:text-stone-200 underline-offset-2 hover:underline"
           >
             Privacy Policy
           </a>
@@ -144,7 +144,7 @@ function Footer() {
           <button
             type="button"
             onClick={() => setSettingsOpen(true)}
-            className="text-stone-500 underline-offset-2 hover:text-stone-400 hover:underline"
+            className="text-stone-400 underline-offset-2 hover:text-stone-200 hover:underline"
           >
             Cookie settings
           </button>
