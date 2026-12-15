@@ -1,5 +1,6 @@
 import { useEffect } from "react"
 import ServicePageLayout from "../components/ServicePageLayout"
+import PriceGuide from "../sections/PriceGuide"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL = "https://www.crawfordhouseclearance.co.uk/house-clearance"
@@ -254,6 +255,8 @@ export default function HouseClearance() {
             </div>
           </div>
         </section>
+
+        <PriceGuide surface={false} quoteHref="#quote" />
       </ServicePageLayout>
     </>
   )

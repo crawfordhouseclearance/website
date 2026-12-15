@@ -13,6 +13,8 @@ import {
 
 import Services from "./sections/Services"
 import Jobs from "./sections/Jobs"
+import MeetGary from "./sections/MeetGary"
+import PriceGuide from "./sections/PriceGuide"
 import WorkingWithProfessionals from "./sections/WorkingWithProfessionals"
 import Contact from "./sections/Contact"
 import Privacy from "./pages/Privacy"
@@ -117,6 +119,10 @@ function Home() {
         <Services />
 
         <Jobs />
+
+        <MeetGary />
+
+        <PriceGuide />
 
         <WorkingWithProfessionals />
 

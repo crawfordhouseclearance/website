@@ -26,9 +26,9 @@ const privacy: PageMeta = {
 }
 
 const probateHouseClearance: PageMeta = {
-  title: "Probate House Clearance | Falkirk, Stirling & Central Scotland",
+  title: "Probate & Executry House Clearance | Falkirk & Stirling",
   description:
-    "Respectful probate and bereavement house clearance for families, executors and professionals across Falkirk, Stirling and Central Scotland.",
+    "Probate and executry house clearance for families, executors and solicitors across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow. Free quotes, typical prices shown.",
   path: "/probate-house-clearance",
 }
 

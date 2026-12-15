@@ -13,8 +13,8 @@ export default function WorkingWithProfessionals() {
 
         <p className="text-stone-400 text-center max-w-2xl mx-auto leading-relaxed mb-10">
           We work with solicitors, estate agents, executors, and landlords when a clearance
-          needs to align with legal processes, marketing, or handover dates. The approach is
-          agreed upfront and kept clear throughout.
+          needs to align with legal processes, marketing, or handover dates. You get one named contact, a written quote and
+          updates until the keys are handed back.
         </p>
 
         <ul className="max-w-2xl mx-auto space-y-3 text-stone-400 list-disc pl-5 leading-relaxed">

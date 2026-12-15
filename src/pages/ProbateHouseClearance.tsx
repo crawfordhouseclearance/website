@@ -1,5 +1,7 @@
 import { useEffect } from "react"
 import ServicePageLayout from "../components/ServicePageLayout"
+import MeetGary from "../sections/MeetGary"
+import PriceGuide from "../sections/PriceGuide"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL =
@@ -10,12 +12,12 @@ function ProbateServiceJsonLd() {
     {
       "@context": "https://schema.org",
       "@type": "Service",
-      name: "Probate and bereavement house clearance",
-      serviceType: "Probate house clearance",
+      name: "Probate and executry house clearance",
+      serviceType: "Probate and executry house clearance",
       url: PAGE_URL,
       description:
-        "Respectful probate and bereavement house clearance across Falkirk, Stirling and Central Scotland.",
-      areaServed: ["Falkirk", "Stirling", "Larbert", "Grangemouth", "Central Scotland"],
+        "Probate and executry house clearance for families, executors and solicitors across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow.",
+      areaServed: ["Falkirk", "Stirling", "Cumbernauld", "Larbert", "Grangemouth", "Denny", "Kilsyth", "Kirkintilloch", "Bearsden", "Airdrie", "Central Scotland"],
       provider: {
         "@type": "LocalBusiness",
         name: "Crawford House Clearance",
@@ -36,7 +38,7 @@ function ProbateServiceJsonLd() {
         {
           "@type": "ListItem",
           position: 2,
-          name: "Probate House Clearance",
+          name: "Probate & Executry House Clearance",
           item: PAGE_URL,
         },
       ],
@@ -64,8 +66,8 @@ const processSteps = [
   },
   {
     number: "03",
-    title: "Confirm the scope and price",
-    text: "The work to be completed is agreed in advance, including any particular access, key-handling or handover arrangements.",
+    title: "Get a written quote",
+    text: "You get a fixed written quote covering the work, access, keys and handover. Saleable items can reduce the price.",
   },
   {
     number: "04",
@@ -91,6 +93,16 @@ const faqs = [
       "Yes, where the timing is agreed in advance. We can plan access and completion around viewings, sale preparation and handover dates.",
   },
   {
+    question: "How much does a probate clearance cost?",
+    answer:
+      "It depends on the size of the property and how much is in it. As a guide, a 1-bedroom flat is typically £300 to £600 and a 3-bedroom house £700 to £1,400. Every clearance is quoted individually after a free visit or from photos.",
+  },
+  {
+    question: "Can the value of the contents reduce the cost?",
+    answer:
+      "Yes. Where furniture or other items have resale value, that value comes off the quote. Good items that cannot be sold go to local reuse charities rather than landfill.",
+  },
+  {
     question: "How is removed waste handled?",
     answer:
       "Waste is removed and disposed of through licensed waste facilities. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, and waste-transfer documentation is available where applicable.",
@@ -107,10 +119,10 @@ export default function ProbateHouseClearance() {
       <ProbateServiceJsonLd />
 
       <ServicePageLayout
-        breadcrumbLabel="Probate House Clearance"
-        eyebrow="Falkirk, Stirling and Central Scotland"
-        title="Probate House Clearance Across Central Scotland"
-        introduction="A steady, respectful clearance service for families, executors and professionals. We agree what stays, what is removed and how the property should be left before work begins."
+        breadcrumbLabel="Probate & Executry House Clearance"
+        eyebrow="Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow"
+        title="Probate & Executry House Clearance"
+        introduction="Clearing the home of someone who has died, carefully and at a pace that suits the family. We agree what stays, what goes and how the property is left before any work starts."
         imageSrc="/images/web/service_probate_01.webp"
         imageAlt="Furnished room before a probate house clearance"
       >
@@ -169,11 +181,11 @@ export default function ProbateHouseClearance() {
                 retain and the final handover are agreed before the clearance.
               </p>
               <p className="mt-5 leading-relaxed text-text-muted">
-                In Scotland, the legal process is called confirmation—the
-                Scottish equivalent of probate. Crawford House Clearance does
-                not provide legal advice, but we can fit the practical
-                clearance around the instructions, deadlines and handover
-                dates set by the estate&apos;s authorised representatives.
+                In Scotland, settling someone&apos;s estate is called executry,
+                and the court step that gives the executor authority is called
+                confirmation, the Scottish equivalent of probate. We
+                don&apos;t give legal advice, but we fit the clearance around
+                the executor&apos;s instructions, deadlines and handover dates.
               </p>
               <a
                 href="https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland/guide-to-dealing-with-a-deceaseds-estate-in-scotland"
@@ -282,6 +294,10 @@ export default function ProbateHouseClearance() {
             </div>
           </div>
         </section>
+
+        <MeetGary />
+
+        <PriceGuide surface={false} quoteHref="#quote" />
       </ServicePageLayout>
     </>
   )

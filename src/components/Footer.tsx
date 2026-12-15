@@ -41,7 +41,7 @@ function Footer() {
             href="/probate-house-clearance"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            Probate House Clearance
+            Probate &amp; Executry Clearance
           </a>
           <a
             href="/house-clearance-falkirk"

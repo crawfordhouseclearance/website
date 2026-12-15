@@ -58,7 +58,7 @@ export default function Services() {
               <p className="mt-4 text-text-main/85 leading-relaxed">
                 Clearing a loved one&rsquo;s home, handled with care. We agree what
                 stays and what goes before we start, and work to the timetable the
-                family or executor needs. In Scotland the legal process is called
+                family or executor needs. In Scotland, settling an estate is called
                 executry, though most people know it as probate.
               </p>
 
