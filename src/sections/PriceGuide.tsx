@@ -39,78 +39,99 @@ export default function PriceGuide({
       id="prices"
       className={`${surface ? "section-surface section-divider " : ""}py-20 md:py-24`}
     >
-      <div className="max-w-6xl mx-auto px-6 grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
-        <div>
+      <div className="max-w-6xl mx-auto px-6">
+        <div className="max-w-2xl">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-            Price guide
+            Prices
           </p>
-          <h2 className="text-3xl font-semibold text-white">Typical Prices</h2>
-          <p className="mt-5 max-w-xl leading-relaxed text-text-main/85">
+          <h2 className="text-3xl font-semibold text-white">
+            Clear Prices, Reuse First
+          </h2>
+          <p className="mt-5 leading-relaxed text-text-main/85">
             Every clearance is quoted individually after a free visit or from
-            photos. These ranges show what most jobs cost. Probate and executry
-            clearances are priced the same way, by property size and contents.
+            photos. Probate and executry clearances are priced the same way, by
+            property size and contents.
           </p>
-
-          <table className="mt-8 w-full text-left">
-            <caption className="sr-only">
-              Typical house clearance prices by property size
-            </caption>
-            <thead>
-              <tr className="border-b border-border-soft text-sm text-stone-300">
-                <th scope="col" className="py-3 pr-4 font-semibold">
-                  Job
-                </th>
-                <th scope="col" className="py-3 text-right font-semibold">
-                  Typical price
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {prices.map((row) => (
-                <tr key={row.job} className="border-b border-border-soft/60">
-                  <th scope="row" className="py-4 pr-4 font-normal text-text-main">
-                    {row.job}
-                  </th>
-                  <td className="py-4 text-right font-semibold text-white whitespace-nowrap">
-                    {row.price}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-
-          <p className="mt-5 text-sm leading-relaxed text-text-main/75">
-            The final price depends on how much there is, access (stairs,
-            parking, distance to the van) and any items that need special
-            disposal. Saleable items can bring the price down.
-          </p>
-
-          <a
-            href={quoteHref}
-            className="mt-7 inline-flex rounded-md border border-border-soft px-5 py-3 text-sm font-semibold text-white transition hover:border-stone-400"
-          >
-            Get your free quote
-          </a>
         </div>
 
-        <div className="card-surface p-7 md:p-8 lg:self-start">
-          <h3 className="text-xl font-semibold text-white">
-            What Happens to the Contents
-          </h3>
-          <p className="mt-3 leading-relaxed text-text-main/85">
-            We reuse, resell and recycle wherever we can, so as little as
-            possible goes to landfill.
-          </p>
-          <dl className="mt-6 space-y-5">
-            {contentsRoutes.map((route) => (
-              <div key={route.title}>
-                <dt className="font-semibold text-white">{route.title}</dt>
-                <dd className="mt-1 leading-relaxed text-text-main/80">
-                  {route.text}
-                </dd>
-              </div>
-            ))}
-          </dl>
+        <div className="mt-10 grid gap-6 lg:grid-cols-2">
+          <div className="card-surface flex flex-col p-7 md:p-8">
+            <h3 className="text-xl font-semibold text-white">Typical Prices</h3>
+
+            <table className="mt-5 w-full text-left">
+              <caption className="sr-only">
+                Typical house clearance prices by property size
+              </caption>
+              <thead>
+                <tr className="border-b border-border-soft text-sm text-text-main/80">
+                  <th scope="col" className="pb-3 pr-4 font-semibold">
+                    Job
+                  </th>
+                  <th scope="col" className="pb-3 text-right font-semibold">
+                    Typical price
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                {prices.map((row) => (
+                  <tr key={row.job} className="border-b border-border-soft last:border-b-0">
+                    <th scope="row" className="py-3.5 pr-4 font-normal text-text-main">
+                      {row.job}
+                    </th>
+                    <td className="py-3.5 text-right font-semibold text-white whitespace-nowrap">
+                      {row.price}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+
+            <p className="mt-5 text-sm leading-relaxed text-text-main/80">
+              The final price depends on how much there is, access (stairs,
+              parking, distance to the van) and any items that need special
+              disposal. Saleable items bring the price down.
+            </p>
+
+            <div className="mt-auto pt-7">
+              <a
+                href={quoteHref}
+                className="inline-flex rounded-lg bg-cta px-5 py-3 text-sm font-semibold text-brand-deep transition hover:bg-cta-hover"
+              >
+                Get your free quote
+              </a>
+            </div>
+          </div>
+
+          <div className="card-surface p-7 md:p-8">
+            <h3 className="text-xl font-semibold text-white">
+              What Happens to the Contents
+            </h3>
+            <p className="mt-3 leading-relaxed text-text-main/85">
+              We reuse, resell and recycle wherever we can, so as little as
+              possible goes to landfill.
+            </p>
+            <ol className="mt-6 grid gap-4 sm:grid-cols-2">
+              {contentsRoutes.map((route, index) => (
+                <li
+                  key={route.title}
+                  className="rounded-lg border border-border-soft bg-white/[0.03] p-5"
+                >
+                  <div className="flex items-center gap-3">
+                    <span
+                      aria-hidden="true"
+                      className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-cta text-sm font-semibold text-brand-deep"
+                    >
+                      {index + 1}
+                    </span>
+                    <h4 className="font-semibold text-white">{route.title}</h4>
+                  </div>
+                  <p className="mt-3 text-sm leading-relaxed text-text-main/85">
+                    {route.text}
+                  </p>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
       </div>
     </section>

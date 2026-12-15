@@ -4,6 +4,27 @@ const probateIncludes = [
   "Usable items separated for donation or resale",
 ] as const
 
+const otherServices = [
+  {
+    id: "domestic",
+    title: "Full & Partial House Clearance",
+    text: "Whole homes or single rooms, including lofts, garages and sheds, for moves, downsizing or a fresh start. Tell us what must stay and we work to that list.",
+    image: "/images/web/service_domestic_1.webp",
+    alt: "Living room with furniture and belongings before a house clearance",
+    href: "/house-clearance",
+    cta: "House clearance details",
+  },
+  {
+    id: "landlord",
+    title: "Landlord & End-of-Tenancy Clearance",
+    text: "Furniture and belongings left behind between tenancies, removed so the property is ready for cleaning, repairs or re-letting. We work with landlords and letting agents.",
+    image: "/images/web/service_domestic_04.webp",
+    alt: "Empty bedroom ready for the next tenant after a clearance",
+    href: "/landlord-end-of-tenancy-clearance",
+    cta: "Landlord clearance details",
+  },
+] as const
+
 export default function Services() {
   return (
     <section className="section-surface section-divider py-20 md:py-24">
@@ -42,93 +63,96 @@ export default function Services() {
 
         </div>
 
-        <div className="grid gap-6 md:grid-cols-5">
+        <article
+          id="probate"
+          className="scroll-mt-28 card-surface overflow-hidden shadow-lg md:grid md:grid-cols-[0.9fr_1.1fr]"
+        >
 
-          <article id="probate" className="scroll-mt-28 card-surface overflow-hidden shadow-lg md:col-span-3">
-
+          <div className="relative aspect-[4/3] md:aspect-auto md:min-h-full">
             <img
-              src="/images/web/service_probate_04.webp"
-              alt="Bedroom cleared and swept after a probate clearance"
-              className="aspect-[16/9] w-full object-cover"
+              src="/images/web/service_probate_01.webp"
+              alt="Furnished bedroom in a family home before a probate clearance"
+              className="absolute inset-0 h-full w-full object-cover"
               loading="lazy"
             />
+          </div>
 
-            <div className="p-7 md:p-9">
+          <div className="p-7 md:p-10">
 
-              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cta/80">
-                Our main service
-              </p>
+            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cta/80">
+              Our main service
+            </p>
 
-              <h3 className="mt-3 text-2xl font-semibold text-white">
-                Probate &amp; Executry House Clearance
-              </h3>
+            <h3 className="mt-3 text-2xl font-semibold text-white md:text-3xl">
+              Probate &amp; Executry House Clearance
+            </h3>
 
-              <p className="mt-4 text-text-main/85 leading-relaxed">
-                Clearing a loved one&rsquo;s home, handled with care. We agree what
-                stays and what goes before we start, and work to the timetable the
-                family or executor needs. In Scotland, settling an estate is called
-                executry, though most people know it as probate.
-              </p>
+            <p className="mt-4 text-text-main/85 leading-relaxed">
+              Clearing a loved one&rsquo;s home, handled with care. We agree what
+              stays and what goes before we start, and work to the timetable the
+              family or executor needs. In Scotland, settling an estate is called
+              executry, though most people know it as probate.
+            </p>
 
-              <ul className="mt-5 space-y-2 text-text-main/85">
-                {probateIncludes.map((item) => (
-                  <li key={item} className="flex gap-3">
-                    <span aria-hidden="true" className="text-cta">✓</span>
-                    {item}
-                  </li>
-                ))}
-              </ul>
+            <ul className="mt-5 space-y-2 text-text-main/85">
+              {probateIncludes.map((item) => (
+                <li key={item} className="flex gap-3">
+                  <span aria-hidden="true" className="text-cta">✓</span>
+                  {item}
+                </li>
+              ))}
+            </ul>
 
-              <a
-                href="/probate-house-clearance"
-                className="mt-7 inline-flex rounded-lg bg-cta px-5 py-3 text-sm font-semibold text-brand-deep transition hover:bg-cta-hover"
-              >
-                Probate &amp; executry clearance
-              </a>
+            <a
+              href="/probate-house-clearance"
+              className="mt-7 inline-flex rounded-lg bg-cta px-5 py-3 text-sm font-semibold text-brand-deep transition hover:bg-cta-hover"
+            >
+              Probate &amp; executry clearance
+            </a>
 
-            </div>
+          </div>
 
-          </article>
+        </article>
 
-          <article id="domestic" className="scroll-mt-28 card-surface overflow-hidden shadow-lg md:col-span-2 flex flex-col">
+        <div className="mt-6 grid gap-6 md:grid-cols-2">
 
-            <img
-              src="/images/web/service_domestic_1.webp"
-              alt="Living room with furniture and belongings before a house clearance"
-              className="aspect-[16/9] w-full object-cover"
-              loading="lazy"
-            />
+          {otherServices.map((service) => (
+            <article
+              key={service.id}
+              id={service.id}
+              className="scroll-mt-28 card-surface overflow-hidden shadow-lg flex flex-col"
+            >
 
-            <div className="p-7 md:p-9 flex flex-1 flex-col">
+              <img
+                src={service.image}
+                alt={service.alt}
+                className="aspect-[16/9] w-full object-cover"
+                loading="lazy"
+              />
 
-              <h3 className="text-2xl font-semibold text-white">
-                Full &amp; Partial House Clearance
-              </h3>
+              <div className="p-7 md:p-8 flex flex-1 flex-col">
 
-              <p className="mt-4 text-text-main/85 leading-relaxed">
-                Whole homes or single rooms, including lofts, garages and sheds,
-                for moves, downsizing or between tenancies. Tell us what must stay
-                and we work to that list.
-              </p>
+                <h3 className="text-2xl font-semibold text-white">
+                  {service.title}
+                </h3>
 
-              <div className="mt-auto pt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
-                <a
-                  href="/house-clearance"
-                  className="inline-flex rounded-lg border border-border-soft px-5 py-3 text-sm font-semibold text-white transition hover:border-stone-400"
-                >
-                  House clearance details
-                </a>
-                <a
-                  href="/landlord-end-of-tenancy-clearance"
-                  className="text-sm text-text-main underline underline-offset-4 hover:text-white"
-                >
-                  Landlord &amp; end-of-tenancy
-                </a>
+                <p className="mt-4 text-text-main/85 leading-relaxed">
+                  {service.text}
+                </p>
+
+                <div className="mt-auto pt-7">
+                  <a
+                    href={service.href}
+                    className="inline-flex rounded-lg border border-border-soft px-5 py-3 text-sm font-semibold text-white transition hover:border-stone-400"
+                  >
+                    {service.cta}
+                  </a>
+                </div>
+
               </div>
 
-            </div>
-
-          </article>
+            </article>
+          ))}
 
         </div>
 
