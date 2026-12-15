@@ -98,6 +98,7 @@ export default function About() {
         introduction="Crawford House Clearance is a house clearance business run by Gary Crawford from Banknock, near Falkirk. Most of the work is helping families, executors and solicitors clear a family home after a bereavement. When you call or message, you speak to Gary."
         imageSrc="/images/web/about_gary_portrait.webp"
         imageAlt="Gary Crawford, owner of Crawford House Clearance"
+        imagePosition="object-top"
       >
         <section className="py-20 md:py-24">
           <div className="max-w-6xl mx-auto px-6 grid gap-12 md:grid-cols-[1.3fr_1fr] md:items-start">

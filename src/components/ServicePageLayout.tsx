@@ -11,6 +11,8 @@ type ServicePageLayoutProps = {
   introduction: string
   imageSrc: string
   imageAlt: string
+  /** Tailwind object-position class for the hero image, e.g. "object-top" for portraits. */
+  imagePosition?: string
   children: ReactNode
 }
 
@@ -21,6 +23,7 @@ export default function ServicePageLayout({
   introduction,
   imageSrc,
   imageAlt,
+  imagePosition = "object-center",
   children,
 }: ServicePageLayoutProps) {
   return (
@@ -80,7 +83,7 @@ export default function ServicePageLayout({
                 <img
                   src={imageSrc}
                   alt={imageAlt}
-                  className="aspect-[4/3] h-full w-full object-cover"
+                  className={`aspect-[4/3] h-full w-full object-cover ${imagePosition}`}
                   fetchPriority="high"
                 />
               </figure>
