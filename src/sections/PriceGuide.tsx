@@ -9,7 +9,7 @@ const prices = [
 const contentsRoutes = [
   {
     title: "Reuse",
-    text: "Good furniture and household electricals go to local reuse charities and community projects.",
+    text: "Good furniture and household items are donated to local charities and community projects.",
   },
   {
     title: "Resell",

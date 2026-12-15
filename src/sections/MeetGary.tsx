@@ -44,6 +44,12 @@ export default function MeetGary() {
             at your photos, send a clear written quote, and keep you updated
             until the keys are handed back.
           </p>
+          <p className="mt-4 leading-relaxed text-text-main/85">
+            I also believe a house&rsquo;s contents deserve better than the
+            tip. Wherever I can, I reuse, repurpose or recycle what I clear,
+            and good furniture and household items go to local charities.
+            Landfill is the last resort.
+          </p>
 
           <ul className="mt-7 grid gap-3 sm:grid-cols-3">
             {credentials.map((item) => (
