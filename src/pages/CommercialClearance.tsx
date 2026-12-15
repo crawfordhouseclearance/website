@@ -111,7 +111,7 @@ export default function CommercialClearance() {
         breadcrumbLabel="Commercial clearance"
         eyebrow="Falkirk, Stirling and Central Scotland"
         title="Commercial property clearance"
-        introduction="House clearance is our main work. We also take on smaller commercial jobs in Falkirk, Stirling and Cumbernauld, clearing furniture, stock and removable fittings from offices, shops and units. Tell us what needs clearing and we'll let you know if we can help."
+        introduction="As well as house clearance, we take on smaller commercial jobs in Falkirk, Stirling and Cumbernauld, clearing furniture, stock and removable fittings from offices, shops and units. Tell us what needs clearing and we'll let you know if we can help."
         imageSrc="/images/web/service_commercial_01.webp"
         imageAlt="Items stacked outside a building entrance before clearance"
       >

@@ -76,7 +76,7 @@ const facts = [
   ["Owner", "Gary Crawford"],
   ["Based in", "Banknock, near Falkirk"],
   ["Trading since", "2025"],
-  ["Main service", "Probate and executry house clearance"],
+  ["Services", "Probate, executry and house clearance"],
   ["Waste carrier", "SEPA registration WCR/R/3023449"],
   ["Insurance", "£2 million public liability"],
   ["Phone and WhatsApp", "07459 420152"],
@@ -105,9 +105,8 @@ export default function About() {
             <div>
               <h2 className="text-3xl font-semibold text-white">What we clear</h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Probate and executry house clearance is the main service. Gary
-                agrees what the family wants to keep before anything is taken
-                away. He can arrange access and keys with the executor,
+                For probate and executry clearances, Gary agrees what the
+                family wants to keep before anything is taken away. He can arrange access and keys with the executor,
                 solicitor or estate agent, and work around a sale or handover
                 date.
               </p>
@@ -175,8 +174,7 @@ export default function About() {
               <p className="mt-5 leading-relaxed text-text-muted">
                 Gary can quote from photos or visit the property free of
                 charge. The written quote lists what will be removed, what
-                stays and the price. The resale value of any items comes off
-                the clearance price.
+                stays and the price.
               </p>
               <p className="mt-5 leading-relaxed text-text-muted">
                 Typical prices are shown on the{" "}

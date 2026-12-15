@@ -65,7 +65,7 @@ const processSteps = [
   {
     number: "03",
     title: "Get a written quote",
-    text: "Your quote lists what goes, what stays and the price. We deduct the resale value of any items.",
+    text: "Your quote lists what goes, what stays and the price.",
   },
   {
     number: "04",
@@ -93,7 +93,7 @@ const faqs = [
   {
     question: "How much does a house clearance cost?",
     answer:
-      "It depends on the size of the property and how much is in it. As a guide, a single room, loft or garage starts from £150 and a 3-bedroom house is typically £700 to £1,400. We quote for each job and deduct the resale value of any items.",
+      "It depends on the size of the property and how much is in it. As a guide, a single room, loft or garage starts from £150 and a 3-bedroom house is typically £700 to £1,400. We quote for each job individually.",
   },
   {
     question: "What happens to the items you remove?",

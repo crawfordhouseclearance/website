@@ -54,7 +54,7 @@ function CoatbridgeServiceJsonLd() {
 const clearanceServices = [
   {
     title: "Probate and executry clearance",
-    text: "Probate and executry clearance is our main service. We ask the family, executor or solicitor what to keep and when the house needs to be ready.",
+    text: "We ask the family, executor or solicitor what to keep and when the house needs to be ready.",
   },
   {
     title: "Full house clearance",
@@ -82,12 +82,12 @@ const faqs = [
   {
     question: "How much does a house clearance in Coatbridge cost?",
     answer:
-      "We quote for each job individually. As a guide, a loft or garage starts from £150, a 2-bedroom house is typically £450 to £900 and a 3-bedroom house £700 to £1,400. We deduct the resale value of any items from the price.",
+      "We quote for each job individually. As a guide, a loft or garage starts from £150, a 2-bedroom house is typically £450 to £900 and a 3-bedroom house £700 to £1,400.",
   },
   {
     question: "Can you clear a house in Coatbridge or Airdrie for an executor?",
     answer:
-      "Yes. Probate and executry clearance is our main service. We work with the family member, executor or solicitor dealing with the estate. If you're selling the house once you have confirmation, tell us the sale date so we can plan around it.",
+      "Yes. We work with the family member, executor or solicitor dealing with the estate. If you're selling the house once you have confirmation, tell us the sale date so we can plan around it.",
   },
   {
     question: "Can you clear just the loft or the garage?",
@@ -193,8 +193,7 @@ export default function CoatbridgeHouseClearance() {
                 ))}
               </dl>
               <p className="mt-6 leading-relaxed text-text-muted">
-                We quote for each job individually and deduct the resale value
-                of any items.
+                We quote for each job individually.
               </p>
             </aside>
           </div>

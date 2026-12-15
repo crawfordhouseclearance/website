@@ -1,7 +1,7 @@
 const probateIncludes = [
   "We work with you or your solicitor",
   "We plan around viewings, handover and sale dates",
-  "We set aside suitable items for donation or resale",
+  "Good, usable items go to local charities",
 ] as const
 
 const otherServices = [
@@ -79,11 +79,7 @@ export default function Services() {
 
           <div className="p-7 md:p-10">
 
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-cta/80">
-              Our main service
-            </p>
-
-            <h3 className="mt-3 text-2xl font-semibold text-white md:text-3xl">
+            <h3 className="text-2xl font-semibold text-white md:text-3xl">
               Probate &amp; executry house clearance
             </h3>
 

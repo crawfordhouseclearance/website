@@ -79,12 +79,12 @@ const faqs = [
   {
     question: "Can you clear a property after a bereavement or for an executor?",
     answer:
-      "Yes. Probate and executry clearance is our main service. We take instructions from the family member, executor or solicitor dealing with the estate, and agree access, items to keep and the handover date.",
+      "Yes. We take instructions from the family member, executor or solicitor dealing with the estate, and agree access, items to keep and the handover date.",
   },
   {
     question: "How much does a house clearance in Cumbernauld cost?",
     answer:
-      "We quote for each job individually. As a guide, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900. We deduct the resale value of any items from the price.",
+      "We quote for each job individually. As a guide, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900.",
   },
   {
     question: "Do you cover towns near Cumbernauld?",

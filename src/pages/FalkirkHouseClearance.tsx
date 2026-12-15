@@ -79,7 +79,7 @@ const faqs = [
   {
     question: "Can you help us clear a family home in Falkirk after a bereavement?",
     answer:
-      "Yes. Probate and executry clearance is our main service. We work with the family, executor or solicitor, set aside anything to be kept, and fit the work around sale or handover dates.",
+      "Yes. We work with the family, executor or solicitor, set aside anything to be kept, and fit the work around sale or handover dates.",
   },
   {
     question: "Do you cover Bo'ness and Linlithgow?",
@@ -94,7 +94,7 @@ const faqs = [
   {
     question: "How much does a house clearance in Falkirk cost?",
     answer:
-      "We quote for each job individually. As a guide, a single room, loft or garage starts from £150 and a 3-bedroom house is typically £700 to £1,400. We deduct the resale value of any items from the price.",
+      "We quote for each job individually. As a guide, a single room, loft or garage starts from £150 and a 3-bedroom house is typically £700 to £1,400.",
   },
   {
     question: "What happens to the contents?",

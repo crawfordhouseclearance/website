@@ -67,7 +67,7 @@ const processSteps = [
   {
     number: "03",
     title: "Get a written quote",
-    text: "You get a fixed written quote covering the work, access, keys and handover. Saleable items can reduce the price.",
+    text: "You get a fixed written quote covering the work, access, keys and handover.",
   },
   {
     number: "04",
@@ -85,7 +85,7 @@ const faqs = [
   {
     question: "Can you set aside things the family wants to keep?",
     answer:
-      "Yes. Before we start, tell us which belongings to leave. We can also set aside suitable items for donation or resale.",
+      "Yes. Before we start, tell us which belongings to leave.",
   },
   {
     question: "Can you work around viewings or a property handover?",
@@ -100,7 +100,7 @@ const faqs = [
   {
     question: "Can the value of the contents reduce the cost?",
     answer:
-      "Yes. We take the resale value of furniture and other items off the quote. Good items we can't sell go to local reuse charities.",
+      "It can. If anything can be resold, we take that into account in your quote. Good items we can't sell go to local charities.",
   },
   {
     question: "Where do you take the waste?",
@@ -211,7 +211,7 @@ export default function ProbateHouseClearance() {
                 <li>Furniture, general contents and white goods</li>
                 <li>Lofts, garages, sheds and outbuildings</li>
                 <li>Setting aside the belongings you identify</li>
-                <li>Putting suitable items aside for donation or resale</li>
+                <li>Taking good, usable items to local charities</li>
                 <li>Sweeping the agreed areas ready for a sale, viewing or handover</li>
               </ul>
             </div>

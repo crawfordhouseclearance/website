@@ -89,7 +89,7 @@ const faqs = [
   {
     question: "How much does an end-of-tenancy clearance cost?",
     answer:
-      "We quote for each job individually and can use photos sent by WhatsApp. As a guide, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900. We deduct the resale value of any items.",
+      "We quote for each job individually and can use photos sent by WhatsApp. As a guide, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900.",
   },
   {
     question: "Will I get a waste transfer note?",
@@ -193,8 +193,7 @@ export default function LandlordEndOfTenancyClearance() {
                 Where the contents go
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                We donate usable items to local charities or sell them and
-                deduct their resale value from the price. We take waste to
+                We take good, usable items to local charities. We take waste to
                 licensed sites and give you a waste transfer note for your
                 records. Crawford House Clearance is a SEPA-registered waste
                 carrier with £2 million public liability insurance.

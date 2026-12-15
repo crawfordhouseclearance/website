@@ -109,11 +109,6 @@ const faqs = [
       "We list those items in the quote and check the list on the day. The named contact should tell us about any changes.",
   },
   {
-    question: "Can the value of the contents reduce the cost?",
-    answer:
-      "Yes. We deduct the resale value from the price. Good items we can't sell go to local charities and community projects.",
-  },
-  {
     question: "Do you provide a waste transfer note?",
     answer:
       "Yes. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, with £2 million public liability insurance. Waste goes to licensed sites and you get a waste transfer note.",

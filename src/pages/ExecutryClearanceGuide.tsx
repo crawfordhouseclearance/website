@@ -163,7 +163,7 @@ export default function ExecutryClearanceGuide() {
               Clearing the house for the executor
             </h2>
             <p className="mt-5 leading-relaxed text-text-muted">
-              Probate and executry clearance is our main service. We agree what
+              We agree what
               to keep with the family, executor or solicitor and work around
               sale or handover dates. We take good furniture and household items
               to local charities and the rest to licensed sites. You get a waste

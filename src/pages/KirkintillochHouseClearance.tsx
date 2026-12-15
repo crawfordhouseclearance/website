@@ -81,12 +81,12 @@ const faqs = [
   {
     question: "How much does a house clearance in Kirkintilloch cost?",
     answer:
-      "We quote for each job individually. As a guide, a 1-bedroom flat is typically £300 to £600, a 3-bedroom house £700 to £1,400 and a home with 4 or more bedrooms from £1,200. We deduct the resale value of any items from the price.",
+      "We quote for each job individually. As a guide, a 1-bedroom flat is typically £300 to £600, a 3-bedroom house £700 to £1,400 and a home with 4 or more bedrooms from £1,200.",
   },
   {
     question: "Can you help us clear a parent's home?",
     answer:
-      "Yes. Probate and executry clearance is our main service. We take instructions from the family member, executor or solicitor dealing with the estate. We set aside what the family wants to keep before we remove anything.",
+      "Yes. We take instructions from the family member, executor or solicitor dealing with the estate. We set aside what the family wants to keep before we remove anything.",
   },
   {
     question: "We're downsizing. Can you take just the things we're leaving behind?",

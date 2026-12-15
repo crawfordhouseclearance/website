@@ -89,8 +89,7 @@ export default function PriceGuide({
             <p className="mt-5 text-sm leading-relaxed text-text-main/80">
               The price depends on how much there is to clear, any special
               disposal needs and access. Stairs, parking and the distance to the
-              van can all affect the cost. Items we can sell bring the price
-              down.
+              van can all affect the cost.
             </p>
 
             <div className="mt-auto pt-7">
