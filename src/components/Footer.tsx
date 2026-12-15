@@ -62,6 +62,18 @@ function Footer() {
             House Clearance in Cumbernauld
           </a>
           <a
+            href="/house-clearance-coatbridge"
+            className="underline-offset-4 hover:text-white hover:underline"
+          >
+            House Clearance in Coatbridge
+          </a>
+          <a
+            href="/house-clearance-kirkintilloch"
+            className="underline-offset-4 hover:text-white hover:underline"
+          >
+            House Clearance in Kirkintilloch
+          </a>
+          <a
             href="/commercial-clearance"
             className="underline-offset-4 hover:text-white hover:underline"
           >

@@ -27,6 +27,14 @@
       "destination": "/house-clearance-cumbernauld.html"
     },
     {
+      "source": "/house-clearance-coatbridge",
+      "destination": "/house-clearance-coatbridge.html"
+    },
+    {
+      "source": "/house-clearance-kirkintilloch",
+      "destination": "/house-clearance-kirkintilloch.html"
+    },
+    {
       "source": "/commercial-clearance",
       "destination": "/commercial-clearance.html"
     },

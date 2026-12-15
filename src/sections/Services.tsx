@@ -28,6 +28,14 @@ export default function Services() {
             ,{" "}
             <a href="/house-clearance-cumbernauld" className="text-white underline underline-offset-4 hover:text-cta">
               Cumbernauld
+            </a>
+            ,{" "}
+            <a href="/house-clearance-coatbridge" className="text-white underline underline-offset-4 hover:text-cta">
+              Coatbridge
+            </a>
+            ,{" "}
+            <a href="/house-clearance-kirkintilloch" className="text-white underline underline-offset-4 hover:text-cta">
+              Kirkintilloch
             </a>{" "}
             and the outskirts of Glasgow.
           </p>

@@ -14,8 +14,8 @@ function CumbernauldServiceJsonLd() {
       serviceType: "House clearance",
       url: PAGE_URL,
       description:
-        "House clearance in Cumbernauld, Kilsyth, Kirkintilloch, Bishopbriggs, Airdrie and Coatbridge, including probate and executry clearances and partial clearances of rooms, lofts and garages.",
-      areaServed: ["Cumbernauld", "Kilsyth", "Kirkintilloch", "Bishopbriggs", "Airdrie", "Coatbridge", "Central Scotland"],
+        "House clearance in Cumbernauld, Kilsyth, Condorrat and Croy, including probate and executry clearances and partial clearances of rooms, lofts and garages.",
+      areaServed: ["Cumbernauld", "Kilsyth", "Condorrat", "Croy", "Central Scotland"],
       provider: {
         "@type": "LocalBusiness",
         name: "Crawford House Clearance",
@@ -89,7 +89,7 @@ const faqs = [
   {
     question: "Do you cover towns near Cumbernauld?",
     answer:
-      "Yes. We cover Kilsyth, Kirkintilloch, Bishopbriggs, Airdrie and Coatbridge, as well as Falkirk and Stirling. Send the postcode and we will confirm.",
+      "Yes. We cover Kilsyth, Condorrat and Croy, as well as Falkirk and Stirling. For Kirkintilloch, Lenzie and Bishopbriggs, or Coatbridge, Airdrie and Chryston, see our pages for those areas. Send the postcode and we will confirm.",
   },
 ] as const
 
@@ -106,7 +106,7 @@ export default function CumbernauldHouseClearance() {
         breadcrumbLabel="House Clearance in Cumbernauld"
         eyebrow="Cumbernauld, Kilsyth and nearby towns"
         title="House Clearance in Cumbernauld"
-        introduction="House clearance in Cumbernauld, Kilsyth, Kirkintilloch, Airdrie and Coatbridge, including probate and executry clearances, whole homes and single rooms, lofts and garages. You get a written quote before we start."
+        introduction="House clearance in Cumbernauld, Kilsyth, Condorrat and Croy, including probate and executry clearances, whole homes and single rooms, lofts and garages. You get a written quote before we start."
         imageSrc="/images/web/case_domestic_bedroom_before_full.webp"
         imageAlt="Bedroom before a domestic property clearance"
       >
@@ -195,9 +195,20 @@ export default function CumbernauldHouseClearance() {
           <div className="max-w-4xl mx-auto px-6">
             <div className="mb-12 text-center">
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">Service area</p>
-              <h2 className="text-3xl font-semibold text-white">Cumbernauld and the Outskirts of Glasgow</h2>
+              <h2 className="text-3xl font-semibold text-white">Cumbernauld, Kilsyth, Condorrat and Croy</h2>
               <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-text-muted">
-                From our base in nearby Banknock, we cover Cumbernauld and the north and east outskirts of Glasgow, as well as Falkirk and Stirling. Send the postcode and a short description of the work, and we will confirm we cover it.
+                From our base in nearby Banknock, we cover Cumbernauld, Kilsyth, Condorrat and Croy, as well as Falkirk and Stirling. Send the postcode and a short description of the work, and we will confirm we cover it.
+              </p>
+              <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-text-muted">
+                Closer to Glasgow? See our{" "}
+                <a href="/house-clearance-kirkintilloch" className="text-stone-200 underline underline-offset-4 hover:text-white">
+                  Kirkintilloch page
+                </a>{" "}
+                for Lenzie, Bishopbriggs, Bearsden and Milngavie, or our{" "}
+                <a href="/house-clearance-coatbridge" className="text-stone-200 underline underline-offset-4 hover:text-white">
+                  Coatbridge page
+                </a>{" "}
+                for Airdrie, Chryston, Stepps and Moodiesburn.
               </p>
             </div>
 

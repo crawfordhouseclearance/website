@@ -36,6 +36,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.crawfordhouseclearance.co.uk/house-clearance-coatbridge</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.crawfordhouseclearance.co.uk/house-clearance-kirkintilloch</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.crawfordhouseclearance.co.uk/commercial-clearance</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

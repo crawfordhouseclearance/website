@@ -56,8 +56,22 @@ const stirlingHouseClearance: PageMeta = {
 const cumbernauldHouseClearance: PageMeta = {
   title: "House Clearance Cumbernauld & Kilsyth | Crawford",
   description:
-    "House clearance in Cumbernauld, Kilsyth, Kirkintilloch and Airdrie: probate and executry clearances, whole homes, rooms, lofts and garages. Free quotes.",
+    "House clearance in Cumbernauld, Kilsyth, Condorrat and Croy: probate and executry clearances, whole homes, rooms, lofts and garages. Free quotes.",
   path: "/house-clearance-cumbernauld",
+}
+
+const coatbridgeHouseClearance: PageMeta = {
+  title: "House Clearance Coatbridge, Airdrie & Chryston | Crawford",
+  description:
+    "Probate, executry and house clearance in Coatbridge, Airdrie, Chryston, Stepps and Moodiesburn. Lofts, garages and rented homes too. Free quotes from photos.",
+  path: "/house-clearance-coatbridge",
+}
+
+const kirkintillochHouseClearance: PageMeta = {
+  title: "House Clearance Kirkintilloch & Bishopbriggs | Crawford",
+  description:
+    "Probate, executry and house clearance in Kirkintilloch, Lenzie, Bishopbriggs, Bearsden and Milngavie. Family homes, downsizing and lofts. Free quotes.",
+  path: "/house-clearance-kirkintilloch",
 }
 
 const commercialClearance: PageMeta = {
@@ -129,6 +143,8 @@ export type PublicPageMetaKey =
   | "house-clearance-falkirk"
   | "house-clearance-stirling"
   | "house-clearance-cumbernauld"
+  | "house-clearance-coatbridge"
+  | "house-clearance-kirkintilloch"
   | "commercial-clearance"
   | "landlord-end-of-tenancy-clearance"
   | "professionals"
@@ -146,6 +162,8 @@ const byKey: Record<PublicPageMetaKey, PageMeta> = {
   "house-clearance-falkirk": falkirkHouseClearance,
   "house-clearance-stirling": stirlingHouseClearance,
   "house-clearance-cumbernauld": cumbernauldHouseClearance,
+  "house-clearance-coatbridge": coatbridgeHouseClearance,
+  "house-clearance-kirkintilloch": kirkintillochHouseClearance,
   "commercial-clearance": commercialClearance,
   "landlord-end-of-tenancy-clearance": landlordEndOfTenancyClearance,
   professionals,
