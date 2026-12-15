@@ -116,7 +116,7 @@ const faqs = [
   {
     question: "Do you provide a waste transfer note?",
     answer:
-      "Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, with £2 million public liability insurance. Waste goes to licensed sites and you get a waste transfer note.",
+      "Yes. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, with £2 million public liability insurance. Waste goes to licensed sites and you get a waste transfer note.",
   },
 ] as const
 
