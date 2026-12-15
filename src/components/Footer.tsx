@@ -44,6 +44,12 @@ function Footer() {
             Probate &amp; Executry Clearance
           </a>
           <a
+            href="/executry-house-clearance-guide"
+            className="underline-offset-4 hover:text-white hover:underline"
+          >
+            Executry Clearance Guide
+          </a>
+          <a
             href="/house-clearance-falkirk"
             className="underline-offset-4 hover:text-white hover:underline"
           >

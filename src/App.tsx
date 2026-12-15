@@ -28,6 +28,7 @@ import FalkirkHouseClearance from "./pages/FalkirkHouseClearance"
 import StirlingHouseClearance from "./pages/StirlingHouseClearance"
 import CumbernauldHouseClearance from "./pages/CumbernauldHouseClearance"
 import CoatbridgeHouseClearance from "./pages/CoatbridgeHouseClearance"
+import ExecutryClearanceGuide from "./pages/ExecutryClearanceGuide"
 import KirkintillochHouseClearance from "./pages/KirkintillochHouseClearance"
 import CommercialClearance from "./pages/CommercialClearance"
 import HouseClearance from "./pages/HouseClearance"
@@ -154,6 +155,7 @@ export function AppRoutes() {
       <Route path="/house-clearance-stirling" element={<StirlingHouseClearance />} />
       <Route path="/house-clearance-cumbernauld" element={<CumbernauldHouseClearance />} />
       <Route path="/house-clearance-coatbridge" element={<CoatbridgeHouseClearance />} />
+      <Route path="/executry-house-clearance-guide" element={<ExecutryClearanceGuide />} />
       <Route path="/house-clearance-kirkintilloch" element={<KirkintillochHouseClearance />} />
       <Route path="/commercial-clearance" element={<CommercialClearance />} />
       <Route

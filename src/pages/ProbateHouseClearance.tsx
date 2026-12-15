@@ -186,6 +186,14 @@ export default function ProbateHouseClearance() {
                 confirmation, the Scottish equivalent of probate. We
                 don&apos;t give legal advice, but we fit the clearance around
                 the executor&apos;s instructions, deadlines and handover dates.
+                Our{" "}
+                <a
+                  href="/executry-house-clearance-guide"
+                  className="text-stone-200 underline underline-offset-4 hover:text-white"
+                >
+                  guide to clearing a house during executry
+                </a>{" "}
+                covers authority, valuing the contents and Council Tax.
               </p>
               <a
                 href="https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland/guide-to-dealing-with-a-deceaseds-estate-in-scotland"

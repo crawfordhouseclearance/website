@@ -67,6 +67,13 @@ const coatbridgeHouseClearance: PageMeta = {
   path: "/house-clearance-coatbridge",
 }
 
+const executryHouseClearanceGuide: PageMeta = {
+  title: "Clearing a House During Executry in Scotland | Crawford",
+  description:
+    "A plain-English guide for executors: who can authorise a house clearance, valuing contents for confirmation, and Council Tax and tenancy deadlines.",
+  path: "/executry-house-clearance-guide",
+}
+
 const kirkintillochHouseClearance: PageMeta = {
   title: "House Clearance Kirkintilloch & Bishopbriggs | Crawford",
   description:
@@ -144,6 +151,7 @@ export type PublicPageMetaKey =
   | "house-clearance-stirling"
   | "house-clearance-cumbernauld"
   | "house-clearance-coatbridge"
+  | "executry-house-clearance-guide"
   | "house-clearance-kirkintilloch"
   | "commercial-clearance"
   | "landlord-end-of-tenancy-clearance"
@@ -163,6 +171,7 @@ const byKey: Record<PublicPageMetaKey, PageMeta> = {
   "house-clearance-stirling": stirlingHouseClearance,
   "house-clearance-cumbernauld": cumbernauldHouseClearance,
   "house-clearance-coatbridge": coatbridgeHouseClearance,
+  "executry-house-clearance-guide": executryHouseClearanceGuide,
   "house-clearance-kirkintilloch": kirkintillochHouseClearance,
   "commercial-clearance": commercialClearance,
   "landlord-end-of-tenancy-clearance": landlordEndOfTenancyClearance,
