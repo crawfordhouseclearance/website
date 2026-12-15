@@ -88,7 +88,7 @@ export default function Jobs() {
     {
       location: "Larbert",
       jobType: "Garage Clearance",
-      category: "Commercial",
+      category: "Domestic",
       context:
         "Garage and outbuilding clearance completed in Larbert.\nGeneral waste taken to licensed waste facilities.\nSpace left clear and usable again.",
       description: "",

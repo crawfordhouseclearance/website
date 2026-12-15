@@ -135,13 +135,13 @@ export default function JobModal({
         )}
 
         {description ? (
-          <p className="mb-4 text-sm leading-relaxed text-stone-400 max-md:mb-4 md:mb-6">
+          <p className="mb-4 text-sm leading-relaxed text-text-muted max-md:mb-4 md:mb-6">
             {description}
           </p>
         ) : null}
 
         {details ? (
-          <p className="mb-4 text-sm leading-relaxed text-stone-400 max-md:mb-4 md:mb-6">
+          <p className="mb-4 text-sm leading-relaxed text-text-muted max-md:mb-4 md:mb-6">
             {details}
           </p>
         ) : null}
@@ -149,18 +149,27 @@ export default function JobModal({
         <div
           className="mx-auto mt-3 grid max-w-[min(100%,240px)] grid-cols-2 gap-2 md:mt-5 md:max-w-[440px] md:gap-3"
         >
-          {images.map((img) => (
-            <div
+          {images.map((img) => {
+            const label = ["Before", "After"].find((word) => img.alt.startsWith(word))
+            return (
+
+            <figure
               key={img.src}
-              className="aspect-[4/5] overflow-hidden rounded-lg"
+              className="relative aspect-[4/5] overflow-hidden rounded-lg"
             >
               <img
                 src={img.src}
                 alt={img.alt}
                 className="h-full w-full object-cover object-center"
               />
-            </div>
-          ))}
+              {label ? (
+                <figcaption className="absolute bottom-2 left-2 rounded bg-black/70 px-2 py-0.5 text-xs font-semibold text-white">
+                  {label}
+                </figcaption>
+              ) : null}
+            </figure>
+            )
+          })}
         </div>
 
       </div>

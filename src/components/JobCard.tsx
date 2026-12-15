@@ -81,8 +81,22 @@ export default function JobCard({
           <div className="flex-1 min-h-0" aria-hidden="true" />
 
           <div className="grid grid-cols-2 gap-3 shrink-0">
-            <img src={previewBefore} alt={previewBeforeAlt} className="rounded-lg w-full aspect-[4/3] object-cover" />
-            <img src={previewAfter} alt={previewAfterAlt} className="rounded-lg w-full aspect-[4/3] object-cover" />
+            {[
+              { label: "Before", src: previewBefore, alt: previewBeforeAlt },
+              { label: "After", src: previewAfter, alt: previewAfterAlt },
+            ].map((image) => (
+              <figure key={image.label} className="relative">
+                <img
+                  src={image.src}
+                  alt={image.alt}
+                  loading="lazy"
+                  className="rounded-lg w-full aspect-[4/3] object-cover"
+                />
+                <figcaption className="absolute bottom-2 left-2 rounded bg-black/70 px-2 py-0.5 text-xs font-semibold text-white">
+                  {image.label}
+                </figcaption>
+              </figure>
+            ))}
           </div>
 
           <span
