@@ -98,7 +98,7 @@ const professionals: PageMeta = {
 const adContact: PageMeta = {
   title: "Get a Quote | Crawford House Clearance",
   description:
-    "Request a quote for probate, domestic or commercial house clearance across Falkirk, Stirling and Central Scotland.",
+    "Request a free quote for probate, executry or house clearance across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow.",
   path: "/ad-contact",
   robots: "noindex, follow",
 }
@@ -106,7 +106,7 @@ const adContact: PageMeta = {
 const adContactThanks: PageMeta = {
   title: "Contact Received | Crawford House Clearance",
   description:
-    "Thank you — your enquiry has been received. Crawford House Clearance will be in touch shortly.",
+    "Thank you. Your enquiry has been received and Crawford House Clearance will be in touch shortly.",
   path: "/ad-contact/thanks",
   robots: "noindex, follow",
 }
