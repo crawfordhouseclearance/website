@@ -11,7 +11,7 @@ export default function Hero() {
       <img
         src="/images/web/home-hero-house-clearance.webp"
         className="absolute inset-0 w-full h-full object-cover max-sm:object-[68%_50%] sm:object-[50%_50%] brightness-[0.93] saturate-[0.9]"
-        alt="Residential property in Central Scotland illustrating house clearance work"
+        alt="Clearance van outside a stone house in Central Scotland"
       />
 
       {/* Gradient Overlay */}
@@ -23,13 +23,13 @@ export default function Hero() {
       >
 
         <h1 className="text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-white max-md:leading-[1.1] md:leading-tight drop-shadow-sm">
-          Probate & House Clearance
+          Probate & house clearance
         </h1>
 
         <p className="mt-3 md:mt-5 text-text-main text-base md:text-lg max-md:leading-[1.4] md:leading-relaxed drop-shadow-sm">
-          Respectful clearances for families, executors and solicitors, plus full
-          and partial house clearances across Falkirk, Stirling, Cumbernauld and
-          the outskirts of Glasgow.
+          We help families, executors and solicitors clear homes after a
+          bereavement. We also offer full and partial house clearance across
+          Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow.
         </p>
 
         <div className="mt-4 md:mt-7 flex flex-wrap justify-center gap-3 md:justify-start">

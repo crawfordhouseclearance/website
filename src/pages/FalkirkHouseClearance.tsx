@@ -14,7 +14,7 @@ function FalkirkServiceJsonLd() {
       serviceType: "House clearance",
       url: PAGE_URL,
       description:
-        "House clearance in Falkirk and nearby towns, including probate and executry clearances and single rooms, lofts and garages, with a written quote before work starts.",
+        "House clearance in Falkirk and nearby towns. We handle probate and executry clearances and clear single rooms, lofts and garages. You get a written quote before we start.",
       areaServed: ["Falkirk", "Larbert", "Grangemouth", "Polmont", "Denny", "Bonnybridge", "Bo'ness", "Linlithgow", "Central Scotland"],
       provider: {
         "@type": "LocalBusiness",
@@ -54,30 +54,30 @@ function FalkirkServiceJsonLd() {
 const services = [
   {
     title: "Probate and executry clearance",
-    text: "Careful clearance of a family home after a death. We work with the family, executor or solicitor on what stays and when the property needs to be ready.",
+    text: "We help families clear a home after a bereavement. We ask the family, executor or solicitor what to keep and when the house needs to be ready.",
   },
   {
     title: "Full and partial house clearance",
-    text: "Whole houses or selected rooms, including furniture, white goods and household contents.",
+    text: "We remove furniture, white goods and household contents from the whole house or just the rooms you choose.",
   },
   {
     title: "Lofts, garages and sheds",
-    text: "Stored contents cleared so you can use the space again or include it in a sale.",
+    text: "We clear stored belongings so you can use the space again or include it in a sale.",
   },
   {
     title: "Landlord and end-of-tenancy clearance",
-    text: "Furniture and belongings left by a tenant removed so the property is ready for cleaning, repairs or re-letting.",
+    text: "We remove furniture and belongings left by the tenant so the property is ready for cleaning, repairs or re-letting.",
   },
 ] as const
 
 const faqs = [
   {
-    question: "Do you do full and partial house clearances in Falkirk?",
+    question: "Can you clear all or part of a house in Falkirk?",
     answer:
       "Yes. We clear whole houses, selected rooms, lofts, garages and sheds. The quote lists exactly what is included.",
   },
   {
-    question: "Can you clear a house in Falkirk after a death?",
+    question: "Can you help us clear a family home in Falkirk after a bereavement?",
     answer:
       "Yes. Probate and executry clearance is our main service. We work with the family, executor or solicitor, set aside anything to be kept, and fit the work around sale or handover dates.",
   },
@@ -94,12 +94,12 @@ const faqs = [
   {
     question: "How much does a house clearance in Falkirk cost?",
     answer:
-      "Every job is quoted individually. As a guide, a single room, loft or garage starts from £150 and a 3-bedroom house is typically £700 to £1,400. Items with resale value come off the price.",
+      "We quote for each job individually. As a guide, a single room, loft or garage starts from £150 and a 3-bedroom house is typically £700 to £1,400. We deduct the resale value of any items from the price.",
   },
   {
     question: "What happens to the contents?",
     answer:
-      "Good furniture and household items go to local charities and community projects, materials are recycled and the rest goes to licensed waste sites. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, and you get a waste transfer note.",
+      "We take good furniture and household items to local charities and community projects. We recycle materials and take the rest to licensed waste sites. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449. You get a waste transfer note.",
   },
 ] as const
 
@@ -113,10 +113,10 @@ export default function FalkirkHouseClearance() {
       <FalkirkServiceJsonLd />
 
       <ServicePageLayout
-        breadcrumbLabel="House Clearance in Falkirk"
+        breadcrumbLabel="House clearance in Falkirk"
         eyebrow="Falkirk, Larbert, Grangemouth and nearby towns"
-        title="House Clearance in Falkirk"
-        introduction="House clearance in Falkirk, Larbert, Grangemouth, Polmont, Denny, Bonnybridge, Bo'ness and Linlithgow, from probate and executry clearances to single rooms, lofts and garages. We are based nearby in Banknock, and you get a written quote before we start."
+        title="House clearance in Falkirk"
+        introduction="We offer house clearance in Falkirk, Larbert, Grangemouth, Polmont, Denny, Bonnybridge, Bo'ness and Linlithgow. Based nearby in Banknock, we handle probate and executry clearances as well as single rooms, lofts and garages. You get a written quote before we start."
         imageSrc="/images/web/case_domestic_kitchen_before_full.webp"
         imageAlt="Kitchen before a domestic house clearance in Falkirk"
       >
@@ -127,12 +127,13 @@ export default function FalkirkHouseClearance() {
                 House clearance services
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Clearances Planned Around What Happens Next
+                What needs clearing?
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                You might need a house cleared after a death, before a move or
-                sale, between tenancies, or simply to free up a room. We start
-                by finding out what must stay and what should go.
+                You might be sorting out a relative&rsquo;s home, preparing for
+                a move or sale, or getting a house ready between tenancies. Even
+                if you only need one room cleared, we start by asking what
+                you&rsquo;d like to keep.
               </p>
             </div>
 
@@ -159,14 +160,12 @@ export default function FalkirkHouseClearance() {
                   Recent work in Falkirk
                 </p>
                 <h2 className="text-3xl font-semibold text-white">
-                  Partial House Clearance
+                  Partial house clearance
                 </h2>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  This job in Falkirk covered the main lived-in rooms. We
-                  cleared the kitchen and bedroom contents, took the waste to
-                  licensed facilities and left the rooms ready for the
-                  owner&apos;s next step, whether cleaning, re-letting or
-                  further work.
+                  We cleared the kitchen and bedroom of this Falkirk home and
+                  took the waste to licensed sites. The rooms were ready for the
+                  owner to arrange cleaning, re-letting or further work.
                 </p>
               </div>
 
@@ -202,7 +201,7 @@ export default function FalkirkHouseClearance() {
                   From enquiry to handover
                 </p>
                 <h2 className="text-3xl font-semibold text-white">
-                  A Straightforward Clearance Process
+                  How to arrange a house clearance
                 </h2>
                 <ol className="mt-8 space-y-6 text-text-muted">
                   <li>
@@ -215,14 +214,14 @@ export default function FalkirkHouseClearance() {
                   </li>
                   <li>
                     <span className="font-semibold text-white">3. We clear the property.</span>{" "}
-                    Reusable items go to local charities, the rest goes to licensed waste sites, and the cleared areas are swept.
+                    We take reusable items to local charities and the rest to licensed waste sites. We sweep the areas we&rsquo;ve cleared.
                   </li>
                 </ol>
               </div>
 
               <aside className="card-surface p-8">
                 <h3 className="text-xl font-semibold text-white">
-                  Falkirk and Nearby Coverage
+                  Falkirk and nearby towns
                 </h3>
                 <p className="mt-5 leading-relaxed text-text-muted">
                   We cover Falkirk, Larbert, Grangemouth, Polmont, Denny,
@@ -233,7 +232,7 @@ export default function FalkirkHouseClearance() {
                   SEPA-registered waste carrier, registration WCR/R/3023449.
                 </p>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  Clearing the home of someone who has died? See our{" "}
+                  For help clearing a relative&rsquo;s home, see our{" "}
                   <a
                     href="/probate-house-clearance"
                     className="text-stone-200 underline underline-offset-4 hover:text-white"
@@ -250,10 +249,10 @@ export default function FalkirkHouseClearance() {
         <section className="section-surface section-divider py-20 md:py-24">
           <div className="max-w-4xl mx-auto px-6">
             <p className="mb-3 text-center text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-              Practical questions
+              Costs and arrangements
             </p>
             <h2 className="text-center text-3xl font-semibold text-white">
-              House Clearance in Falkirk: FAQs
+              Questions about house clearance in Falkirk
             </h2>
 
             <div className="mt-10 space-y-4">

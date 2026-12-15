@@ -14,7 +14,7 @@ export type PageMeta = {
 const home: PageMeta = {
   title: "Probate & House Clearance | Falkirk, Stirling & Cumbernauld",
   description:
-    "Probate and executry house clearance, plus full and partial house clearances, across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow. SEPA-registered and fully insured.",
+    "Probate, executry, full and partial house clearance in Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow. SEPA-registered and fully insured.",
   path: "/",
 }
 
@@ -28,7 +28,7 @@ const privacy: PageMeta = {
 const probateHouseClearance: PageMeta = {
   title: "Probate & Executry House Clearance | Falkirk & Stirling",
   description:
-    "Probate and executry house clearance for families, executors and solicitors across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow. Free quotes, typical prices shown.",
+    "Probate and executry house clearance for families, executors and solicitors in Falkirk, Stirling, Cumbernauld and outer Glasgow. Typical prices and free quotes.",
   path: "/probate-house-clearance",
 }
 
@@ -42,21 +42,21 @@ const houseClearance: PageMeta = {
 const falkirkHouseClearance: PageMeta = {
   title: "House Clearance Falkirk | Crawford House Clearance",
   description:
-    "House clearance in Falkirk, Larbert, Denny, Grangemouth, Bo'ness and Linlithgow: probate and executry, whole homes, rooms and lofts. Free quotes from photos.",
+    "House clearance in Falkirk, Larbert, Denny, Grangemouth, Bo'ness and Linlithgow. Probate and executry, whole homes, rooms and lofts. Free quotes from photos.",
   path: "/house-clearance-falkirk",
 }
 
 const stirlingHouseClearance: PageMeta = {
   title: "House & Probate Clearance Stirling | Crawford",
   description:
-    "House clearance in Stirling, Bannockburn and Alloa: probate and executry clearances, whole homes, single rooms, lofts and garages. Free quotes from photos.",
+    "House clearance in Stirling, Bannockburn and Alloa. Probate and executry, whole homes, single rooms, lofts and garages. Free quotes from photos.",
   path: "/house-clearance-stirling",
 }
 
 const cumbernauldHouseClearance: PageMeta = {
   title: "House Clearance Cumbernauld & Kilsyth | Crawford",
   description:
-    "House clearance in Cumbernauld, Kilsyth, Condorrat and Croy: probate and executry clearances, whole homes, rooms, lofts and garages. Free quotes.",
+    "House clearance in Cumbernauld, Kilsyth, Condorrat and Croy. Probate and executry, whole homes, rooms, lofts and garages. Free quotes.",
   path: "/house-clearance-cumbernauld",
 }
 
@@ -70,7 +70,7 @@ const coatbridgeHouseClearance: PageMeta = {
 const executryHouseClearanceGuide: PageMeta = {
   title: "Clearing a House During Executry in Scotland | Crawford",
   description:
-    "A practical checklist for executors and families: getting a house ready for clearance, keepsakes, papers and key dates, and how we work around the estate.",
+    "Getting a family home ready for clearance during executry in Scotland? Use this checklist to agree what to keep, find important papers and plan key dates.",
   path: "/executry-house-clearance-guide",
 }
 
@@ -84,7 +84,7 @@ const kirkintillochHouseClearance: PageMeta = {
 const commercialClearance: PageMeta = {
   title: "Commercial Clearance Falkirk & Stirling | Crawford",
   description:
-    "Commercial clearance for offices, shops and units in Falkirk, Stirling and Cumbernauld. Furniture, stock and fittings removed by a SEPA-registered carrier.",
+    "Commercial clearance for offices, shops and units in Falkirk, Stirling and Cumbernauld. We remove furniture, stock and fittings as a SEPA-registered carrier.",
   path: "/commercial-clearance",
 }
 
@@ -113,7 +113,7 @@ const adContact: PageMeta = {
 const adContactThanks: PageMeta = {
   title: "Contact Received | Crawford House Clearance",
   description:
-    "Thank you. Your enquiry has been received and Crawford House Clearance will be in touch shortly.",
+    "Thank you for your enquiry. Crawford House Clearance will be in touch shortly.",
   path: "/ad-contact/thanks",
   robots: "noindex, follow",
 }
@@ -137,7 +137,7 @@ const ebayAuthDeclined: PageMeta = {
 const notFound: PageMeta = {
   title: "Page Not Found | Crawford House Clearance",
   description:
-    "The requested page could not be found. Return to Crawford House Clearance for services and contact details.",
+    "We couldn't find that page. Visit the Crawford House Clearance homepage for services and contact details.",
   path: "/404",
   canonical: false,
   robots: "noindex, follow",

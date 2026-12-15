@@ -102,7 +102,7 @@ export default function JobCard({
           <span
             className="bg-cta text-brand-deep px-4 py-2 rounded-lg text-sm font-semibold self-start hover:bg-cta-hover transition pointer-events-none shrink-0"
           >
-            View Details
+            View details
           </span>
 
         </div>

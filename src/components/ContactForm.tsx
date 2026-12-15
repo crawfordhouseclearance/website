@@ -69,7 +69,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
       !payload.propertyLocation ||
       !payload.details
     ) {
-      setErrorMessage("Please fill in all required fields.")
+      setErrorMessage("Please enter your name, email, property town or postcode and details of the clearance.")
       setStatus("error")
       return
     }
@@ -88,7 +88,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
 
       if (!r.ok) {
         setErrorMessage(
-          data.error ?? "Something went wrong. Please try again or call us.",
+          data.error ?? "We couldn't send your enquiry. Please try again or call us.",
         )
         setStatus("error")
         return
@@ -103,7 +103,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
       setStatus("success")
     } catch {
       setErrorMessage(
-        "Could not send your message. Please try again or call us.",
+        "We couldn't send your enquiry. Please try again or call us.",
       )
       setStatus("error")
     } finally {
@@ -122,8 +122,8 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
           Message sent
         </p>
         <p className="text-text-muted leading-relaxed">
-          Thank you. We have received your enquiry and will get back to you as
-          soon as possible. A confirmation has also been sent to your email.
+          Thank you for your enquiry. We&rsquo;ve sent you a confirmation email
+          and will get back to you as soon as possible.
         </p>
       </div>
     )
@@ -156,7 +156,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
 
         <div>
           <label className={labelClass} htmlFor="contact-phone">
-            Phone <span className="text-text-muted">(optional)</span>
+            Phone number <span className="text-text-muted">(optional)</span>
           </label>
 
           <input
@@ -166,7 +166,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
             autoComplete="tel"
             inputMode="tel"
             pattern="[0-9+\(\)\s\-]{7,20}"
-            title="Please enter a phone number using digits, spaces and +"
+            title="Enter a phone number using digits, spaces, brackets, hyphens or a plus sign"
             disabled={status === "loading"}
             className={inputClass}
           />
@@ -193,7 +193,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
 
       <div>
         <label className={labelClass} htmlFor="contact-location">
-          Property town or postcode
+          Town or postcode of the property
         </label>
 
         <input
@@ -202,7 +202,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
           name="propertyLocation"
           required
           autoComplete="postal-code"
-          placeholder="e.g. Falkirk or FK1"
+          placeholder="For example, Falkirk or FK1"
           disabled={status === "loading"}
           className={inputClass}
         />
@@ -233,7 +233,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
 
         <div>
           <label className={labelClass} htmlFor="contact-timing">
-            When does it need clearing? <span className="text-text-muted">(optional)</span>
+            When would you like the clearance? <span className="text-text-muted">(optional)</span>
           </label>
 
           <select
@@ -256,7 +256,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
 
       <div>
         <label className={labelClass} htmlFor="contact-details">
-          Details
+          What needs clearing?
         </label>
 
         <textarea
@@ -264,7 +264,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
           name="details"
           rows={5}
           required
-          placeholder="e.g. 3-bedroom house, everything to go except the kitchen appliances. Keys held by the solicitor."
+          placeholder="For example, a 3-bedroom house. Please clear everything except the kitchen appliances. The solicitor has the keys."
           disabled={status === "loading"}
           className={inputClass}
         ></textarea>

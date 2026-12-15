@@ -1,14 +1,14 @@
 const probateIncludes = [
-  "Working with you directly or through your solicitor",
-  "Fitted around viewings, handover and sale dates",
-  "Usable items separated for donation or resale",
+  "We work with you or your solicitor",
+  "We plan around viewings, handover and sale dates",
+  "We set aside suitable items for donation or resale",
 ] as const
 
 const otherServices = [
   {
     id: "domestic",
-    title: "Full & Partial House Clearance",
-    text: "Whole homes or single rooms, including lofts, garages and sheds, for moves, downsizing or a fresh start. Tell us what must stay and we work to that list.",
+    title: "Full & partial house clearance",
+    text: "We clear whole homes, single rooms, lofts, garages and sheds. If you're moving or downsizing, tell us what to leave and we'll work from your list.",
     image: "/images/web/service_domestic_1.webp",
     alt: "Living room with furniture and belongings before a house clearance",
     href: "/house-clearance",
@@ -16,8 +16,8 @@ const otherServices = [
   },
   {
     id: "landlord",
-    title: "Landlord & End-of-Tenancy Clearance",
-    text: "Furniture and belongings left behind between tenancies, removed so the property is ready for cleaning, repairs or re-letting. We work with landlords and letting agents.",
+    title: "Landlord & end-of-tenancy clearance",
+    text: "We work with landlords and letting agents to remove furniture and belongings between tenancies, ready for cleaning, repairs or re-letting.",
     image: "/images/web/service_domestic_04.webp",
     alt: "Empty bedroom ready for the next tenant after a clearance",
     href: "/landlord-end-of-tenancy-clearance",
@@ -34,11 +34,11 @@ export default function Services() {
         <div className="text-center">
 
           <h2 className="text-3xl font-semibold text-white">
-            How We Can Help
+            How we can help
           </h2>
 
           <p className="text-text-main/85 mt-4 mb-12 md:mb-14 max-w-2xl mx-auto leading-relaxed">
-            Fully insured, SEPA-registered clearances across{" "}
+            We&rsquo;re fully insured and SEPA-registered. We cover{" "}
             <a href="/house-clearance-falkirk" className="text-white underline underline-offset-4 hover:text-cta">
               Falkirk
             </a>
@@ -84,14 +84,13 @@ export default function Services() {
             </p>
 
             <h3 className="mt-3 text-2xl font-semibold text-white md:text-3xl">
-              Probate &amp; Executry House Clearance
+              Probate &amp; executry house clearance
             </h3>
 
             <p className="mt-4 text-text-main/85 leading-relaxed">
-              Clearing a loved one&rsquo;s home, handled with care. We agree what
-              stays and what goes before we start, and work to the timetable the
-              family or executor needs. In Scotland, settling an estate is called
-              executry, though most people know it as probate.
+              When a family home needs clearing after a bereavement, we start by
+              asking what you&rsquo;d like to keep. We agree what to take away
+              and work to the dates the family or executor gives us.
             </p>
 
             <ul className="mt-5 space-y-2 text-text-main/85">

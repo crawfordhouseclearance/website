@@ -32,23 +32,22 @@ export default function MeetGary() {
             Who you&rsquo;ll deal with
           </p>
           <h2 className="text-3xl font-semibold text-white">
-            Speak to Gary Directly
+            Speak to Gary directly
           </h2>
           <p className="mt-5 leading-relaxed text-text-main/85">
-            I&rsquo;m Gary Crawford. I set up Crawford House Clearance to give
-            families, executors and solicitors a clearance service that is
-            careful, straightforward and properly licensed.
+            I&rsquo;m Gary Crawford. I set up Crawford House Clearance to help
+            families, executors and solicitors clear homes with care. I&rsquo;m
+            a SEPA-registered waste carrier.
           </p>
           <p className="mt-4 leading-relaxed text-text-main/85">
             When you call or message, you speak to me. I&rsquo;ll visit or look
-            at your photos, send a clear written quote, and keep you updated
-            until the keys are handed back.
+            at your photos, give you a written quote and keep you updated until
+            I hand the keys back.
           </p>
           <p className="mt-4 leading-relaxed text-text-main/85">
-            I also believe a house&rsquo;s contents deserve better than the
-            tip. Wherever I can, I reuse, repurpose or recycle what I clear,
-            and good furniture and household items go to local charities.
-            Landfill is the last resort.
+            I take good furniture and household items to local charities. I
+            reuse, repurpose or recycle what I can and only use landfill as a
+            last resort.
           </p>
 
           <ul className="mt-7 grid gap-3 sm:grid-cols-3">

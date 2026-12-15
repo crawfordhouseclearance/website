@@ -54,19 +54,19 @@ function KirkintillochServiceJsonLd() {
 const clearanceServices = [
   {
     title: "Probate and executry clearance",
-    text: "Clearing a parent's or relative's home after a death. We work with the family, executor or solicitor and set aside anything the family wants to keep.",
+    text: "When a parent's or relative's home needs clearing, we work with the family, executor or solicitor. We set aside the belongings the family wants to keep.",
   },
   {
     title: "Downsizing and partial clearance",
-    text: "Moving to a smaller home? We clear the rooms, loft, garage or shed contents you are not taking and leave the rest in place.",
+    text: "Moving to a smaller home? We can take just the things you're leaving behind in the house, loft, garage or shed.",
   },
   {
     title: "Full house clearance",
-    text: "Furniture, white goods and household contents removed from the whole house or flat, then the rooms are swept.",
+    text: "We remove furniture, white goods and household contents from the whole house or flat, then sweep the rooms.",
   },
   {
     title: "Landlord and end-of-tenancy clearance",
-    text: "Items left after a tenancy removed so the property is ready for cleaning, repairs or the next tenant.",
+    text: "We take away items left at the end of a tenancy so the property is ready for cleaning, repairs or the next tenant.",
   },
 ] as const
 
@@ -81,15 +81,15 @@ const faqs = [
   {
     question: "How much does a house clearance in Kirkintilloch cost?",
     answer:
-      "Every job is quoted individually. As a guide, a 1-bedroom flat is typically £300 to £600, a 3-bedroom house £700 to £1,400 and a home with 4 or more bedrooms from £1,200. Items with resale value come off the price.",
+      "We quote for each job individually. As a guide, a 1-bedroom flat is typically £300 to £600, a 3-bedroom house £700 to £1,400 and a home with 4 or more bedrooms from £1,200. We deduct the resale value of any items from the price.",
   },
   {
-    question: "Can you help clear a parent's home after they have died?",
+    question: "Can you help us clear a parent's home?",
     answer:
-      "Yes. Probate and executry clearance is our main service. Tell us what the family wants to keep and we set it aside before anything is removed. We take instructions from whoever is dealing with the estate, whether that is a family member, executor or solicitor.",
+      "Yes. Probate and executry clearance is our main service. We take instructions from the family member, executor or solicitor dealing with the estate. We set aside what the family wants to keep before we remove anything.",
   },
   {
-    question: "We are downsizing. Can you clear only what we are not taking?",
+    question: "We're downsizing. Can you take just the things we're leaving behind?",
     answer:
       "Yes. We can clear selected rooms, the loft or the garage and leave everything else. The written quote lists exactly what is going, and good furniture goes to local charities and community projects.",
   },
@@ -115,10 +115,10 @@ export default function KirkintillochHouseClearance() {
       <KirkintillochServiceJsonLd />
 
       <ServicePageLayout
-        breadcrumbLabel="House Clearance in Kirkintilloch"
+        breadcrumbLabel="House clearance in Kirkintilloch"
         eyebrow="Kirkintilloch, Lenzie, Bishopbriggs and nearby"
-        title="House Clearance in Kirkintilloch"
-        introduction="House clearance in Kirkintilloch, Lenzie, Bishopbriggs, Bearsden and Milngavie, including probate and executry clearances, family homes, downsizing moves and single rooms or lofts. You deal directly with Gary Crawford, the owner, and get a written quote before we start."
+        title="House clearance in Kirkintilloch"
+        introduction="We offer house clearance in Kirkintilloch, Lenzie, Bishopbriggs, Bearsden and Milngavie. We help families with probate and executry clearances, downsizing and clearing single rooms or lofts. You deal directly with Gary Crawford, the owner, and get a written quote before we start."
         imageSrc="/images/web/case_probate_bedroom_before_full.webp"
         imageAlt="Bedroom before a probate clearance in Stirling"
       >
@@ -129,12 +129,12 @@ export default function KirkintillochHouseClearance() {
                 House clearance services
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Clearing a Family Home
+                Clearing a family home
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Many clearances start with a family deciding what to do with a
-                parent&apos;s home, or a couple moving somewhere smaller. We
-                begin by agreeing what stays, what goes and when the property
+                If you&rsquo;re sorting out a parent&rsquo;s home or moving
+                somewhere smaller, start with the things you&rsquo;d like to
+                keep. We&rsquo;ll agree what to take away and when the house
                 needs to be ready.
               </p>
             </div>
@@ -157,17 +157,17 @@ export default function KirkintillochHouseClearance() {
                 How it works
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Agreed With the Family First
+                What we agree with the family
               </h2>
               <ol className="mt-8 space-y-6 text-text-muted">
-                <li><span className="font-semibold text-white">1. Send photos or ask for a visit.</span> Send the postcode and photos by WhatsApp, or we can visit for free.</li>
+                <li><span className="font-semibold text-white">1. Send photos or ask for a visit.</span> WhatsApp the postcode and photos, or ask us to visit for free.</li>
                 <li><span className="font-semibold text-white">2. Agree a written quote.</span> It sets out the rooms, the items to keep, access and the price.</li>
-                <li><span className="font-semibold text-white">3. We clear the property.</span> Anything you are keeping is set aside first, reusable items go to local charities, and the cleared rooms are swept.</li>
+                <li><span className="font-semibold text-white">3. We clear the property.</span> We set aside what you&rsquo;re keeping first. We take reusable items to local charities and sweep the cleared rooms.</li>
               </ol>
             </div>
 
             <aside className="card-surface p-8">
-              <h3 className="text-xl font-semibold text-white">Useful Details to Send</h3>
+              <h3 className="text-xl font-semibold text-white">What to tell us</h3>
               <ul className="mt-6 space-y-3 text-text-muted">
                 {familyChecklist.map((item) => (
                   <li key={item}>{item}</li>
@@ -194,15 +194,14 @@ export default function KirkintillochHouseClearance() {
               Reuse first
             </p>
             <h2 className="text-center text-3xl font-semibold text-white">
-              Good Furniture Goes to Local Charities
+              Where good furniture goes
             </h2>
             <p className="mx-auto mt-5 max-w-2xl text-center leading-relaxed text-text-muted">
-              Family homes often hold furniture and household items that
-              someone else can use. We donate them to local charities and
-              community projects, recycle materials and send only what is left
-              to licensed waste sites. We are a SEPA-registered waste carrier,
+              We donate usable furniture and household items to local charities
+              and community projects. We recycle materials and take the rest to
+              licensed waste sites. We&rsquo;re a SEPA-registered waste carrier,
               registration WCR/R/3023449, with £2 million public liability
-              insurance, and you get a waste transfer note.
+              insurance. You get a waste transfer note.
             </p>
           </div>
         </section>
@@ -224,7 +223,7 @@ export default function KirkintillochHouseClearance() {
               </p>
             </div>
 
-            <h2 className="text-center text-3xl font-semibold text-white">House Clearance in Kirkintilloch: FAQs</h2>
+            <h2 className="text-center text-3xl font-semibold text-white">Questions about house clearance in Kirkintilloch</h2>
             <div className="mt-10 space-y-4">
               {faqs.map((faq) => (
                 <details key={faq.question} className="card-surface group p-6">

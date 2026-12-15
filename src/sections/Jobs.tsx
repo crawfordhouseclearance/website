@@ -15,101 +15,101 @@ export default function Jobs() {
   }> = [
     {
       location: "Stirling",
-      jobType: "Probate Clearance",
+      jobType: "Probate clearance",
       category: "Probate",
       context:
-        "Full house clearance completed in Stirling.\nUsable items separated for donation and recycling.\nProperty cleared and left ready for handover.",
+        "We cleared the whole house in Stirling.\nWe set items aside for donation and recycling.\nThe house was ready for handover.",
       description: "",
       details:
-        "Access and handover were coordinated around the probate process, with the clearance carried out room by room. Usable items were separated where appropriate, general waste was taken to licensed waste facilities, and the house was left clear and ready for the next stage.",
+        "We arranged access and handover around probate and cleared the house room by room. We set aside suitable items for donation and recycling, then took the waste to licensed sites.",
       previews: [
         "/images/web/case_probate_room_before.webp",
         "/images/web/case_probate_room_after.webp",
       ],
       previewAlts: [
-        "Before: living room before probate clearance, Stirling",
-        "After: same room cleared, Stirling",
+        "Living room before probate clearance in Stirling",
+        "The same living room after clearance in Stirling",
       ],
       modalImages: [
         {
           src: "/images/web/case_probate_room_before_full.webp",
-          alt: "Before: living room before probate clearance, Stirling",
+          alt: "Living room before probate clearance in Stirling",
         },
         {
           src: "/images/web/case_probate_room_after_full.webp",
-          alt: "After: living room cleared, Stirling",
+          alt: "Living room after clearance in Stirling",
         },
         {
           src: "/images/web/case_probate_bedroom_before_full.webp",
-          alt: "Before: bedroom before probate clearance, Stirling",
+          alt: "Bedroom before probate clearance in Stirling",
         },
         {
           src: "/images/web/case_probate_bedroom_after_full.webp",
-          alt: "After: bedroom cleared, Stirling",
+          alt: "Bedroom after clearance in Stirling",
         },
       ],
     },
     {
       location: "Falkirk",
-      jobType: "Domestic Clearance",
+      jobType: "Partial house clearance",
       category: "Domestic",
       context:
-        "Partial domestic clearance completed in Falkirk.\nKitchen and bedroom areas cleared.\nProperty left ready for the next tenant or next step.",
+        "We cleared the kitchen and bedroom in Falkirk.\nThe property was ready for the next tenant or further work.",
       description: "",
       details:
-        "This clearance covered the main lived-in areas of the property. Selected rooms were cleared, loose contents were removed, and waste was taken to licensed waste facilities. The property was left ready for further cleaning, re-letting or other work.",
+        "We removed the loose contents of the kitchen and bedroom and took the waste to licensed sites. The owner could then arrange cleaning, re-letting or further work.",
       previews: [
         "/images/web/case_domestic_kitchen_before.webp",
         "/images/web/case_domestic_kitchen_after.webp",
       ],
       previewAlts: [
-        "Before: kitchen before domestic clearance, Falkirk",
-        "After: kitchen cleared, Falkirk",
+        "Kitchen before clearance in Falkirk",
+        "Kitchen after clearance in Falkirk",
       ],
       modalImages: [
         {
           src: "/images/web/case_domestic_kitchen_before_full.webp",
-          alt: "Before: kitchen before domestic clearance, Falkirk",
+          alt: "Kitchen before clearance in Falkirk",
         },
         {
           src: "/images/web/case_domestic_kitchen_after_full.webp",
-          alt: "After: kitchen cleared, Falkirk",
+          alt: "Kitchen after clearance in Falkirk",
         },
         {
           src: "/images/web/case_domestic_bedroom_before_full.webp",
-          alt: "Before: bedroom before domestic clearance, Falkirk",
+          alt: "Bedroom before clearance in Falkirk",
         },
         {
           src: "/images/web/case_domestic_bedroom_after_full.webp",
-          alt: "After: bedroom cleared, Falkirk",
+          alt: "Bedroom after clearance in Falkirk",
         },
       ],
     },
     {
       location: "Larbert",
-      jobType: "Garage Clearance",
+      jobType: "Garage clearance",
       category: "Domestic",
       context:
-        "Garage and outbuilding clearance completed in Larbert.\nGeneral waste taken to licensed waste facilities.\nSpace left clear and usable again.",
+        "We cleared a garage and outbuilding in Larbert.\nWe took the waste to licensed sites.\nThe owner could use the space again.",
       description: "",
       details:
-        "This job involved clearing the garage and its storage space of mixed household contents and general waste that had built up over time. Bulky items and loose debris were taken to licensed waste facilities, leaving the space clear, accessible and usable again.",
+        "Household items and waste had built up in the garage and storage space. We removed the bulky items and loose debris, took them to licensed sites and left the space clear and accessible.",
       previews: [
         "/images/web/case_garage_02_before.webp",
         "/images/web/case_garage_02_after.webp",
       ],
       previewAlts: [
-        "Before: garage before clearance, Larbert",
-        "After: garage cleared, Larbert",
+        "Garage before clearance in Larbert",
+        "Garage after clearance in Larbert",
       ],
       modalImages: [
         {
           src: "/images/web/case_garage_02_before_full.webp",
-          alt: "Before: garage before clearance, Larbert",
+          alt: "Garage before clearance in Larbert",
         },
         {
           src: "/images/web/case_garage_02_after_full.webp",
-          alt: "After: garage cleared, Larbert",
+          alt: "Garage after clearance in Larbert",
         },
       ],
     },
@@ -121,7 +121,7 @@ export default function Jobs() {
       <div className="max-w-6xl mx-auto px-6">
 
         <h2 className="text-3xl font-semibold text-white text-center mb-16">
-          Recent Clearance Jobs
+          Recent clearance jobs
         </h2>
 
         <div className="flex flex-row items-stretch gap-6 overflow-x-auto snap-x snap-mandatory -mx-6 px-6 md:mx-0 md:px-0 md:grid md:grid-cols-3 md:gap-10 md:overflow-visible md:snap-none">

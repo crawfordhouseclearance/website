@@ -12,8 +12,8 @@ export default function CookieConsentBanner({ open, onChoice, showWhenUndecided 
 
   if (!open && (!showWhenUndecided || consent !== "undecided")) return null
 
-  const currentState = consent === "accepted" ? "Optional cookies are accepted." :
-    consent === "rejected" ? "Optional cookies are rejected." : null
+  const currentState = consent === "accepted" ? "You've accepted optional cookies." :
+    consent === "rejected" ? "You've rejected optional cookies." : null
 
   function handleAccept() {
     accept()
@@ -33,9 +33,9 @@ export default function CookieConsentBanner({ open, onChoice, showWhenUndecided 
       <div className="mx-auto max-w-2xl rounded-lg border border-border-soft bg-[var(--color-chrome)] p-3.5 shadow-2xl sm:p-6">
         <h2 className="text-base font-semibold text-white sm:text-lg">Optional cookies</h2>
         <p className="mt-1.5 text-sm leading-snug text-text-muted sm:mt-2 sm:leading-relaxed">
-          We&rsquo;d like to use Google Analytics, Google Ads measurement and PostHog (with privacy-masked session replay) to see how the site is used and whether ads lead to enquiries.{" "}
+          With your permission, we use Google Analytics and PostHog to see how people use the site. PostHog can replay visits with form entries hidden. We use Google Ads measurement to see whether ads lead to enquiries.{" "}
           <Link to="/privacy" className="text-text-main underline underline-offset-2 hover:text-white">
-            Privacy Policy
+            Privacy policy
           </Link>
         </p>
         {currentState ? <p className="mt-3 text-sm text-text-main" role="status">{currentState}</p> : null}

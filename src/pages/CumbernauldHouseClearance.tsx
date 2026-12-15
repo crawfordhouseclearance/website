@@ -54,19 +54,19 @@ function CumbernauldServiceJsonLd() {
 const clearanceServices = [
   {
     title: "Probate and executry clearance",
-    text: "For families, executors and solicitors. We work from clear instructions on access, items to keep and when the property needs to be ready.",
+    text: "We ask the family, executor or solicitor what to keep, how to get in and when the property needs to be clear.",
   },
   {
     title: "Full house clearance",
-    text: "Furniture, white goods and household contents removed from the whole property, then the rooms are swept.",
+    text: "We take away furniture, white goods and household contents from the whole property, then sweep the rooms.",
   },
   {
     title: "Rooms, lofts, garages and sheds",
-    text: "Partial clearances when you need the space back, are downsizing or are getting ready to move.",
+    text: "We can clear just the space you need if you're moving, downsizing or making room at home.",
   },
   {
     title: "Landlord and end-of-tenancy clearance",
-    text: "Items left after a tenancy removed so the property is ready for the next tenant, an inspection or repairs.",
+    text: "We remove items left at the end of a tenancy so the property is ready for the next tenant, an inspection or repairs.",
   },
 ] as const
 
@@ -74,7 +74,7 @@ const faqs = [
   {
     question: "What do you need to quote for a house clearance in Cumbernauld?",
     answer:
-      "The postcode, photos if you have them, the rooms involved and anything that must stay. We can quote from photos sent by WhatsApp or visit for free.",
+      "Tell us the postcode, which rooms need clearing and what you'd like to keep. We can quote from photos you send by WhatsApp or visit for free.",
   },
   {
     question: "Can you clear a property after a bereavement or for an executor?",
@@ -84,7 +84,7 @@ const faqs = [
   {
     question: "How much does a house clearance in Cumbernauld cost?",
     answer:
-      "Every job is quoted individually. As a guide, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900. Items with resale value come off the price.",
+      "We quote for each job individually. As a guide, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900. We deduct the resale value of any items from the price.",
   },
   {
     question: "Do you cover towns near Cumbernauld?",
@@ -103,12 +103,12 @@ export default function CumbernauldHouseClearance() {
       <CumbernauldServiceJsonLd />
 
       <ServicePageLayout
-        breadcrumbLabel="House Clearance in Cumbernauld"
+        breadcrumbLabel="House clearance in Cumbernauld"
         eyebrow="Cumbernauld, Kilsyth and nearby towns"
-        title="House Clearance in Cumbernauld"
-        introduction="House clearance in Cumbernauld, Kilsyth, Condorrat and Croy, including probate and executry clearances, whole homes and single rooms, lofts and garages. You get a written quote before we start."
+        title="House clearance in Cumbernauld"
+        introduction="We offer house clearance in Cumbernauld, Kilsyth, Condorrat and Croy. We handle probate and executry clearances and clear whole homes, single rooms, lofts and garages. You get a written quote before we start."
         imageSrc="/images/web/case_domestic_bedroom_before_full.webp"
-        imageAlt="Bedroom before a domestic property clearance"
+        imageAlt="Bedroom before a house clearance"
       >
         <section className="py-20 md:py-24">
           <div className="max-w-6xl mx-auto px-6">
@@ -117,13 +117,13 @@ export default function CumbernauldHouseClearance() {
                 House clearance services
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Clear Instructions From the First Enquiry
+                What to tell us first
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Whether you are clearing a home after a death, moving,
-                changing tenants or freeing up space, we start with the same
-                questions: where the property is, what must stay and how we
-                get in.
+                Tell us where the property is, what needs to stay and how we can
+                get in. That gives us a starting point whether you&rsquo;re
+                clearing a family home after a loss, moving, changing tenants or
+                making space.
               </p>
             </div>
 
@@ -145,26 +145,26 @@ export default function CumbernauldHouseClearance() {
                 How it works
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                A Simple Clearance Process
+                Your quote and clearance
               </h2>
               <ol className="mt-8 space-y-6 text-text-muted">
-                <li><span className="font-semibold text-white">1. Send photos.</span> Send the postcode and photos by WhatsApp, or ask for a free visit.</li>
+                <li><span className="font-semibold text-white">1. Send photos.</span> WhatsApp the postcode and photos, or ask for a free visit.</li>
                 <li><span className="font-semibold text-white">2. Get a written quote.</span> It lists the areas, items to keep, access, timing and price.</li>
-                <li><span className="font-semibold text-white">3. We clear the property.</span> Reusable items go to local charities, the rest goes to licensed waste sites, and the cleared areas are swept.</li>
+                <li><span className="font-semibold text-white">3. We clear the property.</span> We take reusable items to local charities and the rest to licensed waste sites. We sweep the areas we&rsquo;ve cleared.</li>
               </ol>
             </div>
 
             <aside className="card-surface p-8">
-              <h3 className="text-xl font-semibold text-white">Useful Details to Send</h3>
+              <h3 className="text-xl font-semibold text-white">What to include in your enquiry</h3>
               <ul className="mt-6 space-y-3 text-text-muted">
-                <li>The Cumbernauld property postcode and the rooms involved</li>
+                <li>The postcode in Cumbernauld and the rooms to clear</li>
                 <li>Photos of the contents and any access problems</li>
                 <li>Items, fixtures or paperwork that must stay</li>
                 <li>Any sale, tenancy, inspection or handover date</li>
                 <li>Who makes decisions and gives us access</li>
               </ul>
               <p className="mt-6 leading-relaxed text-text-muted">
-                Clearing the home of someone who has died? See our{" "}
+                For help after a bereavement, see our{" "}
                 <a href="/probate-house-clearance" className="text-stone-200 underline underline-offset-4 hover:text-white">
                   probate and executry house clearance service
                 </a>.
@@ -179,14 +179,14 @@ export default function CumbernauldHouseClearance() {
               Reuse first
             </p>
             <h2 className="text-center text-3xl font-semibold text-white">
-              Reuse First, Landfill Last
+              How we keep items out of landfill
             </h2>
             <p className="mx-auto mt-5 max-w-2xl text-center leading-relaxed text-text-muted">
-              Good furniture and household items go to local charities and
-              community projects. Materials are recycled, and only what is left
-              goes to licensed waste sites. We are a SEPA-registered waste
-              carrier, registration WCR/R/3023449, and you get a waste transfer
-              note.
+              We give good furniture and household items to local charities and
+              community projects. We recycle materials and take only
+              what&rsquo;s left to licensed waste sites. We&rsquo;re a
+              SEPA-registered waste carrier, registration WCR/R/3023449. You get
+              a waste transfer note.
             </p>
           </div>
         </section>
@@ -212,7 +212,7 @@ export default function CumbernauldHouseClearance() {
               </p>
             </div>
 
-            <h2 className="text-center text-3xl font-semibold text-white">House Clearance in Cumbernauld: FAQs</h2>
+            <h2 className="text-center text-3xl font-semibold text-white">Questions about house clearance in Cumbernauld</h2>
             <div className="mt-10 space-y-4">
               {faqs.map((faq) => (
                 <details key={faq.question} className="card-surface group p-6">

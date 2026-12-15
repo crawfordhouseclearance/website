@@ -35,67 +35,67 @@ function Footer() {
             href="/house-clearance"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            House Clearance
+            House clearance
           </a>
           <a
             href="/probate-house-clearance"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            Probate &amp; Executry Clearance
+            Probate &amp; executry clearance
           </a>
           <a
             href="/executry-house-clearance-guide"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            Executry Clearance Guide
+            Executry clearance guide
           </a>
           <a
             href="/house-clearance-falkirk"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            House Clearance in Falkirk
+            House clearance in Falkirk
           </a>
           <a
             href="/house-clearance-stirling"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            House Clearance in Stirling
+            House clearance in Stirling
           </a>
           <a
             href="/house-clearance-cumbernauld"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            House Clearance in Cumbernauld
+            House clearance in Cumbernauld
           </a>
           <a
             href="/house-clearance-coatbridge"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            House Clearance in Coatbridge
+            House clearance in Coatbridge
           </a>
           <a
             href="/house-clearance-kirkintilloch"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            House Clearance in Kirkintilloch
+            House clearance in Kirkintilloch
           </a>
           <a
             href="/commercial-clearance"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            Commercial Clearance
+            Commercial clearance
           </a>
           <a
             href="/landlord-end-of-tenancy-clearance"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            Landlord &amp; End-of-Tenancy
+            Landlord &amp; end of tenancy
           </a>
           <a
             href="/professionals"
             className="underline-offset-4 hover:text-white hover:underline"
           >
-            For Professionals
+            For professionals
           </a>
         </nav>
 
@@ -111,7 +111,7 @@ function Footer() {
             </p>
 
             <p>
-              WhatsApp for photo estimates
+              Send photos on WhatsApp for an estimate
             </p>
 
           </div>
@@ -131,7 +131,7 @@ function Footer() {
           <div>
 
             <p className="mb-2">
-              SEPA Registered Waste Carrier
+              SEPA-registered waste carrier
             </p>
 
             <p>
@@ -154,7 +154,7 @@ function Footer() {
             href="/privacy"
             className="text-stone-400 hover:text-stone-200 underline-offset-2 hover:underline"
           >
-            Privacy Policy
+            Privacy policy
           </a>
           <span className="mx-2" aria-hidden="true">
             ·

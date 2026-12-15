@@ -54,19 +54,19 @@ function CoatbridgeServiceJsonLd() {
 const clearanceServices = [
   {
     title: "Probate and executry clearance",
-    text: "Our main service. We take instructions from the family, executor or solicitor settling the estate, set aside anything to be kept and work to the date the property needs to be ready.",
+    text: "Probate and executry clearance is our main service. We ask the family, executor or solicitor what to keep and when the house needs to be ready.",
   },
   {
     title: "Full house clearance",
-    text: "Every room cleared of furniture, white goods and household contents, whether it is a terraced house, an ex-council semi or a flat.",
+    text: "We clear furniture, white goods and household contents from every room in terraced houses, ex-council semis and flats.",
   },
   {
     title: "Lofts, garages and sheds",
-    text: "Years of stored contents brought down and taken away, so the space can be used again or included in a sale.",
+    text: "We take away what's built up over the years so you can use the space again or include it in a sale.",
   },
   {
     title: "Landlord and end-of-tenancy clearance",
-    text: "Furniture and belongings left by a tenant removed so the house is ready for cleaning, repairs or re-letting.",
+    text: "We remove furniture and belongings left by the tenant so the property is ready for cleaning, repairs or re-letting.",
   },
 ] as const
 
@@ -82,12 +82,12 @@ const faqs = [
   {
     question: "How much does a house clearance in Coatbridge cost?",
     answer:
-      "Every job is quoted individually. As a guide, a loft or garage starts from £150, a 2-bedroom house is typically £450 to £900 and a 3-bedroom house £700 to £1,400. Items with resale value come off the price.",
+      "We quote for each job individually. As a guide, a loft or garage starts from £150, a 2-bedroom house is typically £450 to £900 and a 3-bedroom house £700 to £1,400. We deduct the resale value of any items from the price.",
   },
   {
     question: "Can you clear a house in Coatbridge or Airdrie for an executor?",
     answer:
-      "Yes. Probate and executry clearance is our main service. We work with the family member, executor or solicitor dealing with the estate. If the house is being sold once confirmation is granted, tell us the date and we will plan the clearance around it.",
+      "Yes. Probate and executry clearance is our main service. We work with the family member, executor or solicitor dealing with the estate. If you're selling the house once you have confirmation, tell us the sale date so we can plan around it.",
   },
   {
     question: "Can you clear just the loft or the garage?",
@@ -116,10 +116,10 @@ export default function CoatbridgeHouseClearance() {
       <CoatbridgeServiceJsonLd />
 
       <ServicePageLayout
-        breadcrumbLabel="House Clearance in Coatbridge"
+        breadcrumbLabel="House clearance in Coatbridge"
         eyebrow="Coatbridge, Airdrie, Chryston and nearby"
-        title="House Clearance in Coatbridge"
-        introduction="House clearance in Coatbridge, Airdrie, Chryston, Stepps, Moodiesburn and Muirhead, from probate and executry clearances to whole houses, lofts and garages. You deal directly with Gary Crawford, the owner, and get a written quote before we start."
+        title="House clearance in Coatbridge"
+        introduction="We offer house clearance in Coatbridge, Airdrie, Chryston, Stepps, Moodiesburn and Muirhead. We handle probate and executry clearances and clear whole houses, lofts and garages. You deal directly with Gary Crawford, the owner, and get a written quote before we start."
         imageSrc="/images/web/case_garage_02_before_full.webp"
         imageAlt="Garage before a clearance in Larbert"
       >
@@ -130,13 +130,12 @@ export default function CoatbridgeHouseClearance() {
                 House clearance services
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Houses, Lofts, Garages and Rented Homes
+                Family homes, lofts, garages and rented houses
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Some jobs are a whole house after a death. Others are a loft
-                that has filled up over the years, a garage you want back, or a
-                rented house a tenant has left full of furniture. We quote each
-                one on what actually needs to go.
+                You might be clearing a family home after a loss, making space
+                in a garage or sorting out a rented house full of furniture. We
+                base the quote on what you need us to take away.
               </p>
             </div>
 
@@ -174,17 +173,17 @@ export default function CoatbridgeHouseClearance() {
                 How it works
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                From Photos to a Cleared House
+                Arranging a clearance
               </h2>
               <ol className="mt-8 space-y-6 text-text-muted">
                 <li><span className="font-semibold text-white">1. Send photos.</span> WhatsApp the postcode and photos of each room, loft or garage to 07459 420152, or ask for a free visit.</li>
-                <li><span className="font-semibold text-white">2. Get a written quote.</span> It lists what goes, what stays, access and the price, before any work starts.</li>
-                <li><span className="font-semibold text-white">3. We clear the property.</span> Reusable items go to local charities, the rest goes to licensed waste sites, and the cleared areas are swept.</li>
+                <li><span className="font-semibold text-white">2. Get a written quote.</span> Your quote lists what goes, what stays, how we&rsquo;ll get in and the price. You get it before we start.</li>
+                <li><span className="font-semibold text-white">3. We clear the property.</span> We take reusable items to local charities and the rest to licensed waste sites. We sweep the areas we&rsquo;ve cleared.</li>
               </ol>
             </div>
 
             <aside className="card-surface p-8">
-              <h3 className="text-xl font-semibold text-white">Typical Prices</h3>
+              <h3 className="text-xl font-semibold text-white">Typical prices</h3>
               <dl className="mt-6 space-y-3 text-text-muted">
                 {typicalPrices.map(([label, price]) => (
                   <div key={label} className="flex justify-between gap-6 border-b border-border-soft pb-3">
@@ -194,8 +193,8 @@ export default function CoatbridgeHouseClearance() {
                 ))}
               </dl>
               <p className="mt-6 leading-relaxed text-text-muted">
-                Every job is quoted individually. Items with resale value come
-                off the price.
+                We quote for each job individually and deduct the resale value
+                of any items.
               </p>
             </aside>
           </div>
@@ -207,14 +206,14 @@ export default function CoatbridgeHouseClearance() {
               Reuse first
             </p>
             <h2 className="text-center text-3xl font-semibold text-white">
-              Where the Contents Go
+              Where the contents go
             </h2>
             <p className="mx-auto mt-5 max-w-2xl text-center leading-relaxed text-text-muted">
-              Good furniture and household items go to local charities and
-              community projects. Materials are recycled, and landfill is the
-              last option. We are a SEPA-registered waste carrier, registration
-              WCR/R/3023449, with £2 million public liability insurance, and you
-              get a waste transfer note.
+              We take good furniture and household items to local charities and
+              community projects. We recycle materials and use landfill as a
+              last resort. We&rsquo;re a SEPA-registered waste carrier,
+              registration WCR/R/3023449, with £2 million public liability
+              insurance. You get a waste transfer note.
             </p>
           </div>
         </section>
@@ -236,7 +235,7 @@ export default function CoatbridgeHouseClearance() {
               </p>
             </div>
 
-            <h2 className="text-center text-3xl font-semibold text-white">House Clearance in Coatbridge: FAQs</h2>
+            <h2 className="text-center text-3xl font-semibold text-white">Questions about house clearance in Coatbridge</h2>
             <div className="mt-10 space-y-4">
               {faqs.map((faq) => (
                 <details key={faq.question} className="card-surface group p-6">

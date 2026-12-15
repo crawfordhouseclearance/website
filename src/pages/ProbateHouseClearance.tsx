@@ -56,13 +56,13 @@ function ProbateServiceJsonLd() {
 const processSteps = [
   {
     number: "01",
-    title: "Tell us what is needed",
-    text: "We establish the property location, access, timescale and who is authorised to give instructions. Photos can help with an initial conversation.",
+    title: "Tell us about the house",
+    text: "Where is the house, how can we get in and when does it need to be clear? Tell us who can give instructions. Photos can help when we first speak.",
   },
   {
     number: "02",
-    title: "Agree what stays and goes",
-    text: "Items to retain are identified before work begins. We can coordinate directly with the family or with an executor, solicitor or estate agent.",
+    title: "Agree what to keep",
+    text: "Before we start, we check which belongings to leave in place. We can do this with the family, executor, solicitor or estate agent.",
   },
   {
     number: "03",
@@ -71,8 +71,8 @@ const processSteps = [
   },
   {
     number: "04",
-    title: "Clear and hand back",
-    text: "The property is cleared to the agreed scope, usable goods are separated where appropriate, and the space is left ready for its next stage.",
+    title: "Clear the house and hand back the keys",
+    text: "We remove only what we've agreed, set aside suitable items for reuse and leave the house ready for handover.",
   },
 ] as const
 
@@ -80,17 +80,17 @@ const faqs = [
   {
     question: "Do I need to be at the property during the clearance?",
     answer:
-      "Not necessarily. Access and instructions can be coordinated in advance with the authorised family member, executor, solicitor or estate agent. We will agree who the contact is and how the property should be handed back.",
+      "Not always. We can agree access and instructions beforehand with an authorised family member, executor, solicitor or estate agent. We'll agree who to contact and how to hand the property back.",
   },
   {
-    question: "Can some belongings be kept or separated?",
+    question: "Can you set aside things the family wants to keep?",
     answer:
-      "Yes. Tell us clearly what must remain before the clearance starts. We can work from agreed instructions and separate usable goods for donation or resale where appropriate.",
+      "Yes. Before we start, tell us which belongings to leave. We can also set aside suitable items for donation or resale.",
   },
   {
     question: "Can you work around viewings or a property handover?",
     answer:
-      "Yes, where the timing is agreed in advance. We can plan access and completion around viewings, sale preparation and handover dates.",
+      "Yes. If we agree dates in advance, we can arrange access and finish the clearance around viewings, sale preparations and handover.",
   },
   {
     question: "How much does a probate clearance cost?",
@@ -100,12 +100,12 @@ const faqs = [
   {
     question: "Can the value of the contents reduce the cost?",
     answer:
-      "Yes. Where furniture or other items have resale value, that value comes off the quote. Good items that cannot be sold go to local reuse charities rather than landfill.",
+      "Yes. We take the resale value of furniture and other items off the quote. Good items we can't sell go to local reuse charities.",
   },
   {
-    question: "How is removed waste handled?",
+    question: "Where do you take the waste?",
     answer:
-      "Waste is removed and disposed of through licensed waste facilities. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, and waste-transfer documentation is available where applicable.",
+      "We take waste to licensed sites. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449. Waste transfer notes are available where applicable.",
   },
 ] as const
 
@@ -119,26 +119,26 @@ export default function ProbateHouseClearance() {
       <ProbateServiceJsonLd />
 
       <ServicePageLayout
-        breadcrumbLabel="Probate & Executry House Clearance"
+        breadcrumbLabel="Probate & executry house clearance"
         eyebrow="Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow"
-        title="Probate & Executry House Clearance"
-        introduction="Clearing the home of someone who has died, carefully and at a pace that suits the family. We agree what stays, what goes and how the property is left before any work starts."
+        title="Probate & executry house clearance"
+        introduction="We help families clear a home after a bereavement, at a pace that suits them. Before we start, we agree what you'd like to keep, what we can take away and how to leave the house."
         imageSrc="/images/web/service_probate_01.webp"
-        imageAlt="Furnished room before a probate house clearance"
+        imageAlt="Furnished bedroom before a probate house clearance"
       >
         <section className="py-20 md:py-24">
           <div className="max-w-6xl mx-auto px-6">
             <div className="max-w-3xl">
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                A clear process
+                How it works
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                One Agreed Plan from Access to Handover
+                What would you like to keep?
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Bereavement clearances can involve several people, important
-                belongings and fixed property deadlines. We first make sure
-                the instructions are clear, then follow them carefully.
+                You might want to keep family photographs, papers or a piece of
+                furniture. We check the details with you before we move
+                anything, including any dates we need to work to.
               </p>
             </div>
 
@@ -167,33 +167,30 @@ export default function ProbateHouseClearance() {
                 Families and professionals
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Coordinated Around the People Involved
+                Who can arrange the clearance?
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                We can work with the family directly or coordinate with an{" "}
+                We can take instructions from the family or work with an{" "}
                 <a
                   href="/professionals"
                   className="text-stone-200 underline underline-offset-4 hover:text-white"
                 >
                   executor, solicitor or estate agent
                 </a>{" "}
-                where that makes the process simpler. Access, keys, items to
-                retain and the final handover are agreed before the clearance.
+                acting for you. Before we start, we agree what to keep, who has
+                the keys and how to arrange access and handover.
               </p>
               <p className="mt-5 leading-relaxed text-text-muted">
-                In Scotland, settling someone&apos;s estate is called executry,
-                and the court step that gives the executor authority is called
-                confirmation, the Scottish equivalent of probate. We
-                don&apos;t give legal advice, but we fit the clearance around
-                the executor&apos;s instructions, deadlines and handover dates.
-                Our{" "}
+                We follow the executor&rsquo;s instructions and work around
+                deadlines and handover dates. We don&rsquo;t give legal advice
+                on executry or confirmation in Scotland. Our{" "}
                 <a
                   href="/executry-house-clearance-guide"
                   className="text-stone-200 underline underline-offset-4 hover:text-white"
                 >
                   guide to clearing a house during executry
                 </a>{" "}
-                is a practical checklist for getting the house ready.
+                covers the practical jobs around the house.
               </p>
               <a
                 href="https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland/guide-to-dealing-with-a-deceaseds-estate-in-scotland"
@@ -207,15 +204,15 @@ export default function ProbateHouseClearance() {
 
             <div className="card-surface p-8">
               <h3 className="text-xl font-semibold text-white">
-                The Agreed Clearance Can Include
+                What we can include in the clearance
               </h3>
               <ul className="mt-6 space-y-3 text-text-muted">
                 <li>Full properties or selected rooms and storage areas</li>
                 <li>Furniture, general contents and white goods</li>
                 <li>Lofts, garages, sheds and outbuildings</li>
-                <li>Separation of clearly identified items to retain</li>
-                <li>Usable items set aside for donation or resale where appropriate</li>
-                <li>The agreed areas swept and left ready for sale, viewing or handover</li>
+                <li>Setting aside the belongings you identify</li>
+                <li>Putting suitable items aside for donation or resale</li>
+                <li>Sweeping the agreed areas ready for a sale, viewing or handover</li>
               </ul>
             </div>
           </div>
@@ -229,16 +226,15 @@ export default function ProbateHouseClearance() {
                   Recent work
                 </p>
                 <h2 className="text-3xl font-semibold text-white">
-                  Probate Clearance in Stirling
+                  Probate clearance in Stirling
                 </h2>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  A full house clearance was completed room by room around the
-                  probate process. Usable items were separated where
-                  appropriate, general waste was taken to licensed waste
-                  facilities and the property was left ready for handover.
+                  We cleared this house room by room during probate. We set
+                  aside suitable items for reuse, took the waste to licensed
+                  sites and left the house ready for handover.
                 </p>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  The same approach is used for estates and family homes in{" "}
+                  We do the same for estates and family homes in{" "}
                   <a
                     href="/house-clearance-falkirk"
                     className="text-stone-200 underline underline-offset-4 hover:text-white"
@@ -285,7 +281,7 @@ export default function ProbateHouseClearance() {
               Practical questions
             </p>
             <h2 className="text-center text-3xl font-semibold text-white">
-              Probate Clearance FAQs
+              Probate clearance FAQs
             </h2>
 
             <div className="mt-10 space-y-4">

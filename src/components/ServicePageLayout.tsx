@@ -71,7 +71,7 @@ export default function ServicePageLayout({
                     rel="noopener noreferrer"
                     className="inline-flex items-center justify-center rounded-lg border border-border-soft px-7 py-3.5 font-medium text-text-main transition hover:border-stone-500 hover:text-white"
                   >
-                    Send Photos on WhatsApp
+                    Send photos on WhatsApp
                   </a>
                 </div>
               </div>
@@ -94,15 +94,15 @@ export default function ServicePageLayout({
           <div className="max-w-4xl mx-auto px-6">
             <div className="mb-12 text-center">
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                No-obligation enquiry
+                Get a quote with no obligation
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Tell Us About the Property
+                Tell us about the property
               </h2>
               <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-text-muted">
-                Send the property location, the areas that need to be cleared and any
-                timing or access details. Photographs can be sent separately by
-                WhatsApp if that is easier.
+                Where is the property and what needs clearing? Include any dates
+                we need to work around and how we can get in. You can send
+                photos separately by WhatsApp.
               </p>
             </div>
 

@@ -9,19 +9,19 @@ const prices = [
 const contentsRoutes = [
   {
     title: "Reuse",
-    text: "Good furniture and household items are donated to local charities and community projects.",
+    text: "We give good furniture and household items to local charities and community projects.",
   },
   {
     title: "Resell",
-    text: "Items with resale value are sold, and that value comes off your price.",
+    text: "If we can sell something, we take its resale value off your quote.",
   },
   {
     title: "Recycle",
-    text: "Wood, metal, cardboard and other materials are separated for recycling.",
+    text: "We sort wood, metal, cardboard and other materials for recycling.",
   },
   {
     title: "Dispose",
-    text: "Only what is left goes to licensed waste sites, with a waste transfer note.",
+    text: "We take only what's left to licensed waste sites and give you a waste transfer note.",
   },
 ] as const
 
@@ -45,18 +45,18 @@ export default function PriceGuide({
             Prices
           </p>
           <h2 className="text-3xl font-semibold text-white">
-            Clear Prices, Reuse First
+            How we price a house clearance
           </h2>
           <p className="mt-5 leading-relaxed text-text-main/85">
-            Every clearance is quoted individually after a free visit or from
-            photos. Probate and executry clearances are priced the same way, by
-            property size and contents.
+            We quote for each job after a free visit or from photos. We price
+            probate and executry clearances the same way, based on the size of
+            the home and what&rsquo;s in it.
           </p>
         </div>
 
         <div className="mt-10 grid gap-6 lg:grid-cols-2">
           <div className="card-surface flex flex-col p-7 md:p-8">
-            <h3 className="text-xl font-semibold text-white">Typical Prices</h3>
+            <h3 className="text-xl font-semibold text-white">Typical prices</h3>
 
             <table className="mt-5 w-full text-left">
               <caption className="sr-only">
@@ -87,9 +87,10 @@ export default function PriceGuide({
             </table>
 
             <p className="mt-5 text-sm leading-relaxed text-text-main/80">
-              The final price depends on how much there is, access (stairs,
-              parking, distance to the van) and any items that need special
-              disposal. Saleable items bring the price down.
+              The price depends on how much there is to clear, any special
+              disposal needs and access. Stairs, parking and the distance to the
+              van can all affect the cost. Items we can sell bring the price
+              down.
             </p>
 
             <div className="mt-auto pt-7">
@@ -104,7 +105,7 @@ export default function PriceGuide({
 
           <div className="card-surface p-7 md:p-8">
             <h3 className="text-xl font-semibold text-white">
-              What Happens to the Contents
+              What happens to the contents?
             </h3>
             <p className="mt-3 leading-relaxed text-text-main/85">
               We reuse, resell and recycle wherever we can, so as little as

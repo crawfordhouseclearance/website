@@ -53,19 +53,19 @@ function ProfessionalsServiceJsonLd() {
 const professionalNeeds = [
   {
     title: "Solicitors and executors",
-    text: "We clear the homes of people who have died, following the executor's instructions on what stays, access and timing. We work to your deadlines but don't give legal advice.",
+    text: "We follow the executor's instructions on what to keep, who can give us access and when the house needs to be clear. We work to your deadlines and don't give legal advice.",
   },
   {
     title: "Estate agents",
-    text: "We plan access, keys and how the property is left around marketing, viewings and completion dates.",
+    text: "We agree how to leave the property and arrange keys and access around marketing, viewings and completion.",
   },
   {
     title: "Landlords and letting agents",
-    text: "We remove contents left between tenancies so cleaning, repairs, inspection or re-letting can follow.",
+    text: "We remove what tenants have left behind so you can arrange cleaning, repairs, an inspection or re-letting.",
   },
   {
     title: "Other property professionals",
-    text: "We clear properties being prepared for valuation, sale or a new tenancy, working from a written list.",
+    text: "We work from your written list to clear a property for valuation, sale or a new tenancy.",
   },
 ] as const
 
@@ -83,7 +83,7 @@ const processSteps = [
   {
     number: "03",
     title: "Arrange access and dates",
-    text: "We agree keys, access and any sale, tenancy or other dates we need to work to.",
+    text: "We agree how to collect the keys and get in, and check any deadlines for a sale, tenancy or other work.",
   },
   {
     number: "04",
@@ -96,25 +96,25 @@ const faqs = [
   {
     question: "Can you take instructions from a solicitor or executor?",
     answer:
-      "Yes. We work with the executor or their solicitor and agree what goes, what stays, access and handover.",
+      "Yes. We agree what to remove and what to keep with the executor or their solicitor. We also arrange access and handover with them.",
   },
   {
-    question: "Can you arrange access without the client attending?",
+    question: "Does the client need to be there?",
     answer:
-      "Yes, where authorised access is arranged. We collect and return keys as agreed with the named contact, who also approves any changes.",
+      "No, provided we have permission to enter. We agree key collection and return with the named contact, who also approves any changes.",
   },
   {
-    question: "How do you make sure retained items are not removed?",
+    question: "How do you keep track of what needs to stay?",
     answer:
-      "We list them in the quote and work from that list. Any changes should come from the named contact.",
+      "We list those items in the quote and check the list on the day. The named contact should tell us about any changes.",
   },
   {
     question: "Can the value of the contents reduce the cost?",
     answer:
-      "Yes. Where items have resale value, that value comes off the price. Good items that cannot be sold go to local charities and community projects rather than landfill.",
+      "Yes. We deduct the resale value from the price. Good items we can't sell go to local charities and community projects.",
   },
   {
-    question: "What waste information can you provide?",
+    question: "Do you provide a waste transfer note?",
     answer:
       "Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, with £2 million public liability insurance. Waste goes to licensed sites and you get a waste transfer note.",
   },
@@ -132,25 +132,24 @@ export default function Professionals() {
       <ServicePageLayout
         breadcrumbLabel="Professionals"
         eyebrow="Solicitors, executors, estate agents and landlords"
-        title="Property Clearance for Professionals"
-        introduction="Probate, executry and end-of-tenancy clearance for solicitors, executors, estate agents and letting agents across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow. You deal with Gary, the owner, from quote to handover."
+        title="Property clearance for professionals"
+        introduction="We carry out probate, executry and end-of-tenancy clearances for solicitors, executors, estate agents and letting agents across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow. You deal directly with Gary Crawford, the owner."
         imageSrc="/images/web/service_probate_03.webp"
-        imageAlt="Property interior being assessed for a professional clearance"
+        imageAlt="Writing desk and boxes in a room before clearance"
       >
         <section className="py-20 md:py-24">
           <div className="max-w-6xl mx-auto px-6">
             <div className="max-w-3xl">
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                Practical coordination
+                Your written quote
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                One Point of Contact from Quote to Handover
+                What we agree before the clearance
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Property work often involves several people and a fixed next
-                step. We confirm who can instruct us, what goes, what stays,
-                and how access and handover work. You get it all in a written
-                quote before we start.
+                Gary is your contact from quote to handover. He confirms who can
+                give instructions, what to remove and what to leave. Your
+                written quote covers these details, access and handover.
               </p>
             </div>
 
@@ -176,7 +175,7 @@ export default function Professionals() {
                 How it works
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                How We Coordinate the Work
+                From instructions to handover
               </h2>
             </div>
 
@@ -202,17 +201,16 @@ export default function Professionals() {
           <div className="max-w-6xl mx-auto px-6 grid gap-12 md:grid-cols-2 md:items-start">
             <div>
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                Different property needs
+                Our services
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Probate, Executry and End-of-Tenancy Work
+                Probate, executry and end-of-tenancy work
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                For probate and executry clearances, we work to the
-                executor&apos;s instructions and set aside anything to be
-                kept. For landlords, we get the property ready for cleaning,
-                repairs, inspection or re-letting. Each service has its own
-                page.
+                For probate and executry clearances, we follow the
+                executor&rsquo;s instructions and set aside anything to be kept.
+                For landlords, we clear the property ready for cleaning,
+                repairs, inspection or re-letting.
               </p>
               <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm">
                 <a
@@ -232,7 +230,7 @@ export default function Professionals() {
 
             <aside className="card-surface p-8">
               <h3 className="text-xl font-semibold text-white">
-                Information We Need for a Quote
+                What we need for a quote
               </h3>
               <ul className="mt-6 space-y-3 text-text-muted">
                 <li>Property address and the authorised contact</li>
@@ -240,7 +238,7 @@ export default function Professionals() {
                 <li>Belongings or fixtures that must stay</li>
                 <li>Photos or an inventory, if you have them</li>
                 <li>Access, parking and key arrangements</li>
-                <li>Relevant sale, tenancy, cleaning or onward-work dates</li>
+                <li>Dates for a sale, tenancy, cleaning or other work</li>
               </ul>
             </aside>
           </div>
@@ -249,10 +247,10 @@ export default function Professionals() {
         <section className="section-surface section-divider py-20 md:py-24">
           <div className="max-w-4xl mx-auto px-6">
             <p className="mb-3 text-center text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-              Working details
+              Access, costs and paperwork
             </p>
             <h2 className="text-center text-3xl font-semibold text-white">
-              Professional Clearance FAQs
+              Clearance FAQs for professionals
             </h2>
             <div className="mt-10 space-y-4">
               {faqs.map((faq) => (

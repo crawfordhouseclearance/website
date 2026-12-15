@@ -54,27 +54,27 @@ function CommercialServiceJsonLd() {
 const clearanceTypes = [
   {
     title: "Office clearance",
-    text: "Desks, chairs, storage furniture and loose contents removed before a move, refit or handover.",
+    text: "We remove desks, chairs, storage furniture and loose items before a move, refit or handover.",
   },
   {
     title: "Shop and unit clearance",
-    text: "Stock, furniture, removable fittings and general contents cleared from shops and small commercial units.",
+    text: "We clear stock, furniture, removable fittings and other contents from shops and small commercial units.",
   },
   {
-    title: "Landlord and managed premises",
+    title: "Landlords and property managers",
     text: "We arrange access, keys and handover with the landlord, estate agent or other property contact.",
   },
   {
     title: "Before a lease ends",
-    text: "Furniture, stock and general contents removed so the premises can be handed back to the landlord.",
+    text: "We clear furniture, stock and other contents so you can hand the premises back to the landlord.",
   },
 ] as const
 
 const faqs = [
   {
-    question: "Can clearance work be planned around business hours?",
+    question: "Can you work around our opening hours?",
     answer:
-      "Yes. Tell us your opening hours and access rules when you get in touch, and we plan the clearance around them.",
+      "Yes. Tell us your opening hours and access rules when you get in touch. We'll plan the clearance around them.",
   },
   {
     question: "Can you clear both furniture and stock?",
@@ -89,10 +89,10 @@ const faqs = [
   {
     question: "Do you clear building waste or hazardous waste?",
     answer:
-      "No. We don't clear construction sites, building rubble, hazardous waste or fly-tipped waste. Our work is clearing furniture, stock and general contents from homes and premises.",
+      "No. We don't clear construction sites, building rubble, hazardous waste or fly-tipped waste. We clear furniture, stock and other contents from homes and business premises.",
   },
   {
-    question: "What disposal paperwork is available?",
+    question: "What paperwork do you provide for waste disposal?",
     answer:
       "Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, with £2 million public liability insurance. Waste goes to licensed sites and you get a waste transfer note.",
   },
@@ -108,12 +108,12 @@ export default function CommercialClearance() {
       <CommercialServiceJsonLd />
 
       <ServicePageLayout
-        breadcrumbLabel="Commercial Clearance"
+        breadcrumbLabel="Commercial clearance"
         eyebrow="Falkirk, Stirling and Central Scotland"
-        title="Commercial Property Clearance"
-        introduction="Commercial clearance in Falkirk, Stirling and Cumbernauld for offices, shops and units, removing furniture, stock and removable fittings. House clearance is our main work, but we take on smaller commercial jobs. Tell us what is involved and we will let you know if we can help."
+        title="Commercial property clearance"
+        introduction="House clearance is our main work. We also take on smaller commercial jobs in Falkirk, Stirling and Cumbernauld, clearing furniture, stock and removable fittings from offices, shops and units. Tell us what needs clearing and we'll let you know if we can help."
         imageSrc="/images/web/service_commercial_01.webp"
-        imageAlt="Commercial premises prepared for property clearance"
+        imageAlt="Items stacked outside a building entrance before clearance"
       >
         <section className="py-20 md:py-24">
           <div className="max-w-6xl mx-auto px-6">
@@ -122,13 +122,12 @@ export default function CommercialClearance() {
                 Commercial clearance services
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Offices, Shops and Units
+                Offices, shops and units
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Commercial clearances often have fixed access times and a new
-                tenant waiting. We find out what goes, what stays and how the
-                space should be left, and put it in a written quote before we
-                start.
+                If access is limited or a new tenant is due to move in, tell us
+                the dates and times. Before we start, we put what goes, what
+                stays and how to leave the premises in a written quote.
               </p>
             </div>
 
@@ -151,16 +150,15 @@ export default function CommercialClearance() {
           <div className="max-w-6xl mx-auto px-6 grid gap-12 md:grid-cols-2 md:items-start">
             <div>
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                Planned around the business
+                Working around opening hours
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Access, Contents and Handover
+                Access and handover
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                If the premises are still in use, tell us your opening hours
-                and access rules and we plan around them. The quote lists the
-                rooms included and any furniture, stock or fittings that must
-                stay.
+                If you&rsquo;re still trading, we&rsquo;ll plan around your
+                opening hours and access rules. The quote lists the rooms to
+                clear and the furniture, stock or fittings to leave in place.
               </p>
               <p className="mt-5 leading-relaxed text-text-muted">
                 When we finish, the cleared floors and access routes are ready
@@ -170,10 +168,10 @@ export default function CommercialClearance() {
 
             <aside className="card-surface p-8">
               <h3 className="text-xl font-semibold text-white">
-                Useful Details for a Quote
+                What we need for a quote
               </h3>
               <ul className="mt-6 space-y-3 text-text-muted">
-                <li>The premises location and type of business space</li>
+                <li>The address and type of premises</li>
                 <li>The rooms, floors or units included in the work</li>
                 <li>Photos or an inventory of furniture, stock and fittings</li>
                 <li>Vehicle access, stairs, lifts and the hours we can work</li>
@@ -191,25 +189,25 @@ export default function CommercialClearance() {
                   Clearance examples
                 </p>
                 <h2 className="text-3xl font-semibold text-white">
-                  Commercial Interiors and Units
+                  Commercial entrances and interiors
                 </h2>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  We clear furniture, loose stock, removable fittings and
-                  general contents from offices, shops and units. The quote
-                  lists exactly what is included.
+                  We clear furniture, loose stock, removable fittings and other
+                  contents from offices, shops and units. Your quote lists what
+                  we&rsquo;ll take away.
                 </p>
               </div>
 
               <div className="grid grid-cols-2 gap-4">
                 <img
                   src="/images/web/service_commercial_02.webp"
-                  alt="Furniture and contents in a commercial clearance area"
+                  alt="Entrance and pavement after clearance"
                   loading="lazy"
                   className="aspect-[4/3] w-full rounded-lg border border-border-soft object-cover"
                 />
                 <img
                   src="/images/web/service_commercial_04.webp"
-                  alt="Commercial premises during clearance work"
+                  alt="Empty carpeted office with windows along one wall"
                   loading="lazy"
                   className="aspect-[4/3] w-full rounded-lg border border-border-soft object-cover"
                 />
@@ -225,12 +223,12 @@ export default function CommercialClearance() {
                 Service area
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Commercial Clearance Across Central Scotland
+                Commercial clearance across Central Scotland
               </h2>
               <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-text-muted">
-                From our base in Banknock, we cover Falkirk, Stirling,
-                Cumbernauld and the outskirts of Glasgow. Send the premises
-                postcode and access details and we will confirm we cover it.
+                We&rsquo;re based in Banknock and cover Falkirk, Stirling,
+                Cumbernauld and the outskirts of Glasgow. Send the postcode and
+                access details so we can confirm we cover your premises.
               </p>
               <div className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm">
                 <a
@@ -249,7 +247,7 @@ export default function CommercialClearance() {
             </div>
 
             <h2 className="text-center text-3xl font-semibold text-white">
-              Commercial Clearance FAQs
+              Commercial clearance FAQs
             </h2>
             <div className="mt-10 space-y-4">
               {faqs.map((faq) => (

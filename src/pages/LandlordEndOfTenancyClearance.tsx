@@ -57,8 +57,8 @@ const clearanceNeeds = [
     text: "We remove unwanted furniture, white goods and household contents from the rooms listed in the quote.",
   },
   {
-    title: "Ready for the next step",
-    text: "Cleared rooms are swept and ready for cleaning, repairs, an inspection or re-letting.",
+    title: "Cleaning, repairs and inspections",
+    text: "We sweep the rooms we clear so they're ready for cleaning, repairs, an inspection or re-letting.",
   },
   {
     title: "Keys and access",
@@ -66,7 +66,7 @@ const clearanceNeeds = [
   },
   {
     title: "Items that stay",
-    text: "Fixtures, appliances or furnishings staying for the next tenant are listed in the quote and left in place.",
+    text: "Tell us which fixtures, appliances or furnishings to keep for the next tenant. We'll list them in the quote and leave them in place.",
   },
 ] as const
 
@@ -82,17 +82,17 @@ const faqs = [
       "Yes, when the person instructing us is authorised to have them removed. The quote lists what goes and what stays.",
   },
   {
-    question: "Can clearance be arranged around repairs or cleaning?",
+    question: "Can you work around repairs or cleaning?",
     answer:
-      "Yes. Tell us when the cleaners or trades are booked and we fit the clearance around them.",
+      "Yes. Tell us when you've booked the cleaners or tradespeople and we'll plan around them.",
   },
   {
     question: "How much does an end-of-tenancy clearance cost?",
     answer:
-      "Every job is quoted individually, and we can quote from photos sent by WhatsApp. As a guide, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900. Items with resale value come off the price.",
+      "We quote for each job individually and can use photos sent by WhatsApp. As a guide, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900. We deduct the resale value of any items.",
   },
   {
-    question: "Is waste documentation available?",
+    question: "Will I get a waste transfer note?",
     answer:
       "Yes. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, and we provide a waste transfer note for what we take away.",
   },
@@ -108,10 +108,10 @@ export default function LandlordEndOfTenancyClearance() {
       <LandlordClearanceJsonLd />
 
       <ServicePageLayout
-        breadcrumbLabel="Landlord and End-of-Tenancy Clearance"
+        breadcrumbLabel="Landlord and end-of-tenancy clearance"
         eyebrow="Landlords, letting agents and tenants"
-        title="Landlord and End-of-Tenancy Clearance"
-        introduction="End-of-tenancy clearance for landlords, letting agents and tenants across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow, removing furniture and belongings left behind between tenancies. You get a written quote before we start."
+        title="Landlord and end-of-tenancy clearance"
+        introduction="We clear furniture and belongings left at the end of a tenancy in Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow. Landlords, letting agents and tenants get a written quote before we start."
         imageSrc="/images/web/service_domestic_03.webp"
         imageAlt="Bedroom contents before an end-of-tenancy clearance"
       >
@@ -122,12 +122,12 @@ export default function LandlordEndOfTenancyClearance() {
                 Between tenancies
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Get the Property Ready for What Comes Next
+                When does the property need to be clear?
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Clearing a rental often has to fit between the tenant leaving
-                and the cleaners, trades or next tenant arriving. Tell us the
-                dates and we plan the clearance around them.
+                Tell us when the tenant moves out and when you expect the
+                cleaners, tradespeople or next tenant. We&rsquo;ll plan the
+                clearance around those dates.
               </p>
             </div>
 
@@ -153,24 +153,23 @@ export default function LandlordEndOfTenancyClearance() {
                 Before the job
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Access, Instructions and Handover
+                Who can arrange access?
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Whoever arranges the work, whether landlord, letting agent or
-                tenant, must be authorised to instruct us. We confirm who
-                provides access, what is removed and where the keys go
-                afterwards.
+                The landlord, letting agent or tenant arranging the work must
+                have permission to do so. We check who will let us in, what to
+                take away and where to return the keys.
               </p>
               <p className="mt-5 leading-relaxed text-text-muted">
-                List any fixtures, appliances or furnishings staying for the
-                next tenancy. When we finish, the cleared areas are swept and
-                ready for cleaning, repairs or inspection.
+                List any fixtures, appliances or furniture you want to leave for
+                the next tenant. We sweep the cleared areas ready for cleaning,
+                repairs or inspection.
               </p>
             </div>
 
             <aside className="card-surface p-8">
               <h3 className="text-xl font-semibold text-white">
-                What to Send for a Quote
+                What to send for a quote
               </h3>
               <ul className="mt-6 space-y-3 text-text-muted">
                 <li>The property postcode and rooms to be cleared</li>
@@ -188,17 +187,17 @@ export default function LandlordEndOfTenancyClearance() {
           <div className="max-w-6xl mx-auto px-6 grid gap-12 md:grid-cols-[0.9fr_1.1fr] md:items-center">
             <div>
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                Licensed waste handling
+                Reuse and disposal
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Waste Handling and Documentation
+                Where the contents go
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Crawford House Clearance is a SEPA-registered waste carrier
-                with £2 million public liability insurance. Usable items go to
-                local charities or are sold, and resale value comes off the
-                price. Waste goes to licensed sites, and you get a waste
-                transfer note for your records.
+                We donate usable items to local charities or sell them and
+                deduct their resale value from the price. We take waste to
+                licensed sites and give you a waste transfer note for your
+                records. Crawford House Clearance is a SEPA-registered waste
+                carrier with £2 million public liability insurance.
               </p>
               <a
                 href="/professionals"
@@ -210,7 +209,7 @@ export default function LandlordEndOfTenancyClearance() {
 
             <img
               src="/images/web/service_domestic_04.webp"
-              alt="Interior ready for cleaning or onward property work"
+              alt="Cleared bedroom ready for cleaning"
               loading="lazy"
               className="aspect-[4/3] w-full rounded-lg border border-border-soft object-cover"
             />
@@ -220,10 +219,10 @@ export default function LandlordEndOfTenancyClearance() {
         <section className="section-surface section-divider py-20 md:py-24">
           <div className="max-w-4xl mx-auto px-6">
             <p className="mb-3 text-center text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-              Practical questions
+              Keys, costs and paperwork
             </p>
             <h2 className="text-center text-3xl font-semibold text-white">
-              Landlord and End-of-Tenancy FAQs
+              Landlord and end-of-tenancy FAQs
             </h2>
             <div className="mt-10 space-y-4">
               {faqs.map((faq) => (

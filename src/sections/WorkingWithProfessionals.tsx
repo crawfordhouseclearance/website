@@ -3,7 +3,7 @@ const professionalPoints = [
   "Written quote before any work starts",
   "Access, keys and handover arranged to your instructions",
   "Waste transfer notes for everything taken to licensed sites",
-  "Probate estates, end-of-tenancy and managed properties",
+  "Clearances for probate estates, rented homes and managed properties",
 ] as const
 
 export default function WorkingWithProfessionals() {
@@ -18,13 +18,12 @@ export default function WorkingWithProfessionals() {
             For solicitors and agents
           </p>
           <h2 className="text-3xl font-semibold text-white">
-            Working With Professionals
+            Working with professionals
           </h2>
           <p className="mt-5 leading-relaxed text-text-main/85">
-            We work with solicitors, executors, estate agents and landlords when
-            a clearance has to fit around confirmation, a sale or a handover
-            date. You deal with Gary directly and get updates until the keys
-            are handed back.
+            Gary works directly with solicitors, executors, estate agents and
+            landlords. He plans the clearance around confirmation, a sale or a
+            handover date and keeps you updated until he returns the keys.
           </p>
           <a
             href="/professionals"

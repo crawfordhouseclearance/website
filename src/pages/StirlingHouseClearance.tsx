@@ -14,7 +14,7 @@ function StirlingServiceJsonLd() {
       serviceType: "House clearance",
       url: PAGE_URL,
       description:
-        "House clearance in Stirling, Bannockburn and Alloa, including probate and executry clearances, full house clearances and partial clearances of rooms, lofts and garages.",
+        "House clearance in Stirling, Bannockburn and Alloa. We handle probate and executry clearances and clear whole homes, single rooms, lofts and garages.",
       areaServed: ["Stirling", "Bannockburn", "Alloa", "Central Scotland"],
       provider: {
         "@type": "LocalBusiness",
@@ -54,19 +54,19 @@ function StirlingServiceJsonLd() {
 const clearanceTypes = [
   {
     title: "Probate and executry clearance",
-    text: "Clearing the home of someone who has died. We work with the family, executor or solicitor on what stays, access and the handover date.",
+    text: "We agree what the family would like to keep, who has the keys and when to hand the house back. We can work with the family, executor or solicitor.",
   },
   {
     title: "Full house clearance",
-    text: "Furniture, white goods and household contents removed from the whole property, which is then swept and ready for sale or handover.",
+    text: "We remove furniture, white goods and household contents throughout the property, then sweep the rooms ready for sale or handover.",
   },
   {
     title: "Partial clearance",
-    text: "Single rooms, lofts, garages and sheds cleared when you need the space back, are downsizing or are getting ready to move.",
+    text: "If you're moving, downsizing or need the space back, we can clear a single room, loft, garage or shed.",
   },
   {
     title: "Between tenancies",
-    text: "Furniture and belongings left by a tenant removed so the property is ready for cleaning, repairs or re-letting.",
+    text: "We remove furniture and belongings left by the tenant so the property is ready for cleaning, repairs or re-letting.",
   },
 ] as const
 
@@ -74,7 +74,7 @@ const faqs = [
   {
     question: "Can you clear a property in Stirling if I live elsewhere?",
     answer:
-      "Yes. We can arrange keys, items to keep and the handover with a family member, executor, solicitor or estate agent, so you don't need to be there.",
+      "Yes. We can agree what to keep and arrange keys and handover with a family member, executor, solicitor or estate agent. You don't need to be there.",
   },
   {
     question: "Can the clearance be arranged around a sale or handover?",
@@ -103,10 +103,10 @@ export default function StirlingHouseClearance() {
       <StirlingServiceJsonLd />
 
       <ServicePageLayout
-        breadcrumbLabel="House Clearance in Stirling"
+        breadcrumbLabel="House clearance in Stirling"
         eyebrow="Stirling, Bannockburn and Alloa"
-        title="House Clearance in Stirling"
-        introduction="House clearance in Stirling, Bannockburn and Alloa, including probate and executry clearances, full house clearances and single rooms, lofts and garages. You speak to Gary, the owner, and get a written quote before we start."
+        title="House clearance in Stirling"
+        introduction="We offer house clearance in Stirling, Bannockburn and Alloa. We handle probate and executry clearances and clear whole homes, single rooms, lofts and garages. You speak to Gary, the owner, and get a written quote before we start."
         imageSrc="/images/web/case_probate_room_before_full.webp"
         imageAlt="Living room before a house clearance in Stirling"
       >
@@ -117,12 +117,12 @@ export default function StirlingHouseClearance() {
                 House clearance services
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Homes, Estates and Single Rooms
+                Whole homes and single rooms
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Every clearance starts with the same questions: which rooms are
-                involved, what must stay and how the property should be left.
-                The answers go into your written quote.
+                Tell us which rooms to clear, what you&rsquo;d like to keep and
+                how you want us to leave the house. We&rsquo;ll put the details
+                in your written quote.
               </p>
             </div>
 
@@ -149,13 +149,12 @@ export default function StirlingHouseClearance() {
                   Completed in Stirling
                 </p>
                 <h2 className="text-3xl font-semibold text-white">
-                  Full Probate House Clearance
+                  Full probate house clearance
                 </h2>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  We cleared this Stirling house room by room around the
-                  probate and executry process. Usable items were set aside,
-                  general waste went to licensed waste facilities and the
-                  property was left ready for handover.
+                  We arranged access and handover around probate and executry,
+                  then cleared this Stirling house room by room. We set aside
+                  usable items and took the waste to licensed sites.
                 </p>
                 <a
                   href="/probate-house-clearance"
@@ -193,22 +192,22 @@ export default function StirlingHouseClearance() {
           <div className="max-w-6xl mx-auto px-6 grid gap-12 md:grid-cols-2 md:items-start">
             <div>
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                Planned around your dates
+                Planning the clearance
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Preparing the Property for What Comes Next
+                Viewings, sales and handover dates
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                A house clearance in Stirling often has to fit around a
-                viewing, sale, new tenancy or handover to a solicitor or
-                estate agent. Tell us the dates when you get in touch and we
-                plan the work around them.
+                If you&rsquo;ve booked a viewing, agreed a sale or have a new
+                tenant moving in, tell us the date. We can also plan the
+                clearance around handing the keys back to a solicitor or estate
+                agent.
               </p>
             </div>
 
             <aside className="card-surface p-8">
               <h3 className="text-xl font-semibold text-white">
-                What Your Quote Covers
+                What your quote covers
               </h3>
               <ul className="mt-6 space-y-3 text-text-muted">
                 <li>The rooms, lofts, garages or sheds included</li>
@@ -239,7 +238,7 @@ export default function StirlingHouseClearance() {
             </div>
 
             <h2 className="text-center text-3xl font-semibold text-white">
-              House Clearance in Stirling: FAQs
+              Questions about house clearance in Stirling
             </h2>
             <div className="mt-10 space-y-4">
               {faqs.map((faq) => (
