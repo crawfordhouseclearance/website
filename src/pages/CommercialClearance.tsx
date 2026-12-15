@@ -14,8 +14,8 @@ function CommercialServiceJsonLd() {
       serviceType: "Commercial clearance",
       url: PAGE_URL,
       description:
-        "Commercial property clearance across Falkirk, Stirling and Central Scotland, including furniture, stock, fittings and general waste.",
-      areaServed: ["Falkirk", "Stirling", "Larbert", "Grangemouth", "Central Scotland"],
+        "Commercial clearance of furniture, stock and removable fittings from offices, shops and units in Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow.",
+      areaServed: ["Falkirk", "Stirling", "Cumbernauld", "Larbert", "Grangemouth", "Central Scotland"],
       provider: {
         "@type": "LocalBusiness",
         name: "Crawford House Clearance",
@@ -54,19 +54,19 @@ function CommercialServiceJsonLd() {
 const clearanceTypes = [
   {
     title: "Office clearance",
-    text: "Desks, chairs, storage furniture, loose contents and general waste removed from the agreed areas before a move, refit or handover.",
+    text: "Desks, chairs, storage furniture and loose contents removed before a move, refit or handover.",
   },
   {
-    title: "Retail and unit clearance",
-    text: "Stock, furniture, fittings and general contents cleared from shops and commercial units to the scope agreed before work starts.",
+    title: "Shop and unit clearance",
+    text: "Stock, furniture, removable fittings and general contents cleared from shops and small commercial units.",
   },
   {
-    title: "Landlord and managed property work",
-    text: "Clearance coordinated with landlords, estate agents and other property contacts around access, keys and the required handover condition.",
+    title: "Landlord and managed premises",
+    text: "We arrange access, keys and handover with the landlord, estate agent or other property contact.",
   },
   {
-    title: "Refit and strip-out preparation",
-    text: "Removable fittings, furniture and general waste cleared so access routes and floors are ready for the next contractor or the next stage of work.",
+    title: "Before a lease ends",
+    text: "Furniture, stock and general contents removed so the premises can be handed back to the landlord.",
   },
 ] as const
 
@@ -74,22 +74,27 @@ const faqs = [
   {
     question: "Can clearance work be planned around business hours?",
     answer:
-      "Where the premises are still partly in use, tell us the operating and access constraints when you enquire. We will agree a workable clearance plan before confirming the job.",
+      "Yes. Tell us your opening hours and access rules when you get in touch, and we plan the clearance around them.",
   },
   {
     question: "Can you clear both furniture and stock?",
     answer:
-      "Yes, where those items are included in the agreed scope. Send an inventory or photographs where possible so the volume and type of material can be assessed before the price is confirmed.",
+      "Yes. Send photos or an inventory so we can see how much there is before we quote.",
   },
   {
     question: "Do you work with landlords and property professionals?",
     answer:
-      "Yes. We can coordinate access, keys, instructions and handover with the authorised landlord, estate agent or other professional property contact.",
+      "Yes. We arrange access, keys and handover with the authorised landlord, estate agent or property contact.",
+  },
+  {
+    question: "Do you clear building waste or hazardous waste?",
+    answer:
+      "No. We don't clear construction sites, building rubble, hazardous waste or fly-tipped waste. Our work is clearing furniture, stock and general contents from homes and premises.",
   },
   {
     question: "What disposal paperwork is available?",
     answer:
-      "Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449. Waste is disposed of through licensed waste facilities, and transfer documentation is available where applicable.",
+      "Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, with £2 million public liability insurance. Waste goes to licensed sites and you get a waste transfer note.",
   },
 ] as const
 
@@ -106,7 +111,7 @@ export default function CommercialClearance() {
         breadcrumbLabel="Commercial Clearance"
         eyebrow="Falkirk, Stirling and Central Scotland"
         title="Commercial Property Clearance"
-        introduction="Clearance for offices, shops, units and managed premises, with access, the removal scope and the required handover condition agreed before work begins."
+        introduction="Commercial clearance in Falkirk, Stirling and Cumbernauld for offices, shops and units, removing furniture, stock and removable fittings. House clearance is our main work, but we take on smaller commercial jobs. Tell us what is involved and we will let you know if we can help."
         imageSrc="/images/web/service_commercial_01.webp"
         imageAlt="Commercial premises prepared for property clearance"
       >
@@ -117,13 +122,13 @@ export default function CommercialClearance() {
                 Commercial clearance services
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Clear Work Agreed for the Premises
+                Offices, Shops and Units
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Commercial spaces often have fixed access times, several types
-                of contents and another contractor or tenant waiting for the
-                property. Before the work is booked, we agree what will be
-                removed and how the cleared areas should be left.
+                Commercial clearances often have fixed access times and a new
+                tenant waiting. We find out what goes, what stays and how the
+                space should be left, and put it in a written quote before we
+                start.
               </p>
             </div>
 
@@ -146,20 +151,20 @@ export default function CommercialClearance() {
           <div className="max-w-6xl mx-auto px-6 grid gap-12 md:grid-cols-2 md:items-start">
             <div>
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                Planned around the site
+                Planned around the business
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Access, Contents and Handover Agreed Upfront
+                Access, Contents and Handover
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                If part of the premises remains in use, we can plan around the
-                agreed working hours and access arrangements. We also agree
-                which furniture, stock or fittings must remain, along with the
-                rooms and access routes included in the clearance.
+                If the premises are still in use, tell us your opening hours
+                and access rules and we plan around them. The quote lists the
+                rooms included and any furniture, stock or fittings that must
+                stay.
               </p>
               <p className="mt-5 leading-relaxed text-text-muted">
-                At completion, the agreed floors and access routes are left
-                clear for the next contractor, property inspection or handover.
+                When we finish, the cleared floors and access routes are ready
+                for the next tenant, an inspection or handover.
               </p>
             </div>
 
@@ -170,9 +175,9 @@ export default function CommercialClearance() {
               <ul className="mt-6 space-y-3 text-text-muted">
                 <li>The premises location and type of business space</li>
                 <li>The rooms, floors or units included in the work</li>
-                <li>Photographs or an inventory of furniture, stock and fittings</li>
-                <li>Vehicle access, stairs, lifts and permitted working hours</li>
-                <li>The required completion or handover date</li>
+                <li>Photos or an inventory of furniture, stock and fittings</li>
+                <li>Vehicle access, stairs, lifts and the hours we can work</li>
+                <li>The date the premises need to be clear</li>
               </ul>
             </aside>
           </div>
@@ -189,10 +194,9 @@ export default function CommercialClearance() {
                   Commercial Interiors and Units
                 </h2>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  We can clear furniture, loose stock, removable fittings and
-                  general waste from offices, retail spaces and other
-                  commercial premises. The exact removal list is confirmed as
-                  part of the quote.
+                  We clear furniture, loose stock, removable fittings and
+                  general contents from offices, shops and units. The quote
+                  lists exactly what is included.
                 </p>
               </div>
 
@@ -224,10 +228,9 @@ export default function CommercialClearance() {
                 Commercial Clearance Across Central Scotland
               </h2>
               <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-text-muted">
-                We cover Falkirk, Stirling, Larbert, Grangemouth and the
-                surrounding Central Scotland service area. Send the premises
-                postcode and access details so we can confirm coverage and the
-                right way to assess the work.
+                From our base in Banknock, we cover Falkirk, Stirling,
+                Cumbernauld and the outskirts of Glasgow. Send the premises
+                postcode and access details and we will confirm we cover it.
               </p>
               <div className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-3 text-sm">
                 <a

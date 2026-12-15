@@ -33,51 +33,51 @@ const probateHouseClearance: PageMeta = {
 }
 
 const houseClearance: PageMeta = {
-  title: "House Clearance Across Central Scotland | Crawford",
+  title: "House Clearance Falkirk, Stirling & Cumbernauld | Crawford",
   description:
-    "Full and partial house clearance across Central Scotland, with retained belongings, access, scope and pricing agreed before work begins.",
+    "Full and partial house clearance in Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow. Whole homes, rooms, lofts and garages. Written quotes.",
   path: "/house-clearance",
 }
 
 const falkirkHouseClearance: PageMeta = {
   title: "House Clearance Falkirk | Crawford House Clearance",
   description:
-    "Full or partial house clearance in Falkirk, Larbert and Grangemouth. Scope and price agreed before we start, with waste removed through licensed facilities.",
+    "House clearance in Falkirk, Larbert, Grangemouth and Denny: probate and executry clearances, whole homes, rooms, lofts and garages. Free quotes from photos.",
   path: "/house-clearance-falkirk",
 }
 
 const stirlingHouseClearance: PageMeta = {
-  title: "House Clearance Stirling | Crawford House Clearance",
+  title: "House & Probate Clearance Stirling | Crawford",
   description:
-    "Full and partial house clearance in Stirling for homes, estates and managed properties, with agreed pricing and licensed waste removal.",
+    "House clearance in Stirling, Bannockburn and Alloa: probate and executry clearances, whole homes, single rooms, lofts and garages. Free quotes from photos.",
   path: "/house-clearance-stirling",
 }
 
 const cumbernauldHouseClearance: PageMeta = {
-  title: "House Clearance Cumbernauld | Crawford House Clearance",
+  title: "House Clearance Cumbernauld & Kilsyth | Crawford",
   description:
-    "Practical full and partial house clearance in Cumbernauld for homes, estates, landlords and managed properties, with scope and price agreed upfront.",
+    "House clearance in Cumbernauld, Kilsyth, Kirkintilloch and Airdrie: probate and executry clearances, whole homes, rooms, lofts and garages. Free quotes.",
   path: "/house-clearance-cumbernauld",
 }
 
 const commercialClearance: PageMeta = {
   title: "Commercial Clearance Falkirk & Stirling | Crawford",
   description:
-    "Commercial clearance for offices, shops, units and managed premises across Falkirk, Stirling and Central Scotland.",
+    "Commercial clearance for offices, shops and units in Falkirk, Stirling and Cumbernauld. Furniture, stock and fittings removed by a SEPA-registered carrier.",
   path: "/commercial-clearance",
 }
 
 const landlordEndOfTenancyClearance: PageMeta = {
-  title: "Landlord & End-of-Tenancy Clearance | Crawford",
+  title: "End-of-Tenancy Clearance Falkirk & Stirling | Crawford",
   description:
-    "Clearance of unwanted furniture and contents for landlords, letting agents and tenants across Central Scotland, with access and scope agreed upfront.",
+    "End-of-tenancy clearance for landlords and letting agents in Falkirk, Stirling, Cumbernauld and outer Glasgow. Furniture and belongings removed. Written quotes.",
   path: "/landlord-end-of-tenancy-clearance",
 }
 
 const professionals: PageMeta = {
-  title: "Property Clearance for Professionals | Crawford",
+  title: "Clearance for Solicitors & Agents | Falkirk & Stirling",
   description:
-    "Practical property clearance for solicitors, executors, estate agents, landlords and letting agents across Central Scotland.",
+    "Probate, executry and end-of-tenancy clearance for solicitors, executors, estate agents and letting agents in Falkirk, Stirling, Cumbernauld and outer Glasgow.",
   path: "/professionals",
 }
 

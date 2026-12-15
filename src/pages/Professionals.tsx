@@ -13,8 +13,8 @@ function ProfessionalsServiceJsonLd() {
       serviceType: "Professional property clearance support",
       url: PAGE_URL,
       description:
-        "Practical property clearance for solicitors, executors, estate agents, landlords and letting agents across Central Scotland.",
-      areaServed: ["Falkirk", "Stirling", "Larbert", "Grangemouth", "Central Scotland"],
+        "Probate, executry and end-of-tenancy clearance for solicitors, executors, estate agents, landlords and letting agents across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow.",
+      areaServed: ["Falkirk", "Stirling", "Cumbernauld", "Larbert", "Grangemouth", "Denny", "Kilsyth", "Kirkintilloch", "Bishopbriggs", "Bearsden", "Airdrie", "Central Scotland"],
       provider: {
         "@type": "LocalBusiness",
         name: "Crawford House Clearance",
@@ -53,42 +53,42 @@ function ProfessionalsServiceJsonLd() {
 const professionalNeeds = [
   {
     title: "Solicitors and executors",
-    text: "We carry out probate clearance with care, following the instructions agreed with the authorised estate contact and identifying belongings that must stay.",
+    text: "We clear the homes of people who have died, following the executor's instructions on what stays, access and timing. We work to your deadlines but don't give legal advice.",
   },
   {
     title: "Estate agents",
-    text: "We agree access, key arrangements and the required condition at handover around property marketing, sale preparation or completion dates.",
+    text: "We plan access, keys and how the property is left around marketing, viewings and completion dates.",
   },
   {
     title: "Landlords and letting agents",
-    text: "We remove unwanted contents between tenancies so cleaning, repairs, inspection or re-letting can follow in the planned order.",
+    text: "We remove contents left between tenancies so cleaning, repairs, inspection or re-letting can follow.",
   },
   {
     title: "Other property professionals",
-    text: "We agree a defined scope for properties being prepared for valuation, sale, tenancy or other work.",
+    text: "We clear properties being prepared for valuation, sale or a new tenancy, working from a written list.",
   },
 ] as const
 
 const processSteps = [
   {
     number: "01",
-    title: "Nominate the authorised contact",
-    text: "We confirm who can give instructions, approve the scope and receive updates about access and handover.",
+    title: "Name the authorised contact",
+    text: "Tell us who can give instructions, approve the quote and receive updates.",
   },
   {
     number: "02",
     title: "Agree what is included",
-    text: "We record the rooms, contents, retained belongings and exclusions before the work is booked.",
+    text: "The written quote lists the rooms, contents, items to keep and anything excluded.",
   },
   {
     number: "03",
-    title: "Coordinate access and dates",
-    text: "We agree key arrangements, property access and any dates relating to the sale, tenancy or other work in advance.",
+    title: "Arrange access and dates",
+    text: "We agree keys, access and any sale, tenancy or other dates we need to work to.",
   },
   {
     number: "04",
-    title: "Finish the work and hand back",
-    text: "We remove the agreed contents and sweep the areas, return keys as arranged and provide waste documentation where applicable.",
+    title: "Clear and hand back",
+    text: "We remove the contents on the quote, sweep the cleared areas, return the keys as arranged and provide a waste transfer note.",
   },
 ] as const
 
@@ -96,22 +96,27 @@ const faqs = [
   {
     question: "Can you take instructions from a solicitor or executor?",
     answer:
-      "Yes. We can coordinate with the authorised representative and agree what will be removed, what must stay, access and handover before work begins.",
+      "Yes. We work with the executor or their solicitor and agree what goes, what stays, access and handover.",
   },
   {
     question: "Can you arrange access without the client attending?",
     answer:
-      "Where authorised access is available, key collection and return can be agreed with the nominated contact. We confirm the arrangements and who can approve any decisions in advance.",
+      "Yes, where authorised access is arranged. We collect and return keys as agreed with the named contact, who also approves any changes.",
   },
   {
     question: "How do you make sure retained items are not removed?",
     answer:
-      "We identify them clearly when agreeing the scope and then work to the confirmed instructions. Any changes should come through the nominated contact.",
+      "We list them in the quote and work from that list. Any changes should come from the named contact.",
+  },
+  {
+    question: "Can the value of the contents reduce the cost?",
+    answer:
+      "Yes. Where items have resale value, that value comes off the price. Good items that cannot be sold go to local charities and community projects rather than landfill.",
   },
   {
     question: "What waste information can you provide?",
     answer:
-      "Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449. Waste is taken to licensed facilities, with transfer documentation available where applicable.",
+      "Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, with £2 million public liability insurance. Waste goes to licensed sites and you get a waste transfer note.",
   },
 ] as const
 
@@ -126,9 +131,9 @@ export default function Professionals() {
 
       <ServicePageLayout
         breadcrumbLabel="Professionals"
-        eyebrow="Property clearance across Central Scotland"
+        eyebrow="Solicitors, executors, estate agents and landlords"
         title="Property Clearance for Professionals"
-        introduction="Property clearance and access coordination for solicitors, executors, estate agents, landlords, letting agents and other property professionals."
+        introduction="Probate, executry and end-of-tenancy clearance for solicitors, executors, estate agents and letting agents across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow. You deal with Gary, the owner, from quote to handover."
         imageSrc="/images/web/service_probate_03.webp"
         imageAlt="Property interior being assessed for a professional clearance"
       >
@@ -139,13 +144,13 @@ export default function Professionals() {
                 Practical coordination
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                An Agreed Brief from Quote to Handover
+                One Point of Contact from Quote to Handover
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Property work often involves several people and a planned next
-                step. Before starting, we establish who is authorised to instruct
-                us, what is being removed, what must stay and how access and
-                handover will work.
+                Property work often involves several people and a fixed next
+                step. We confirm who can instruct us, what goes, what stays,
+                and how access and handover work. You get it all in a written
+                quote before we start.
               </p>
             </div>
 
@@ -168,7 +173,7 @@ export default function Professionals() {
           <div className="max-w-6xl mx-auto px-6">
             <div className="max-w-3xl">
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                An agreed point of contact
+                How it works
               </p>
               <h2 className="text-3xl font-semibold text-white">
                 How We Coordinate the Work
@@ -200,21 +205,21 @@ export default function Professionals() {
                 Different property needs
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Probate and End-of-Tenancy Work
+                Probate, Executry and End-of-Tenancy Work
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                For probate clearance, we work carefully to the estate&apos;s
-                instructions and identify any belongings that must stay.
-                Landlord and end-of-tenancy work focuses on preparing agreed
-                areas for cleaning, repairs, inspection or re-letting. Each
-                service has its own detailed page.
+                For probate and executry clearances, we work to the
+                executor&apos;s instructions and set aside anything to be
+                kept. For landlords, we get the property ready for cleaning,
+                repairs, inspection or re-letting. Each service has its own
+                page.
               </p>
               <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm">
                 <a
                   href="/probate-house-clearance"
                   className="text-stone-200 underline underline-offset-4 hover:text-white"
                 >
-                  Probate house clearance
+                  Probate and executry house clearance
                 </a>
                 <a
                   href="/landlord-end-of-tenancy-clearance"
@@ -232,8 +237,8 @@ export default function Professionals() {
               <ul className="mt-6 space-y-3 text-text-muted">
                 <li>Property address and the authorised contact</li>
                 <li>Rooms, storage areas and contents included</li>
-                <li>Clearly identified belongings or fixtures that must remain</li>
-                <li>Photographs or an inventory where available</li>
+                <li>Belongings or fixtures that must stay</li>
+                <li>Photos or an inventory, if you have them</li>
                 <li>Access, parking and key arrangements</li>
                 <li>Relevant sale, tenancy, cleaning or onward-work dates</li>
               </ul>

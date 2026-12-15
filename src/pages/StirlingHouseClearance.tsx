@@ -14,8 +14,8 @@ function StirlingServiceJsonLd() {
       serviceType: "House clearance",
       url: PAGE_URL,
       description:
-        "Full and partial house clearance in Stirling for homes, estates and managed properties.",
-      areaServed: ["Stirling", "Central Scotland"],
+        "House clearance in Stirling, Bannockburn and Alloa, including probate and executry clearances, full house clearances and partial clearances of rooms, lofts and garages.",
+      areaServed: ["Stirling", "Bannockburn", "Alloa", "Central Scotland"],
       provider: {
         "@type": "LocalBusiness",
         name: "Crawford House Clearance",
@@ -53,20 +53,20 @@ function StirlingServiceJsonLd() {
 
 const clearanceTypes = [
   {
-    title: "Whole-home clearance",
-    text: "Furniture, white goods and general contents removed from the agreed areas, which are then swept and left ready for the property's next stage.",
+    title: "Probate and executry clearance",
+    text: "Clearing the home of someone who has died. We work with the family, executor or solicitor on what stays, access and the handover date.",
   },
   {
-    title: "Probate and estate clearance",
-    text: "Clear instructions agreed with the family, executor or professional contact, including access, belongings to retain and final handover.",
+    title: "Full house clearance",
+    text: "Furniture, white goods and household contents removed from the whole property, which is then swept and ready for sale or handover.",
   },
   {
-    title: "Moves and managed properties",
-    text: "Full or selected-room clearances for moves, downsizing and properties between tenancies, planned around the required date and access.",
+    title: "Partial clearance",
+    text: "Single rooms, lofts, garages and sheds cleared when you need the space back, are downsizing or are getting ready to move.",
   },
   {
-    title: "Commercial premises",
-    text: "Furniture, stock, fittings and general waste cleared from offices, retail units and other premises to an agreed practical scope.",
+    title: "Between tenancies",
+    text: "Furniture and belongings left by a tenant removed so the property is ready for cleaning, repairs or re-letting.",
   },
 ] as const
 
@@ -74,22 +74,22 @@ const faqs = [
   {
     question: "Can you clear a property in Stirling if I live elsewhere?",
     answer:
-      "Yes, provided access and authority to give instructions are clear. We can coordinate keys, retained items and handover with the authorised family member, executor, solicitor or estate agent.",
+      "Yes. We can arrange keys, items to keep and the handover with a family member, executor, solicitor or estate agent, so you don't need to be there.",
   },
   {
     question: "Can the clearance be arranged around a sale or handover?",
     answer:
-      "Yes. Tell us the relevant date when you enquire. We will agree the work and access arrangements around the property timetable before confirming the job.",
+      "Yes. Tell us the date when you get in touch and we plan the clearance around it.",
   },
   {
-    question: "Do you clear individual rooms and storage areas?",
+    question: "Do you clear single rooms, lofts and garages?",
     answer:
-      "Yes. A clearance can cover selected rooms, lofts, garages or sheds as well as a whole property. The exact areas and items are agreed in advance.",
+      "Yes. We clear single rooms, lofts, garages and sheds as well as whole houses. As a guide, a single room, loft or garage starts from £150, and every job is quoted individually.",
   },
   {
     question: "Are you registered to carry waste from the property?",
     answer:
-      "Yes. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449. Waste is disposed of through licensed waste facilities, with transfer documentation available where applicable.",
+      "Yes. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, with £2 million public liability insurance. Good items go to local charities, waste goes to licensed sites and you get a waste transfer note.",
   },
 ] as const
 
@@ -104,9 +104,9 @@ export default function StirlingHouseClearance() {
 
       <ServicePageLayout
         breadcrumbLabel="House Clearance in Stirling"
-        eyebrow="Property clearance across Stirling"
+        eyebrow="Stirling, Bannockburn and Alloa"
         title="House Clearance in Stirling"
-        introduction="Practical full and partial clearances for homes, estates and managed properties. We agree access, what must remain, the removal scope and the price before work begins."
+        introduction="House clearance in Stirling, Bannockburn and Alloa, including probate and executry clearances, full house clearances and single rooms, lofts and garages. You speak to Gary, the owner, and get a written quote before we start."
         imageSrc="/images/web/case_probate_room_before_full.webp"
         imageAlt="Living room before a house clearance in Stirling"
       >
@@ -117,13 +117,12 @@ export default function StirlingHouseClearance() {
                 House clearance services
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                A Clear Scope Agreed in Advance
+                Homes, Estates and Single Rooms
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Every property has different instructions. We start by
-                identifying the areas involved, anything that must remain and
-                the condition required at the end. That keeps the quote and the
-                handover clear for everyone involved.
+                Every clearance starts with the same questions: which rooms are
+                involved, what must stay and how the property should be left.
+                The answers go into your written quote.
               </p>
             </div>
 
@@ -153,16 +152,16 @@ export default function StirlingHouseClearance() {
                   Full Probate House Clearance
                 </h2>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  This house was cleared room by room around the probate
-                  process. Usable items were separated where appropriate,
-                  general waste was taken to licensed waste facilities and the
+                  We cleared this Stirling house room by room around the
+                  probate and executry process. Usable items were set aside,
+                  general waste went to licensed waste facilities and the
                   property was left ready for handover.
                 </p>
                 <a
                   href="/probate-house-clearance"
                   className="mt-6 inline-block text-sm text-stone-200 underline underline-offset-4 hover:text-white"
                 >
-                  Read about our probate clearance service
+                  Read about our probate and executry clearance service
                 </a>
               </div>
 
@@ -194,29 +193,29 @@ export default function StirlingHouseClearance() {
           <div className="max-w-6xl mx-auto px-6 grid gap-12 md:grid-cols-2 md:items-start">
             <div>
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                Planned before work starts
+                Planned around your dates
               </p>
               <h2 className="text-3xl font-semibold text-white">
                 Preparing the Property for What Comes Next
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                A house clearance in Stirling may need to line up with a viewing,
-                tenancy, sale or professional handover. We confirm the contact,
-                access and finish required in advance, rather than leaving
-                those decisions until the clearance is underway.
+                A house clearance in Stirling often has to fit around a
+                viewing, sale, new tenancy or handover to a solicitor or
+                estate agent. Tell us the dates when you get in touch and we
+                plan the work around them.
               </p>
             </div>
 
             <aside className="card-surface p-8">
               <h3 className="text-xl font-semibold text-white">
-                Details We Agree With You
+                What Your Quote Covers
               </h3>
               <ul className="mt-6 space-y-3 text-text-muted">
-                <li>The rooms, storage areas and outbuildings included</li>
-                <li>Items, fixtures or white goods that must remain</li>
-                <li>Who provides access and receives the property afterwards</li>
-                <li>The agreed price and any relevant property deadline</li>
-                <li>Whether transfer documentation is required</li>
+                <li>The rooms, lofts, garages or sheds included</li>
+                <li>Anything that must stay, such as fixtures or white goods</li>
+                <li>Who gives us access and who gets the keys back</li>
+                <li>The price and any date we need to work to</li>
+                <li>A waste transfer note for what we take away</li>
               </ul>
             </aside>
           </div>
@@ -232,10 +231,10 @@ export default function StirlingHouseClearance() {
                 Stirling and Central Scotland
               </h2>
               <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-text-muted">
-                We cover Stirling and the surrounding Central Scotland service
-                area. Send the property postcode when you enquire and we will
-                confirm coverage along with the most suitable way to assess the
-                clearance.
+                We cover Stirling, Bannockburn and Alloa, as well as Falkirk,
+                Cumbernauld and the towns in between. Send the postcode and we
+                will confirm we cover it, then quote from photos or a free
+                visit.
               </p>
             </div>
 

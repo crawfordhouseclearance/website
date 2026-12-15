@@ -14,8 +14,8 @@ function LandlordClearanceJsonLd() {
       serviceType: "End-of-tenancy property clearance",
       url: PAGE_URL,
       description:
-        "Clearance of unwanted furniture and contents for landlords, letting agents and tenants across Central Scotland.",
-      areaServed: ["Falkirk", "Stirling", "Larbert", "Grangemouth", "Central Scotland"],
+        "End-of-tenancy clearance of furniture and belongings for landlords, letting agents and tenants across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow.",
+      areaServed: ["Falkirk", "Stirling", "Cumbernauld", "Larbert", "Grangemouth", "Denny", "Kilsyth", "Kirkintilloch", "Bishopbriggs", "Airdrie", "Coatbridge", "Central Scotland"],
       provider: {
         "@type": "LocalBusiness",
         name: "Crawford House Clearance",
@@ -53,20 +53,20 @@ function LandlordClearanceJsonLd() {
 
 const clearanceNeeds = [
   {
-    title: "Remaining furniture and contents",
-    text: "We remove unwanted furniture, white goods and general contents from the rooms included in the agreed scope.",
+    title: "Furniture and contents left behind",
+    text: "We remove unwanted furniture, white goods and household contents from the rooms listed in the quote.",
   },
   {
-    title: "End-of-tenancy clearance",
-    text: "We remove items left behind so the agreed areas are ready for cleaning, repairs, inspection or re-letting.",
+    title: "Ready for the next step",
+    text: "Cleared rooms are swept and ready for cleaning, repairs, an inspection or re-letting.",
   },
   {
-    title: "Managed access",
-    text: "We coordinate keys, property access and handover with the authorised landlord, letting agent, tenant or property contact.",
+    title: "Keys and access",
+    text: "We arrange keys, access and handover with the landlord, letting agent, tenant or other authorised contact.",
   },
   {
-    title: "Retained items",
-    text: "Before work begins, we identify any fixtures, appliances, furnishings or personal belongings that must stay.",
+    title: "Items that stay",
+    text: "Fixtures, appliances or furnishings staying for the next tenant are listed in the quote and left in place.",
   },
 ] as const
 
@@ -74,22 +74,27 @@ const faqs = [
   {
     question: "Can you collect keys from a landlord or letting agent?",
     answer:
-      "Access and key arrangements can be agreed with the authorised property contact before the job. We also confirm how the keys should be returned and who the property will be handed back to.",
+      "Yes, if the authorised property contact arranges it. We confirm where to collect the keys, how to return them and who we hand the property back to.",
   },
   {
     question: "Can you remove items left by a former tenant?",
     answer:
-      "We can remove unwanted furniture and contents when the person instructing us is authorised to do so. The removal list and any items that must stay are agreed in advance.",
+      "Yes, when the person instructing us is authorised to have them removed. The quote lists what goes and what stays.",
   },
   {
     question: "Can clearance be arranged around repairs or cleaning?",
     answer:
-      "Yes, as long as the order and timing are agreed before booking. Tell us when other work is planned and how the agreed areas need to be left for handover.",
+      "Yes. Tell us when the cleaners or trades are booked and we fit the clearance around them.",
+  },
+  {
+    question: "How much does an end-of-tenancy clearance cost?",
+    answer:
+      "Every job is quoted individually, and we can quote from photos sent by WhatsApp. As a guide, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900. Items with resale value come off the price.",
   },
   {
     question: "Is waste documentation available?",
     answer:
-      "Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449. Waste is taken to licensed waste facilities, with transfer documentation available where applicable.",
+      "Yes. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, and we provide a waste transfer note for what we take away.",
   },
 ] as const
 
@@ -106,7 +111,7 @@ export default function LandlordEndOfTenancyClearance() {
         breadcrumbLabel="Landlord and End-of-Tenancy Clearance"
         eyebrow="Landlords, letting agents and tenants"
         title="Landlord and End-of-Tenancy Clearance"
-        introduction="Our landlord clearance service removes unwanted furniture and remaining contents between tenancies, with the scope, access and handover agreed before work starts."
+        introduction="End-of-tenancy clearance for landlords, letting agents and tenants across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow, removing furniture and belongings left behind between tenancies. You get a written quote before we start."
         imageSrc="/images/web/service_domestic_03.webp"
         imageAlt="Bedroom contents before an end-of-tenancy clearance"
       >
@@ -120,10 +125,9 @@ export default function LandlordEndOfTenancyClearance() {
                 Get the Property Ready for What Comes Next
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                When unwanted items remain after a tenancy, the work may need to
-                fit around access, cleaning, repairs and the next handover. We
-                agree which rooms and contents are included, what must stay and
-                the relevant dates before confirming the job.
+                Clearing a rental often has to fit between the tenant leaving
+                and the cleaners, trades or next tenant arriving. Tell us the
+                dates and we plan the clearance around them.
               </p>
             </div>
 
@@ -149,19 +153,18 @@ export default function LandlordEndOfTenancyClearance() {
                 Before the job
               </p>
               <h2 className="text-3xl font-semibold text-white">
-                Agreeing Access, Instructions and Handover
+                Access, Instructions and Handover
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                The landlord, letting agent, tenant or other property contact
-                arranging the work must be authorised to instruct us. We
-                agree who will provide access, which items are to be removed and
-                how the property and keys should be handed back.
+                Whoever arranges the work, whether landlord, letting agent or
+                tenant, must be authorised to instruct us. We confirm who
+                provides access, what is removed and where the keys go
+                afterwards.
               </p>
               <p className="mt-5 leading-relaxed text-text-muted">
-                If fixtures, appliances or furnishings are staying for the next
-                tenancy, identify them clearly before work begins. Once the job
-                is complete, the agreed areas are swept, ready for the cleaning,
-                repair or inspection work that follows.
+                List any fixtures, appliances or furnishings staying for the
+                next tenancy. When we finish, the cleared areas are swept and
+                ready for cleaning, repairs or inspection.
               </p>
             </div>
 
@@ -171,9 +174,9 @@ export default function LandlordEndOfTenancyClearance() {
               </h3>
               <ul className="mt-6 space-y-3 text-text-muted">
                 <li>The property postcode and rooms to be cleared</li>
-                <li>Photographs of the furniture and remaining contents</li>
+                <li>Photos of the furniture and contents left behind</li>
                 <li>A list of fixtures, appliances or belongings that must stay</li>
-                <li>Parking, stairs and other access considerations</li>
+                <li>Parking, stairs and anything else about access</li>
                 <li>Key collection and return arrangements</li>
                 <li>Dates for cleaning, repairs or handover</li>
               </ul>
@@ -191,10 +194,11 @@ export default function LandlordEndOfTenancyClearance() {
                 Waste Handling and Documentation
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Crawford House Clearance is a SEPA-registered waste carrier.
-                Waste is taken to licensed facilities, and transfer
-                documentation is available where applicable. Usable items can
-                be separated for donation or resale where appropriate.
+                Crawford House Clearance is a SEPA-registered waste carrier
+                with £2 million public liability insurance. Usable items go to
+                local charities or are sold, and resale value comes off the
+                price. Waste goes to licensed sites, and you get a waste
+                transfer note for your records.
               </p>
               <a
                 href="/professionals"

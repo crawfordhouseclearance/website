@@ -14,8 +14,8 @@ function CumbernauldServiceJsonLd() {
       serviceType: "House clearance",
       url: PAGE_URL,
       description:
-        "Practical full and partial house clearance in Cumbernauld, with scope, access and pricing agreed before work begins.",
-      areaServed: ["Cumbernauld", "Central Scotland"],
+        "House clearance in Cumbernauld, Kilsyth, Kirkintilloch, Bishopbriggs, Airdrie and Coatbridge, including probate and executry clearances and partial clearances of rooms, lofts and garages.",
+      areaServed: ["Cumbernauld", "Kilsyth", "Kirkintilloch", "Bishopbriggs", "Airdrie", "Coatbridge", "Central Scotland"],
       provider: {
         "@type": "LocalBusiness",
         name: "Crawford House Clearance",
@@ -53,43 +53,43 @@ function CumbernauldServiceJsonLd() {
 
 const clearanceServices = [
   {
-    title: "Full and partial house clearances",
-    text: "Clearance can cover a whole home, selected rooms, a garage, loft or other storage space. We agree the areas and contents to be removed before the work is booked.",
+    title: "Probate and executry clearance",
+    text: "For families, executors and solicitors. We work from clear instructions on access, items to keep and when the property needs to be ready.",
   },
   {
-    title: "Probate and estate clearance",
-    text: "For families, executors and professional contacts, we work from clear instructions on access, belongings to retain and the condition needed for handover.",
+    title: "Full house clearance",
+    text: "Furniture, white goods and household contents removed from the whole property, then the rooms are swept.",
+  },
+  {
+    title: "Rooms, lofts, garages and sheds",
+    text: "Partial clearances when you need the space back, are downsizing or are getting ready to move.",
   },
   {
     title: "Landlord and end-of-tenancy clearance",
-    text: "When a property needs to be prepared for its next tenant, inspection or onward work, the clearance is planned around the agreed date, access and removal scope.",
-  },
-  {
-    title: "Commercial and managed property clearance",
-    text: "Furniture, fittings, stock and general contents can be cleared from offices, units and managed premises where this is part of the agreed job.",
+    text: "Items left after a tenancy removed so the property is ready for the next tenant, an inspection or repairs.",
   },
 ] as const
 
 const faqs = [
   {
-    question: "What information do you need to quote for a house clearance in Cumbernauld?",
+    question: "What do you need to quote for a house clearance in Cumbernauld?",
     answer:
-      "Send the property postcode, photographs where possible, the areas involved and anything that must remain. We will use that information to confirm the most suitable way to assess the work before agreeing a price.",
+      "The postcode, photos if you have them, the rooms involved and anything that must stay. We can quote from photos sent by WhatsApp or visit for free.",
   },
   {
     question: "Can you clear a property after a bereavement or for an executor?",
     answer:
-      "Yes. We can work from instructions provided by the authorised family member, executor or professional contact. Retained belongings, access and the handover arrangements are agreed before work begins.",
+      "Yes. Probate and executry clearance is our main service. We take instructions from the family member, executor or solicitor dealing with the estate, and agree access, items to keep and the handover date.",
   },
   {
-    question: "How are reusable items and waste handled?",
+    question: "How much does a house clearance in Cumbernauld cost?",
     answer:
-      "Where appropriate, usable items can be separated for reuse. Waste is disposed of through licensed waste facilities. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, with transfer documentation available where applicable.",
+      "Every job is quoted individually. As a guide, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900. Items with resale value come off the price.",
   },
   {
-    question: "Do you cover properties near Cumbernauld as well?",
+    question: "Do you cover towns near Cumbernauld?",
     answer:
-      "Crawford House Clearance serves Cumbernauld and the wider Central Scotland area. Share the property postcode when you enquire and we will confirm whether the location is within coverage.",
+      "Yes. We cover Kilsyth, Kirkintilloch, Bishopbriggs, Airdrie and Coatbridge, as well as Falkirk and Stirling. Send the postcode and we will confirm.",
   },
 ] as const
 
@@ -104,9 +104,9 @@ export default function CumbernauldHouseClearance() {
 
       <ServicePageLayout
         breadcrumbLabel="House Clearance in Cumbernauld"
-        eyebrow="Practical property clearance in Cumbernauld"
+        eyebrow="Cumbernauld, Kilsyth and nearby towns"
         title="House Clearance in Cumbernauld"
-        introduction="Full and partial house clearances for homes, estates, landlords and managed properties. We agree what will be removed, what must stay, access and the price before work begins."
+        introduction="House clearance in Cumbernauld, Kilsyth, Kirkintilloch, Airdrie and Coatbridge, including probate and executry clearances, whole homes and single rooms, lofts and garages. You get a written quote before we start."
         imageSrc="/images/web/case_domestic_bedroom_before_full.webp"
         imageAlt="Bedroom before a domestic property clearance"
       >
@@ -120,10 +120,10 @@ export default function CumbernauldHouseClearance() {
                 Clear Instructions From the First Enquiry
               </h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Whether the work is prompted by a move, probate, a tenancy change
-                or an overfilled property, a clear plan helps everyone. We start
-                with the property details, the items that must remain and the
-                access available, then agree exactly what the clearance will cover.
+                Whether you are clearing a home after a death, moving,
+                changing tenants or freeing up space, we start with the same
+                questions: where the property is, what must stay and how we
+                get in.
               </p>
             </div>
 
@@ -142,15 +142,15 @@ export default function CumbernauldHouseClearance() {
           <div className="max-w-6xl mx-auto px-6 grid gap-12 md:grid-cols-2 md:items-start">
             <div>
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                A simple process
+                How it works
               </p>
               <h2 className="text-3xl font-semibold text-white">
                 A Simple Clearance Process
               </h2>
               <ol className="mt-8 space-y-6 text-text-muted">
-                <li><span className="font-semibold text-white">1. Tell us about the property.</span> Send the location, photos and a brief outline of what needs to be cleared.</li>
-                <li><span className="font-semibold text-white">2. Set the instructions.</span> We agree the included areas, retained items, access, timing and price.</li>
-                <li><span className="font-semibold text-white">3. Complete the agreed clearance.</span> Contents are taken to licensed waste facilities and the agreed areas are swept.</li>
+                <li><span className="font-semibold text-white">1. Send photos.</span> Send the postcode and photos by WhatsApp, or ask for a free visit.</li>
+                <li><span className="font-semibold text-white">2. Get a written quote.</span> It lists the areas, items to keep, access, timing and price.</li>
+                <li><span className="font-semibold text-white">3. We clear the property.</span> Reusable items go to local charities, the rest goes to licensed waste sites, and the cleared areas are swept.</li>
               </ol>
             </div>
 
@@ -158,15 +158,15 @@ export default function CumbernauldHouseClearance() {
               <h3 className="text-xl font-semibold text-white">Useful Details to Send</h3>
               <ul className="mt-6 space-y-3 text-text-muted">
                 <li>The Cumbernauld property postcode and the rooms involved</li>
-                <li>Photographs of the contents and any access constraints</li>
-                <li>Items, fixtures or paperwork that must remain</li>
+                <li>Photos of the contents and any access problems</li>
+                <li>Items, fixtures or paperwork that must stay</li>
                 <li>Any sale, tenancy, inspection or handover date</li>
-                <li>The authorised contact for decisions and access</li>
+                <li>Who makes decisions and gives us access</li>
               </ul>
               <p className="mt-6 leading-relaxed text-text-muted">
-                For an estate clearance, see our dedicated{" "}
+                Clearing the home of someone who has died? See our{" "}
                 <a href="/probate-house-clearance" className="text-stone-200 underline underline-offset-4 hover:text-white">
-                  probate and bereavement clearance service
+                  probate and executry house clearance service
                 </a>.
               </p>
             </aside>
@@ -176,15 +176,17 @@ export default function CumbernauldHouseClearance() {
         <section className="py-20 md:py-24">
           <div className="max-w-4xl mx-auto px-6">
             <p className="mb-3 text-center text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-              Licensed waste handling
+              Reuse first
             </p>
             <h2 className="text-center text-3xl font-semibold text-white">
-              Responsible Waste Disposal
+              Reuse First, Landfill Last
             </h2>
             <p className="mx-auto mt-5 max-w-2xl text-center leading-relaxed text-text-muted">
-              Where appropriate, usable items are separated for reuse. Waste is
-              disposed of through licensed waste facilities, and we agree in advance
-              what will be removed and what will be left in place.
+              Good furniture and household items go to local charities and
+              community projects. Materials are recycled, and only what is left
+              goes to licensed waste sites. We are a SEPA-registered waste
+              carrier, registration WCR/R/3023449, and you get a waste transfer
+              note.
             </p>
           </div>
         </section>
@@ -193,9 +195,9 @@ export default function CumbernauldHouseClearance() {
           <div className="max-w-4xl mx-auto px-6">
             <div className="mb-12 text-center">
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">Service area</p>
-              <h2 className="text-3xl font-semibold text-white">Cumbernauld and Central Scotland</h2>
+              <h2 className="text-3xl font-semibold text-white">Cumbernauld and the Outskirts of Glasgow</h2>
               <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-text-muted">
-                We provide house clearance in Cumbernauld as part of our Central Scotland service area. Send the postcode and a short description of the work, and we will confirm coverage and the next step.
+                From our base in nearby Banknock, we cover Cumbernauld and the north and east outskirts of Glasgow, as well as Falkirk and Stirling. Send the postcode and a short description of the work, and we will confirm we cover it.
               </p>
             </div>
 
