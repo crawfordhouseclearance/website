@@ -42,7 +42,7 @@ const houseClearance: PageMeta = {
 const falkirkHouseClearance: PageMeta = {
   title: "House Clearance Falkirk | Crawford House Clearance",
   description:
-    "House clearance in Falkirk, Larbert, Grangemouth and Denny: probate and executry clearances, whole homes, rooms, lofts and garages. Free quotes from photos.",
+    "House clearance in Falkirk, Larbert, Denny, Grangemouth, Bo'ness and Linlithgow: probate and executry, whole homes, rooms and lofts. Free quotes from photos.",
   path: "/house-clearance-falkirk",
 }
 

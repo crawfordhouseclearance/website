@@ -28,7 +28,7 @@ Historical implementation log. For current coding-agent operating rules, see
 ## Probate-first restructure (15 December 2026)
 
 - **Positioning (Gary):** probate and executry clearance first, then full and partial house clearance, then landlord work. Commercial is offered but not promoted. No construction-site, hazardous or fly-tipped waste. Use "probate" with "executry" alongside; the court step in Scotland is confirmation.
-- **Service area:** Falkirk, Stirling, Cumbernauld and the north and east outskirts of Glasgow (Bearsden round to Airdrie), not central Glasgow. Town pages: Falkirk, Stirling, Cumbernauld, Coatbridge, Kirkintilloch.
+- **Service area:** Falkirk, Stirling, Cumbernauld and the north and east outskirts of Glasgow (Bearsden round to Airdrie), not central Glasgow. Bo'ness and Linlithgow are covered from the Falkirk page (Gary, 15 December 2026). Town pages: Falkirk, Stirling, Cumbernauld, Coatbridge, Kirkintilloch.
 - **Approved published facts:** typical prices in `src/sections/PriceGuide.tsx` (Gary approved; every job still quoted individually; resale value comes off the price), £2m public liability (Simply Business, renews 25 March 2027), SEPA WCR/R/3023449. Reuse partners are not named on the site without their agreement. Don't publish other claims (reviews, response times, years trading) without Gary.
 - **New town page checklist:** page in `src/pages`, route in `src/App.tsx`, prerender list in `src/entry-server.tsx`, `src/seo/pageMeta.ts`, `vercel.json` rewrite, `public/_redirects`, `public/sitemap.xml`, footer link.
 - **Contrast:** `.card-surface` and `.bg-card` lighten `--color-text-muted` from the existing palette, because muted text on the card colour measured 4.2:1.

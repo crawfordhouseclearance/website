@@ -62,6 +62,8 @@ function LocalBusinessJsonLd() {
       "Bonnybridge",
       "Larbert",
       "Grangemouth",
+      "Bo'ness",
+      "Linlithgow",
       "Kirkintilloch",
       "Lenzie",
       "Bishopbriggs",

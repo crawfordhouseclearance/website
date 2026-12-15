@@ -15,7 +15,7 @@ function FalkirkServiceJsonLd() {
       url: PAGE_URL,
       description:
         "House clearance in Falkirk and nearby towns, including probate and executry clearances and single rooms, lofts and garages, with a written quote before work starts.",
-      areaServed: ["Falkirk", "Larbert", "Grangemouth", "Polmont", "Denny", "Bonnybridge", "Central Scotland"],
+      areaServed: ["Falkirk", "Larbert", "Grangemouth", "Polmont", "Denny", "Bonnybridge", "Bo'ness", "Linlithgow", "Central Scotland"],
       provider: {
         "@type": "LocalBusiness",
         name: "Crawford House Clearance",
@@ -82,6 +82,11 @@ const faqs = [
       "Yes. Probate and executry clearance is our main service. We work with the family, executor or solicitor, set aside anything to be kept, and fit the work around sale or handover dates.",
   },
   {
+    question: "Do you cover Bo'ness and Linlithgow?",
+    answer:
+      "Yes. We cover Bo'ness and Linlithgow as well as Falkirk, Grangemouth and Polmont. Send the postcode and a few photos, and we will confirm and quote.",
+  },
+  {
     question: "Can I send photos for a quote?",
     answer:
       "Yes. Send photos by WhatsApp to 07459 420152 with the postcode and a short note of what needs to go. If we need to see more, we can visit for free.",
@@ -111,7 +116,7 @@ export default function FalkirkHouseClearance() {
         breadcrumbLabel="House Clearance in Falkirk"
         eyebrow="Falkirk, Larbert, Grangemouth and nearby towns"
         title="House Clearance in Falkirk"
-        introduction="House clearance in Falkirk, Larbert, Grangemouth, Polmont, Denny and Bonnybridge, from probate and executry clearances to single rooms, lofts and garages. We are based nearby in Banknock, and you get a written quote before we start."
+        introduction="House clearance in Falkirk, Larbert, Grangemouth, Polmont, Denny, Bonnybridge, Bo'ness and Linlithgow, from probate and executry clearances to single rooms, lofts and garages. We are based nearby in Banknock, and you get a written quote before we start."
         imageSrc="/images/web/case_domestic_kitchen_before_full.webp"
         imageAlt="Kitchen before a domestic house clearance in Falkirk"
       >
@@ -220,8 +225,9 @@ export default function FalkirkHouseClearance() {
                   Falkirk and Nearby Coverage
                 </h3>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  We cover Falkirk, Larbert, Grangemouth, Polmont, Denny and
-                  Bonnybridge from our base in Banknock. If you are unsure
+                  We cover Falkirk, Larbert, Grangemouth, Polmont, Denny,
+                  Bonnybridge, Bo&rsquo;ness and Linlithgow from our base in
+                  Banknock. If you are unsure
                   whether we cover your area, send the postcode. We carry
                   £2 million public liability insurance and are a
                   SEPA-registered waste carrier, registration WCR/R/3023449.
