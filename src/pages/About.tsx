@@ -154,9 +154,8 @@ export default function About() {
               <h2 className="text-3xl font-semibold text-white">Where we work</h2>
               <p className="mt-5 leading-relaxed text-text-muted">
                 Crawford House Clearance covers Falkirk, Stirling, Cumbernauld,
-                Linlithgow and Bo&rsquo;ness. It also covers the north and east
-                outskirts of Glasgow, from Bearsden round to Airdrie. It does
-                not cover central Glasgow.
+                Linlithgow and Bo&rsquo;ness. We cover selected areas north and
+                east of Glasgow. Send us your postcode and we&rsquo;ll confirm.
               </p>
               <ul className="mt-6 space-y-3 text-text-muted">
                 {areaLinks.map((area) => (
@@ -192,9 +191,9 @@ export default function About() {
             <div>
               <h2 className="text-3xl font-semibold text-white">Reuse and waste</h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Reuse comes first. Good furniture and household items go to
-                local charities and community projects. Materials are recycled
-                where possible, and landfill is the last resort.
+                Reuse comes first. Where suitable, we set aside usable items for
+                reuse or donation. Materials are recycled where possible, and
+                landfill is the last resort.
               </p>
               <p className="mt-5 leading-relaxed text-text-muted">
                 Crawford House Clearance is a SEPA-registered waste carrier,
