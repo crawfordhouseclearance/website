@@ -193,7 +193,7 @@ export default function ProbateHouseClearance() {
                 >
                   guide to clearing a house during executry
                 </a>{" "}
-                covers authority, valuing the contents and Council Tax.
+                is a practical checklist for getting the house ready.
               </p>
               <a
                 href="https://www.scotcourts.gov.uk/taking-action/dealing-with-a-deceaseds-estate-in-scotland/guide-to-dealing-with-a-deceaseds-estate-in-scotland"

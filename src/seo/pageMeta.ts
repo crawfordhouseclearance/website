@@ -70,7 +70,7 @@ const coatbridgeHouseClearance: PageMeta = {
 const executryHouseClearanceGuide: PageMeta = {
   title: "Clearing a House During Executry in Scotland | Crawford",
   description:
-    "A plain-English guide for executors: who can authorise a house clearance, valuing contents for confirmation, and Council Tax and tenancy deadlines.",
+    "A practical checklist for executors and families: getting a house ready for clearance, keepsakes, papers and key dates, and how we work around the estate.",
   path: "/executry-house-clearance-guide",
 }
 
