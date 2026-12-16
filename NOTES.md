@@ -35,3 +35,11 @@ Historical implementation log. For current coding-agent operating rules, see
 - **Contrast:** `.card-surface` and `.bg-card` lighten `--color-text-muted` from the existing palette, because muted text on the card colour measured 4.2:1.
 - **Enquiry form** sends phone, clearance type and timing; `api/contact.ts` validates them.
 - **Tooling:** `npx eslint` fails on this machine; run `node node_modules/eslint/bin/eslint.js .`. The journey test strips ANSI colour codes when waiting for the preview URL. Source files mix CRLF and LF; keep each file's existing endings.
+
+## Analytics and enquiries (December 2026)
+
+- Use the existing Google tag destinations: GA4 property 533529079 and stream G-ESDPSCP5QB; AW-18178004943 is the existing Google Ads tag. GA4 Enhanced Measurement owns page views (including SPA history). Do not add manual page views while its history option is enabled.
+- One consented `generate_lead` follows the shared enquiry form's HTTP success plus explicit `ok: true`. The dedicated ad form also sends its existing direct Ads conversion, from the same success, not from visiting the thank-you page. Phone, WhatsApp, email and quote CTA clicks are separate GA4 intent events, not leads. Do not mark automatic `form_submit` as a lead.
+- Optional consent uses a no-SDK rejected document. Withdrawal persists rejection, stops local measurement, clears the analytics session and measurement cookies, and reloads; other open tabs recheck on notification, focus and page restoration. Already transmitted requests cannot be recalled. Ads user-data and personalisation consent stay denied; no enhanced-conversion contact fields are sent by the app.
+- Organic UTMs follow the CHC Vault convention: facebook/instagram/nextdoor with organic_social, google with organic, chc_outreach with email. Only recognised campaigns and placement patterns are kept after consent, per tab; update `src/analytics/attribution.ts` if adding an agreed campaign pattern. Do not put names or customer identifiers in UTMs, or tag the site's internal links. Google auto-tagging IDs are not sent as custom attribution fields.
+- Run `npm run lint`, `npm run build` and `npm run test:journey`. Tests mock the form and all third-party collection. GA4 key events/custom dimensions and any Google Ads settings require separate approval; see the Vault record before changing them.

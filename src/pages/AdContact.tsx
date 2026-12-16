@@ -5,12 +5,9 @@ import ContactForm from "../components/ContactForm"
 import Footer from "../components/Footer"
 import Header from "../components/Header"
 import { applyPageMeta } from "../seo/pageMeta"
-import { markAdConversion } from "../consent/adConversionMarker"
-import { useAdsConsent } from "../consent/adsConsent"
 
 export default function AdContact() {
   const navigate = useNavigate()
-  const { consent } = useAdsConsent()
 
   useEffect(() => {
     applyPageMeta("ad-contact")
@@ -71,10 +68,7 @@ export default function AdContact() {
             </div>
 
 
-            <ContactForm onSuccess={() => {
-              if (consent === "accepted") markAdConversion()
-              navigate("/ad-contact/thanks")
-            }} />
+            <ContactForm surface="ad_contact" onSuccess={() => navigate("/ad-contact/thanks")} />
 
           </div>
 

@@ -3,33 +3,11 @@ import { capturePostHog } from "../analytics/posthog"
 import Footer from "../components/Footer"
 import Header from "../components/Header"
 import { applyPageMeta } from "../seo/pageMeta"
-import { consumeAdConversionMarker } from "../consent/adConversionMarker"
-import {
-  ensureAdsMeasurement,
-  hasAcceptedAdsConsent,
-  useAdsConsent,
-} from "../consent/adsConsent"
 
 export default function AdContactThanks() {
-  const { consent } = useAdsConsent()
-
   useEffect(() => {
     applyPageMeta("ad-contact-thanks")
   }, [])
-
-  useEffect(() => {
-    if (consent !== "accepted" || !consumeAdConversionMarker()) return
-
-    void ensureAdsMeasurement().then((loaded) => {
-      if (!loaded || !hasAcceptedAdsConsent()) return
-
-      window.gtag?.("event", "conversion", {
-        send_to: "AW-18178004943/6xNrCOKLyu4cEM-v-dtD",
-        value: 1.0,
-        currency: "GBP",
-      })
-    })
-  }, [consent])
 
   return (
     <>

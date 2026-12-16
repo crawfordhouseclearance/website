@@ -1,5 +1,7 @@
 import { useRef, useState, type FormEvent } from "react"
 import { capturePostHog } from "../analytics/posthog"
+import { trackAcceptedEnquiry, type EnquirySurface } from "../analytics/google"
+import { hasAcceptedAdsConsent } from "../consent/preferences"
 
 /** Same-origin `/api/contact` on Vercel; override with VITE_CONTACT_API_URL for unusual setups */
 const CONTACT_API =
@@ -25,6 +27,7 @@ const inputClass =
   "w-full bg-input-surface border border-[color:var(--color-input-border)] rounded-lg px-4 py-3 text-white placeholder:text-stone-500 shadow-inner disabled:opacity-60"
 
 type ContactFormProps = {
+  surface?: EnquirySurface
   /**
    * Called after a successful submission. When provided, the inline success
    * confirmation is skipped so the caller can drive the next step (e.g.
@@ -33,13 +36,14 @@ type ContactFormProps = {
   onSuccess?: () => void
 }
 
-export default function ContactForm({ onSuccess }: ContactFormProps) {
+export default function ContactForm({ onSuccess, surface = "website" }: ContactFormProps) {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">(
     "idle",
   )
   const [errorMessage, setErrorMessage] = useState("")
   const submitInFlight = useRef(false)
   const formStarted = useRef(false)
+  const submitCompleted = useRef(false)
 
   function handleInteraction() {
     if (formStarted.current) return
@@ -49,7 +53,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault()
-    if (submitInFlight.current) return
+    if (submitInFlight.current || submitCompleted.current) return
 
     const form = e.currentTarget
     const fd = new FormData(form)
@@ -74,6 +78,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
       return
     }
 
+    const consentedAtSubmit = hasAcceptedAdsConsent()
     submitInFlight.current = true
     setStatus("loading")
     setErrorMessage("")
@@ -84,17 +89,23 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
       })
-      const data = (await r.json().catch(() => ({}))) as { error?: string }
+      const data = (await r.json().catch(() => ({}))) as { error?: string; ok?: boolean } | null
 
-      if (!r.ok) {
+      if (!r.ok || data?.ok !== true) {
         setErrorMessage(
-          data.error ?? "We couldn't send your enquiry. Please try again or call us.",
+          typeof data?.error === "string" ? data.error : "We couldn't send your enquiry. Please try again or call us.",
         )
         setStatus("error")
         return
       }
 
-      capturePostHog("quote_form_submitted")
+      submitCompleted.current = true
+      if (consentedAtSubmit && hasAcceptedAdsConsent()) {
+        try {
+          trackAcceptedEnquiry(surface)
+          capturePostHog("quote_form_submitted")
+        } catch { /* Optional measurement must never turn an accepted enquiry into a retry. */ }
+      }
 
       if (onSuccess) {
         onSuccess()
@@ -133,7 +144,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
     <form
       onSubmit={handleSubmit}
       onFocusCapture={handleInteraction}
-      className="space-y-6 max-w-2xl mx-auto"
+      className="ph-no-capture space-y-6 max-w-2xl mx-auto"
       aria-busy={status === "loading"}
     >
 
@@ -281,7 +292,7 @@ export default function ContactForm({ onSuccess }: ContactFormProps) {
         disabled={status === "loading"}
         className="w-full bg-cta text-brand-deep py-4 rounded-lg font-semibold hover:bg-cta-hover transition disabled:opacity-60 disabled:pointer-events-none"
       >
-        {status === "loading" ? "Sending…" : "Get a Quote"}
+        {status === "loading" ? "Sendingâ€¦" : "Get a Quote"}
       </button>
 
     </form>
