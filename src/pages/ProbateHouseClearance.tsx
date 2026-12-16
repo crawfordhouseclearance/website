@@ -223,7 +223,7 @@ export default function ProbateHouseClearance() {
                   Recent work
                 </p>
                 <h2 className="text-3xl font-semibold text-white">
-                  Probate clearance in Stirling
+                  House clearance in Stirling
                 </h2>
                 <p className="mt-5 leading-relaxed text-text-muted">
                   We cleared this house with care. We kept back the items that
@@ -252,7 +252,7 @@ export default function ProbateHouseClearance() {
                 <figure>
                   <img
                     src="/images/web/case_probate_room_before.webp"
-                    alt="Living room before probate clearance in Stirling"
+                    alt="Living room before house clearance in Stirling"
                     loading="lazy"
                     className="aspect-[4/3] w-full rounded-lg border border-border-soft object-cover"
                   />
@@ -261,7 +261,7 @@ export default function ProbateHouseClearance() {
                 <figure>
                   <img
                     src="/images/web/case_probate_room_after.webp"
-                    alt="Living room after probate clearance in Stirling"
+                    alt="Living room after house clearance in Stirling"
                     loading="lazy"
                     className="aspect-[4/3] w-full rounded-lg border border-border-soft object-cover"
                   />

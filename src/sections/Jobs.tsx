@@ -15,8 +15,8 @@ export default function Jobs() {
   }> = [
     {
       location: "Stirling",
-      jobType: "Probate clearance",
-      category: "Probate",
+      jobType: "Full house clearance",
+      category: "Domestic",
       context:
         "We cleared this house in Stirling with care.\nWe kept back the items that had been agreed.\nThe remaining contents were removed responsibly.",
       description: "",
@@ -27,13 +27,13 @@ export default function Jobs() {
         "/images/web/case_probate_room_after.webp",
       ],
       previewAlts: [
-        "Living room before probate clearance in Stirling",
+        "Living room before house clearance in Stirling",
         "The same living room after clearance in Stirling",
       ],
       modalImages: [
         {
           src: "/images/web/case_probate_room_before_full.webp",
-          alt: "Living room before probate clearance in Stirling",
+          alt: "Living room before house clearance in Stirling",
         },
         {
           src: "/images/web/case_probate_room_after_full.webp",
@@ -41,7 +41,7 @@ export default function Jobs() {
         },
         {
           src: "/images/web/case_probate_bedroom_before_full.webp",
-          alt: "Bedroom before probate clearance in Stirling",
+          alt: "Bedroom before house clearance in Stirling",
         },
         {
           src: "/images/web/case_probate_bedroom_after_full.webp",

@@ -169,7 +169,7 @@ export default function StirlingHouseClearance() {
                   Completed in Stirling
                 </p>
                 <h2 className="text-3xl font-semibold text-white">
-                  Full probate house clearance
+                  Full house clearance
                 </h2>
                 <p className="mt-5 leading-relaxed text-text-muted">
                   We cleared this Stirling house with care. We kept back the
@@ -188,7 +188,7 @@ export default function StirlingHouseClearance() {
                 <figure>
                   <img
                     src="/images/web/case_probate_room_before.webp"
-                    alt="Living room before probate house clearance in Stirling"
+                    alt="Living room before house clearance in Stirling"
                     loading="lazy"
                     className="aspect-[4/3] w-full rounded-lg border border-border-soft object-cover"
                   />
@@ -197,7 +197,7 @@ export default function StirlingHouseClearance() {
                 <figure>
                   <img
                     src="/images/web/case_probate_room_after.webp"
-                    alt="Living room after probate house clearance in Stirling"
+                    alt="Living room after house clearance in Stirling"
                     loading="lazy"
                     className="aspect-[4/3] w-full rounded-lg border border-border-soft object-cover"
                   />

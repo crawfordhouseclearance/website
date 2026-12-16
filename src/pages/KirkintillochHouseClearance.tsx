@@ -119,7 +119,7 @@ export default function KirkintillochHouseClearance() {
         title="House clearance in Kirkintilloch"
         introduction="We offer house clearance in Kirkintilloch, Lenzie, Bishopbriggs, Bearsden and Milngavie. We help families with probate and executry clearances, downsizing and clearing single rooms or lofts. You deal directly with Gary Crawford, the owner, and get a written quote before we start."
         imageSrc="/images/web/case_probate_bedroom_before_full.webp"
-        imageAlt="Bedroom before a probate clearance in Stirling"
+        imageAlt="Bedroom before a house clearance in Stirling"
       >
         <section className="py-20 md:py-24">
           <div className="max-w-6xl mx-auto px-6">
