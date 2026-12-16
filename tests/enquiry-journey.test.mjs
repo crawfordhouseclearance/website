@@ -294,6 +294,31 @@ test('contact links record intent only, never an enquiry or Ads conversion', asy
   } finally { await s.context.close(); }
 });
 
+test('service-page #quote buttons record quote intent only after consent, never a lead', async () => {
+  const s = await session();
+  try {
+    await s.page.goto(origin + '/house-clearance-prices');
+    await s.page.getByRole('button', { name: 'Reject optional cookies' }).click();
+    await s.page.evaluate(() => document.addEventListener('click', event => event.preventDefault()));
+    await s.page.locator('main a[href="#quote"]').first().evaluate(a => a.click());
+    assert.equal(only(await commands(s.page), 'quote_cta_click').length, 0);
+    assert.deepEqual(s.external, []);
+
+    await s.page.goto(origin + '/house-clearance-falkirk');
+    await s.page.getByRole('button', { name: /cookie settings/i }).click();
+    await accept(s.page);
+    await s.page.evaluate(() => document.addEventListener('click', event => event.preventDefault()));
+    await s.page.locator('main a[href="#quote"]').first().evaluate(a => a.click());
+    const queue = await commands(s.page);
+    const intents = only(queue, 'quote_cta_click');
+    assert.equal(intents.length, 1);
+    assert.equal(intents[0][2].placement, 'main');
+    assert.equal(only(queue, 'generate_lead').length, 0);
+    assert.equal(only(queue, 'conversion').length, 0);
+    assert.equal(s.submissions.length, 0);
+  } finally { await s.context.close(); }
+});
+
 test('withdrawing consent retires tracking in both tabs; new activity causes no optional requests', async () => {
   const s = await session();
   try {

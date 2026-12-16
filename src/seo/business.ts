@@ -83,9 +83,9 @@ export const businessEntity = {
   "@id": BUSINESS_ID,
   name: "Crawford House Clearance",
   description:
-    "Independent house clearance business run by Gary Crawford from Banknock, near Falkirk. Probate and executry clearance, full and partial house clearance, and end-of-tenancy clearance across Falkirk, Stirling, Cumbernauld and the north and east outskirts of Glasgow.",
+    "Independent, owner-run house clearance business run by Gary Crawford from Banknock, near Falkirk. Probate and executry clearance, full and partial house clearance, and end-of-tenancy clearance across Falkirk, Stirling, Cumbernauld and the north and east outskirts of Glasgow.",
   disambiguatingDescription:
-    "Owner-run business trading as Crawford House Clearance since 2025, based in Banknock. Not part of any other clearance or removals company or group.",
+    "Independent, owner-run business trading as Crawford House Clearance since 2025, based in Banknock, near Falkirk.",
   url: SITE_URL,
   telephone: "+447459420152",
   email: "gary@crawfordhouseclearance.co.uk",

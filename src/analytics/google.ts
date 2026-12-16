@@ -100,7 +100,8 @@ export function trackContactIntent(e: MouseEvent) {
   if (url.protocol === "tel:") event = "phone_click"
   else if (url.protocol === "mailto:") event = "email_click"
   else if (url.protocol === "https:" && ["wa.me", "api.whatsapp.com"].includes(url.hostname)) event = "whatsapp_click"
-  else if (url.origin === location.origin && (url.hash === "#contact" || url.pathname === "/ad-contact")) event = "quote_cta_click"
+  // `#contact` is the home page form; `#quote` is the form on service, town and guide pages.
+  else if (url.origin === location.origin && (url.hash === "#contact" || url.hash === "#quote" || url.pathname === "/ad-contact")) event = "quote_cta_click"
   if (!event || !startGoogleMeasurement()) return
   const placement = link.closest("header") ? "header"
     : link.closest("footer") ? "footer"

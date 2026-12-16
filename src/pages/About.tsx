@@ -73,7 +73,7 @@ export default function About() {
         breadcrumbLabel="About"
         eyebrow="Who we are"
         title="About Crawford House Clearance"
-        introduction="Crawford House Clearance is an independent house clearance business run by Gary Crawford from Banknock, near Falkirk. Gary helps families, executors and solicitors clear a family home after a bereavement, and clears houses, flats, lofts and garages. When you call or message, you speak to Gary."
+        introduction="Crawford House Clearance is an independent, owner-run house clearance business based in Banknock, near Falkirk. The owner, Gary Crawford, helps families, executors and solicitors clear a family home after a bereavement, and clears houses, flats, lofts and garages. When you call or message, you speak to Gary."
         imageSrc="/images/web/about_gary_portrait.webp"
         imageAlt="Gary Crawford, owner of Crawford House Clearance"
         imagePosition="object-top"
@@ -182,9 +182,9 @@ export default function About() {
             </div>
 
             <div>
-              <h2 className="text-3xl font-semibold text-white">Reviews and contact</h2>
+              <h2 className="text-3xl font-semibold text-white">Google profile and contact</h2>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Read reviews on our{" "}
+                Find us on our{" "}
                 <a href={GOOGLE_PROFILE_URL} className={LINK_CLASS} target="_blank" rel="noopener noreferrer">
                   Google Business Profile
                 </a>
@@ -201,12 +201,6 @@ export default function About() {
                 </a>
                 . Send the property postcode and photos by WhatsApp for a
                 quote, or use the form below.
-              </p>
-              <p className="mt-5 leading-relaxed text-text-muted">
-                Crawford House Clearance is not part of, or connected with, any
-                other clearance or removals company. If you want to check you
-                have the right business, our phone number is 07459 420152
-                and our website is crawfordhouseclearance.co.uk.
               </p>
             </div>
           </div>

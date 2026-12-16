@@ -49,7 +49,9 @@ export default function TownPrices({ town, councils, surface = false }: TownPric
           </p>
           <p className="mt-5 leading-relaxed text-text-muted">
             Only one or two large items to get rid of? A bulky uplift from{" "}
-            {councilList(councils)} may cost less than a clearance. Our{" "}
+            {councilList(councils)} may cost less than a clearance. Each
+            council sets its own items, charges and booking, so check its page.
+            Our{" "}
             <a href={PRICES_PATH} className={LINK_CLASS}>
               house clearance price guide
             </a>{" "}

@@ -31,7 +31,7 @@ const priceFactors = [
   },
   {
     title: "Items that need special disposal",
-    text: "Fridges and freezers need specialist recycling. Sofas, armchairs and other upholstered seating have to be kept separate and sent for specialist treatment under current waste rules, so they cost more to dispose of than most furniture.",
+    text: "Fridges and freezers need specialist recycling. Sofas, armchairs and other upholstered seating can contain persistent organic pollutants (POPs). Under SEPA guidance they can't be landfilled or recycled and are sent for destruction, usually by incineration, so they cost more to dispose of than most furniture.",
   },
   {
     title: "What stays in the house",
@@ -61,13 +61,13 @@ const options = [
     title: "Skip hire",
     who: "You, family or friends fill the skip.",
     bestFor: "Renovation or garden waste, or a clear-out when you have people to do the lifting.",
-    check: "Space on a drive, or a council permit if the skip goes on the road (the skip company usually arranges this). Fridges, freezers and most electrical items usually can't go in a skip.",
+    check: "Space on a drive, or a council permit if the skip goes on the road (the skip company usually arranges this). Ask what the company accepts: rules vary, and fridges, freezers, electrical items and sofas are often excluded or charged extra.",
   },
   {
     title: "Council bulky uplift",
-    who: "You put the items outside for collection on the agreed day.",
+    who: "Usually you put the items outside for collection on the agreed day. Arrangements vary by council.",
     bestFor: "One or a few large household items, such as a sofa, a bed or a wardrobe.",
-    check: "Which items your council takes, how many, the charge and how long you wait for a collection date.",
+    check: "Each council sets its own rules: which items it takes, how many, the charge and how long you wait for a collection date.",
   },
 ] as const
 
@@ -99,12 +99,12 @@ const faqs = [
   {
     question: "Is a skip cheaper than a house clearance?",
     answer:
-      "It can be, if you have people to do the lifting and room for the skip. Allow for the items that can't go in a skip, such as fridges and freezers, and for the time it takes to fill it.",
+      "It can be, if you have people to do the lifting and room for the skip. Check what the skip company accepts, because rules vary and items such as fridges and freezers are often excluded, and allow for the time it takes to fill it.",
   },
   {
     question: "When is the council's bulky uplift a better choice?",
     answer:
-      "If you only have one or a few large items and can get them outside, a council bulky uplift is often the cheapest option. Each council sets its own charges and list of items it will collect.",
+      "If you only have one or a few large items and can get them outside, a council bulky uplift is often the cheapest option. Arrangements vary: each council sets its own charges, booking process and list of items it will collect.",
   },
   {
     question: "Can you clear just one room, a loft or a garage?",
