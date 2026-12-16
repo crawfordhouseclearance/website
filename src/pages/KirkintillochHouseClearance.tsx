@@ -1,5 +1,8 @@
 import { useEffect } from "react"
 import ServicePageLayout from "../components/ServicePageLayout"
+import TownPrices from "../components/TownPrices"
+import { councils } from "../data/councils"
+import { businessSummary, faqPageJsonLd } from "../seo/business"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL =
@@ -16,12 +19,7 @@ function KirkintillochServiceJsonLd() {
       description:
         "House clearance in Kirkintilloch, Lenzie, Bishopbriggs, Bearsden and Milngavie, including probate and executry clearances, downsizing and partial clearances of rooms and lofts.",
       areaServed: ["Kirkintilloch", "Lenzie", "Bishopbriggs", "Bearsden", "Milngavie", "East Dunbartonshire"],
-      provider: {
-        "@type": "LocalBusiness",
-        name: "Crawford House Clearance",
-        url: "https://www.crawfordhouseclearance.co.uk/",
-        telephone: "+447459420152",
-      },
+      provider: businessSummary,
     },
     {
       "@context": "https://schema.org",
@@ -41,6 +39,7 @@ function KirkintillochServiceJsonLd() {
         },
       ],
     },
+    faqPageJsonLd(faqs),
   ]
 
   return (
@@ -205,6 +204,8 @@ export default function KirkintillochHouseClearance() {
             </p>
           </div>
         </section>
+
+        <TownPrices town="Kirkintilloch" councils={[councils.eastDunbartonshire]} />
 
         <section className="section-surface section-divider py-20 md:py-24">
           <div className="max-w-4xl mx-auto px-6">

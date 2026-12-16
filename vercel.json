@@ -11,6 +11,10 @@
       "destination": "/house-clearance.html"
     },
     {
+      "source": "/house-clearance-prices",
+      "destination": "/house-clearance-prices.html"
+    },
+    {
       "source": "/probate-house-clearance",
       "destination": "/probate-house-clearance.html"
     },

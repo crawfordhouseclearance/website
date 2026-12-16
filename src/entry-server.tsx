@@ -7,6 +7,7 @@ export const prerenderPaths = [
   "/",
   "/privacy",
   "/house-clearance",
+  "/house-clearance-prices",
   "/probate-house-clearance",
   "/commercial-clearance",
   "/landlord-end-of-tenancy-clearance",

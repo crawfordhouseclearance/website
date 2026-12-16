@@ -1,5 +1,6 @@
 import { useEffect } from "react"
 import ServicePageLayout from "../components/ServicePageLayout"
+import { businessSummary, faqPageJsonLd } from "../seo/business"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL = "https://www.crawfordhouseclearance.co.uk/professionals"
@@ -15,12 +16,7 @@ function ProfessionalsServiceJsonLd() {
       description:
         "Probate, executry and end-of-tenancy clearance for solicitors, executors, estate agents, landlords and letting agents across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow.",
       areaServed: ["Falkirk", "Stirling", "Cumbernauld", "Larbert", "Grangemouth", "Denny", "Kilsyth", "Kirkintilloch", "Bishopbriggs", "Bearsden", "Airdrie", "Central Scotland"],
-      provider: {
-        "@type": "LocalBusiness",
-        name: "Crawford House Clearance",
-        url: "https://www.crawfordhouseclearance.co.uk/",
-        telephone: "+447459420152",
-      },
+      provider: businessSummary,
     },
     {
       "@context": "https://schema.org",
@@ -40,6 +36,7 @@ function ProfessionalsServiceJsonLd() {
         },
       ],
     },
+    faqPageJsonLd(faqs),
   ]
 
   return (

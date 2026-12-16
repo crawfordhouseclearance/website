@@ -1,5 +1,9 @@
 import { useEffect } from "react"
+import LocalAreaNotes from "../components/LocalAreaNotes"
 import ServicePageLayout from "../components/ServicePageLayout"
+import TownPrices from "../components/TownPrices"
+import { councils } from "../data/councils"
+import { businessSummary, faqPageJsonLd } from "../seo/business"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL =
@@ -15,13 +19,8 @@ function CumbernauldServiceJsonLd() {
       url: PAGE_URL,
       description:
         "House clearance in Cumbernauld, Kilsyth, Condorrat and Croy, including probate and executry clearances and partial clearances of rooms, lofts and garages.",
-      areaServed: ["Cumbernauld", "Kilsyth", "Condorrat", "Croy", "Central Scotland"],
-      provider: {
-        "@type": "LocalBusiness",
-        name: "Crawford House Clearance",
-        url: "https://www.crawfordhouseclearance.co.uk/",
-        telephone: "+447459420152",
-      },
+      areaServed: ["Cumbernauld", "Kilsyth", "Condorrat", "Croy", "Mollinsburn", "Central Scotland"],
+      provider: businessSummary,
     },
     {
       "@context": "https://schema.org",
@@ -41,6 +40,7 @@ function CumbernauldServiceJsonLd() {
         },
       ],
     },
+    faqPageJsonLd(faqs),
   ]
 
   return (
@@ -84,12 +84,27 @@ const faqs = [
   {
     question: "How much does a house clearance in Cumbernauld cost?",
     answer:
-      "We quote for each job individually. As a guide, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900.",
+      "We quote for each job individually. As a guide, a single room, loft or garage starts from £150, a 1-bedroom flat is typically £300 to £600 and a 2-bedroom property £450 to £900.",
   },
   {
     question: "Do you cover towns near Cumbernauld?",
     answer:
-      "Yes. We cover Kilsyth, Condorrat and Croy, as well as Falkirk and Stirling. For Kirkintilloch, Lenzie and Bishopbriggs, or Coatbridge, Airdrie and Chryston, see our pages for those areas. Send the postcode and we will confirm.",
+      "Yes. We cover Kilsyth, Condorrat, Croy and Mollinsburn, as well as Falkirk and Stirling. For Kirkintilloch, Lenzie and Bishopbriggs, or Coatbridge, Airdrie and Chryston, see our pages for those areas. Send the postcode and we will confirm.",
+  },
+] as const
+
+const localAreas = [
+  {
+    title: "Cumbernauld and Condorrat",
+    text: "Both are in the North Lanarkshire Council area. If you only have one or two large items, North Lanarkshire Council's special uplift may be enough.",
+  },
+  {
+    title: "Kilsyth and Croy",
+    text: "Kilsyth and Croy are both a short drive from Banknock. Tell us about any loft, garage or shed as well as the house, so it's all in one quote.",
+  },
+  {
+    title: "Mollinsburn and Moodiesburn",
+    text: "Mollinsburn is just south-west of Cumbernauld, by the M80 and M73. For Moodiesburn, Chryston and Stepps, see our Coatbridge page, which covers those areas.",
   },
 ] as const
 
@@ -106,7 +121,7 @@ export default function CumbernauldHouseClearance() {
         breadcrumbLabel="House clearance in Cumbernauld"
         eyebrow="Cumbernauld, Kilsyth and nearby towns"
         title="House clearance in Cumbernauld"
-        introduction="We offer house clearance in Cumbernauld, Kilsyth, Condorrat and Croy. We handle probate and executry clearances and clear whole homes, single rooms, lofts and garages. You get a written quote before we start."
+        introduction="We offer house clearance in Cumbernauld, Kilsyth, Condorrat, Croy and Mollinsburn. We handle probate and executry clearances and clear whole homes, single rooms, lofts and garages. You get a written quote before we start."
         imageSrc="/images/web/case_domestic_bedroom_before_full.webp"
         imageAlt="Bedroom before a house clearance"
       >
@@ -191,13 +206,22 @@ export default function CumbernauldHouseClearance() {
           </div>
         </section>
 
+        <TownPrices town="Cumbernauld" councils={[councils.northLanarkshire]} surface />
+
+        <LocalAreaNotes
+          heading="Clearing a house around Cumbernauld"
+          introduction="Cumbernauld is a few minutes down the M80 from our base in Banknock, so the G67, G68 and G65 postcodes are all close by. A few local points are worth knowing when you plan a clearance."
+          areas={localAreas}
+          note="If it's a flat or a house with steps up to the front door, tell us the floor, whether there is a lift and how far the van can get. It affects loading time, so it helps us quote accurately."
+        />
+
         <section className="section-surface section-divider py-20 md:py-24">
           <div className="max-w-4xl mx-auto px-6">
             <div className="mb-12 text-center">
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">Service area</p>
               <h2 className="text-3xl font-semibold text-white">Cumbernauld, Kilsyth, Condorrat and Croy</h2>
               <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-text-muted">
-                From our base in nearby Banknock, we cover Cumbernauld, Kilsyth, Condorrat and Croy, as well as Falkirk and Stirling. Send the postcode and a short description of the work, and we will confirm we cover it.
+                From our base in nearby Banknock, we cover Cumbernauld, Kilsyth, Condorrat, Croy and Mollinsburn, as well as Falkirk and Stirling. Send the postcode and a short description of the work, and we will confirm we cover it.
               </p>
               <p className="mx-auto mt-5 max-w-2xl leading-relaxed text-text-muted">
                 Closer to Glasgow? See our{" "}

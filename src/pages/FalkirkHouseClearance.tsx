@@ -1,5 +1,9 @@
 import { useEffect } from "react"
+import LocalAreaNotes from "../components/LocalAreaNotes"
 import ServicePageLayout from "../components/ServicePageLayout"
+import TownPrices from "../components/TownPrices"
+import { councils } from "../data/councils"
+import { businessSummary, faqPageJsonLd } from "../seo/business"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL =
@@ -15,13 +19,8 @@ function FalkirkServiceJsonLd() {
       url: PAGE_URL,
       description:
         "House clearance in Falkirk and nearby towns. We handle probate and executry clearances and clear single rooms, lofts and garages. You get a written quote before we start.",
-      areaServed: ["Falkirk", "Larbert", "Grangemouth", "Polmont", "Denny", "Bonnybridge", "Bo'ness", "Linlithgow", "Central Scotland"],
-      provider: {
-        "@type": "LocalBusiness",
-        name: "Crawford House Clearance",
-        url: "https://www.crawfordhouseclearance.co.uk/",
-        telephone: "+447459420152",
-      },
+      areaServed: ["Falkirk", "Camelon", "Larbert", "Stenhousemuir", "Grangemouth", "Polmont", "Denny", "Bonnybridge", "Bo'ness", "Linlithgow", "Central Scotland"],
+      provider: businessSummary,
     },
     {
       "@context": "https://schema.org",
@@ -41,6 +40,7 @@ function FalkirkServiceJsonLd() {
         },
       ],
     },
+    faqPageJsonLd(faqs),
   ]
 
   return (
@@ -82,9 +82,9 @@ const faqs = [
       "Yes. We work with the family, executor or solicitor, set aside anything to be kept, and fit the work around sale or handover dates.",
   },
   {
-    question: "Do you cover Bo'ness and Linlithgow?",
+    question: "Do you cover Camelon, Larbert, Bo'ness and Linlithgow?",
     answer:
-      "Yes. We cover Bo'ness and Linlithgow as well as Falkirk, Grangemouth and Polmont. Send the postcode and a few photos, and we will confirm and quote.",
+      "Yes. As well as Falkirk, we cover Camelon, Larbert, Stenhousemuir, Grangemouth, Polmont, Bo'ness and Linlithgow. Send the postcode and a few photos, and we will confirm and quote.",
   },
   {
     question: "Can I send photos for a quote?",
@@ -94,12 +94,27 @@ const faqs = [
   {
     question: "How much does a house clearance in Falkirk cost?",
     answer:
-      "We quote for each job individually. As a guide, a single room, loft or garage starts from £150 and a 3-bedroom house is typically £700 to £1,400.",
+      "We quote for each job individually. As a guide, a single room, loft or garage starts from £150 and a 3-bedroom house is typically £700 to £1,400. Our price guide explains what affects the cost.",
   },
   {
     question: "What happens to the contents?",
     answer:
       "We take good furniture and household items to local charities and community projects. We recycle materials and take the rest to licensed waste sites. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449. You get a waste transfer note.",
+  },
+] as const
+
+const localAreas = [
+  {
+    title: "Falkirk, Camelon, Larbert and Stenhousemuir",
+    text: "These are all in the Falkirk Council area and a short drive from our base. If you only have one or two large items, Falkirk Council's bulky uplift may be enough.",
+  },
+  {
+    title: "Grangemouth, Polmont and Bo'ness",
+    text: "Also in the Falkirk Council area, reached along the M9. Tell us about any loft, garage or shed as well as the house, so it's all in one quote.",
+  },
+  {
+    title: "Linlithgow",
+    text: "Linlithgow is in West Lothian, not Falkirk, so bulky uplifts there are booked through West Lothian Council. We clear houses in Linlithgow in the same way as anywhere else we cover.",
   },
 ] as const
 
@@ -114,9 +129,9 @@ export default function FalkirkHouseClearance() {
 
       <ServicePageLayout
         breadcrumbLabel="House clearance in Falkirk"
-        eyebrow="Falkirk, Larbert, Grangemouth and nearby towns"
+        eyebrow="Falkirk, Camelon, Larbert and nearby towns"
         title="House clearance in Falkirk"
-        introduction="We offer house clearance in Falkirk, Larbert, Grangemouth, Polmont, Denny, Bonnybridge, Bo'ness and Linlithgow. Based nearby in Banknock, we handle probate and executry clearances as well as single rooms, lofts and garages. You get a written quote before we start."
+        introduction="We offer house clearance in Falkirk, Camelon, Larbert, Stenhousemuir, Grangemouth, Polmont, Denny, Bonnybridge, Bo'ness and Linlithgow. Based nearby in Banknock, we handle probate and executry clearances as well as single rooms, lofts and garages. You get a written quote before we start."
         imageSrc="/images/web/case_domestic_kitchen_before_full.webp"
         imageAlt="Kitchen before a domestic house clearance in Falkirk"
       >
@@ -224,9 +239,9 @@ export default function FalkirkHouseClearance() {
                   Falkirk and nearby towns
                 </h3>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  We cover Falkirk, Larbert, Grangemouth, Polmont, Denny,
-                  Bonnybridge, Bo&rsquo;ness and Linlithgow from our base in
-                  Banknock. If you are unsure
+                  We cover Falkirk, Camelon, Larbert, Stenhousemuir,
+                  Grangemouth, Polmont, Denny, Bonnybridge, Bo&rsquo;ness and
+                  Linlithgow from our base in Banknock. If you are unsure
                   whether we cover your area, send the postcode. We carry
                   £2 million public liability insurance and are a
                   SEPA-registered waste carrier, registration WCR/R/3023449.
@@ -245,6 +260,15 @@ export default function FalkirkHouseClearance() {
             </div>
           </div>
         </section>
+
+        <TownPrices town="Falkirk" councils={[councils.falkirk, councils.westLothian]} surface />
+
+        <LocalAreaNotes
+          heading="Clearing a house around Falkirk"
+          introduction="We travel from Banknock along the A803, M876 and M9, so the whole Falkirk district is close by. A few local points are worth knowing when you plan a clearance."
+          areas={localAreas}
+          note="Wherever the property is, tell us the floor and whether there is a lift if it's a flat, how the loft is reached, and where a van can stop. Busy town-centre streets and shared closes take longer to load, so these details help us quote accurately."
+        />
 
         <section className="section-surface section-divider py-20 md:py-24">
           <div className="max-w-4xl mx-auto px-6">

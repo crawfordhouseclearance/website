@@ -1,5 +1,8 @@
 import { useEffect } from "react"
 import ServicePageLayout from "../components/ServicePageLayout"
+import { councils } from "../data/councils"
+import { PRICES_PATH, typicalPrices } from "../data/prices"
+import { businessSummary, faqPageJsonLd } from "../seo/business"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL =
@@ -16,12 +19,7 @@ function CoatbridgeServiceJsonLd() {
       description:
         "House clearance in Coatbridge, Airdrie, Chryston, Stepps, Moodiesburn and Muirhead, including probate and executry clearances, lofts, garages and end-of-tenancy clearances.",
       areaServed: ["Coatbridge", "Airdrie", "Chryston", "Stepps", "Moodiesburn", "Muirhead", "North Lanarkshire"],
-      provider: {
-        "@type": "LocalBusiness",
-        name: "Crawford House Clearance",
-        url: "https://www.crawfordhouseclearance.co.uk/",
-        telephone: "+447459420152",
-      },
+      provider: businessSummary,
     },
     {
       "@context": "https://schema.org",
@@ -41,6 +39,7 @@ function CoatbridgeServiceJsonLd() {
         },
       ],
     },
+    faqPageJsonLd(faqs),
   ]
 
   return (
@@ -68,14 +67,6 @@ const clearanceServices = [
     title: "Landlord and end-of-tenancy clearance",
     text: "We remove furniture and belongings left by the tenant so the property is ready for cleaning, repairs or re-letting.",
   },
-] as const
-
-const typicalPrices = [
-  ["Single room, loft or garage", "from £150"],
-  ["1-bedroom property", "£300 to £600"],
-  ["2-bedroom property", "£450 to £900"],
-  ["3-bedroom property", "£700 to £1,400"],
-  ["4 or more bedrooms", "from £1,200"],
 ] as const
 
 const faqs = [
@@ -185,15 +176,23 @@ export default function CoatbridgeHouseClearance() {
             <aside className="card-surface p-8">
               <h3 className="text-xl font-semibold text-white">Typical prices</h3>
               <dl className="mt-6 space-y-3 text-text-muted">
-                {typicalPrices.map(([label, price]) => (
-                  <div key={label} className="flex justify-between gap-6 border-b border-border-soft pb-3">
-                    <dt>{label}</dt>
-                    <dd className="font-semibold text-white">{price}</dd>
+                {typicalPrices.map((row) => (
+                  <div key={row.job} className="flex justify-between gap-6 border-b border-border-soft pb-3">
+                    <dt>{row.job}</dt>
+                    <dd className="whitespace-nowrap font-semibold text-white">{row.price}</dd>
                   </div>
                 ))}
               </dl>
               <p className="mt-6 leading-relaxed text-text-muted">
-                We quote for each job individually.
+                We quote for each job individually. See{" "}
+                <a href={PRICES_PATH} className="text-stone-200 underline underline-offset-4 hover:text-white">
+                  what affects the price
+                </a>
+                . For one or two large items, a{" "}
+                <a href={councils.northLanarkshire.href} className="text-stone-200 underline underline-offset-4 hover:text-white" target="_blank" rel="noopener noreferrer">
+                  North Lanarkshire Council special uplift
+                </a>{" "}
+                may cost less.
               </p>
             </aside>
           </div>

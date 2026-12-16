@@ -1,10 +1,4 @@
-const prices = [
-  { job: "Single room, loft or garage", price: "from £150" },
-  { job: "1-bedroom flat", price: "£300 to £600" },
-  { job: "2-bedroom property", price: "£450 to £900" },
-  { job: "3-bedroom house", price: "£700 to £1,400" },
-  { job: "4 bedrooms or more", price: "from £1,200" },
-] as const
+import { PRICES_PATH, typicalPrices as prices } from "../data/prices"
 
 const contentsRoutes = [
   {
@@ -28,11 +22,14 @@ const contentsRoutes = [
 type PriceGuideProps = {
   surface?: boolean
   quoteHref?: string
+  /** Link to the dedicated prices page; off on that page itself. */
+  showPricesLink?: boolean
 }
 
 export default function PriceGuide({
   surface = true,
   quoteHref = "#contact",
+  showPricesLink = true,
 }: PriceGuideProps) {
   return (
     <section
@@ -92,13 +89,21 @@ export default function PriceGuide({
               van can all affect the cost.
             </p>
 
-            <div className="mt-auto pt-7">
+            <div className="mt-auto flex flex-wrap items-center gap-x-6 gap-y-4 pt-7">
               <a
                 href={quoteHref}
                 className="inline-flex rounded-lg bg-cta px-5 py-3 text-sm font-semibold text-brand-deep transition hover:bg-cta-hover"
               >
                 Get your free quote
               </a>
+              {showPricesLink && (
+                <a
+                  href={PRICES_PATH}
+                  className="text-sm font-semibold text-white underline underline-offset-4 hover:text-cta"
+                >
+                  Full price guide
+                </a>
+              )}
             </div>
           </div>
 

@@ -1,6 +1,7 @@
 import { useEffect } from "react"
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom"
 import { applyPageMeta } from "./seo/pageMeta"
+import { businessGraph, businessReference, SITE_URL } from "./seo/business"
 import Header from "./components/Header"
 import Hero from "./components/Hero"
 import Footer from "./components/Footer"
@@ -31,6 +32,7 @@ import CommercialClearance from "./pages/CommercialClearance"
 import HouseClearance from "./pages/HouseClearance"
 import LandlordEndOfTenancyClearance from "./pages/LandlordEndOfTenancyClearance"
 import Professionals from "./pages/Professionals"
+import HouseClearancePrices from "./pages/HouseClearancePrices"
 
 const homepageSectionIds = new Set([
   "probate",
@@ -40,52 +42,18 @@ const homepageSectionIds = new Set([
   "contact",
 ])
 
-/** JSON-LD for `/` only (see Home); business details match site copy and public assets. */
+/** JSON-LD for `/` only: the full business entity, shared with `/about`. */
 function LocalBusinessJsonLd() {
-  const data = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "@id": "https://www.crawfordhouseclearance.co.uk/#business",
-    name: "Crawford House Clearance",
-    founder: { "@type": "Person", name: "Gary Crawford" },
-    foundingDate: "2025",
-    url: "https://www.crawfordhouseclearance.co.uk/",
-    telephone: "+447459420152",
-    email: "gary@crawfordhouseclearance.co.uk",
-    logo: "https://www.crawfordhouseclearance.co.uk/images/web/logo.png",
-    image: "https://www.crawfordhouseclearance.co.uk/images/web/home-hero-house-clearance.webp",
-    areaServed: [
-      "Falkirk",
-      "Stirling",
-      "Cumbernauld",
-      "Kilsyth",
-      "Denny",
-      "Bonnybridge",
-      "Larbert",
-      "Grangemouth",
-      "Bo'ness",
-      "Linlithgow",
-      "Kirkintilloch",
-      "Lenzie",
-      "Bishopbriggs",
-      "Bearsden",
-      "Milngavie",
-      "Coatbridge",
-      "Airdrie",
-      "Chryston",
-      "Stepps",
-      "Moodiesburn",
-      "Muirhead",
-      "Central Scotland",
-    ],
-    serviceType: [
-      "Probate and executry house clearance",
-      "Full house clearance",
-      "Partial house clearance",
-      "Commercial clearance",
-    ],
-    sameAs: ["https://wa.me/447459420152", "https://g.page/r/CXvdBIDOcPqiEAE/"],
-  }
+  const data = businessGraph([
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}#website`,
+      name: "Crawford House Clearance",
+      url: SITE_URL,
+      inLanguage: "en-GB",
+      publisher: businessReference,
+    },
+  ])
   return (
     <script
       type="application/ld+json"
@@ -150,6 +118,7 @@ export function AppRoutes() {
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/house-clearance" element={<HouseClearance />} />
+      <Route path="/house-clearance-prices" element={<HouseClearancePrices />} />
       <Route path="/probate-house-clearance" element={<ProbateHouseClearance />} />
       <Route path="/house-clearance-falkirk" element={<FalkirkHouseClearance />} />
       <Route path="/house-clearance-stirling" element={<StirlingHouseClearance />} />

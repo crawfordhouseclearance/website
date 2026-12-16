@@ -1,5 +1,6 @@
 import { useEffect } from "react"
 import ServicePageLayout from "../components/ServicePageLayout"
+import { businessSummary, faqPageJsonLd } from "../seo/business"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL =
@@ -16,12 +17,7 @@ function CommercialServiceJsonLd() {
       description:
         "Commercial clearance of furniture, stock and removable fittings from offices, shops and units in Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow.",
       areaServed: ["Falkirk", "Stirling", "Cumbernauld", "Larbert", "Grangemouth", "Central Scotland"],
-      provider: {
-        "@type": "LocalBusiness",
-        name: "Crawford House Clearance",
-        url: "https://www.crawfordhouseclearance.co.uk/",
-        telephone: "+447459420152",
-      },
+      provider: businessSummary,
     },
     {
       "@context": "https://schema.org",
@@ -41,6 +37,7 @@ function CommercialServiceJsonLd() {
         },
       ],
     },
+    faqPageJsonLd(faqs),
   ]
 
   return (

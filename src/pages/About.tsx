@@ -1,60 +1,37 @@
 import { useEffect } from "react"
 import { capturePostHog } from "../analytics/posthog"
 import ServicePageLayout from "../components/ServicePageLayout"
+import { PRICES_PATH } from "../data/prices"
+import {
+  businessGraph,
+  businessReference,
+  GOOGLE_PROFILE_URL,
+  SITE_URL,
+} from "../seo/business"
 import { applyPageMeta } from "../seo/pageMeta"
 
-const SITE_URL = "https://www.crawfordhouseclearance.co.uk/"
 const PAGE_URL = `${SITE_URL}about`
-const GOOGLE_PROFILE_URL = "https://g.page/r/CXvdBIDOcPqiEAE/"
 
 const LINK_CLASS =
   "text-stone-200 underline underline-offset-4 hover:text-white"
 
 function AboutJsonLd() {
-  const data = [
+  const data = businessGraph([
     {
-      "@context": "https://schema.org",
       "@type": "AboutPage",
       name: "About Crawford House Clearance",
       url: PAGE_URL,
       inLanguage: "en-GB",
-      mainEntity: {
-        "@type": "LocalBusiness",
-        "@id": `${SITE_URL}#business`,
-        name: "Crawford House Clearance",
-        url: SITE_URL,
-        telephone: "+447459420152",
-        founder: { "@type": "Person", name: "Gary Crawford" },
-        foundingDate: "2025",
-        address: {
-          "@type": "PostalAddress",
-          addressLocality: "Banknock",
-          addressRegion: "Falkirk",
-          addressCountry: "GB",
-        },
-        areaServed: [
-          "Falkirk",
-          "Stirling",
-          "Cumbernauld",
-          "Linlithgow",
-          "Bo'ness",
-          "Kirkintilloch",
-          "Bearsden",
-          "Coatbridge",
-          "Airdrie",
-        ],
-        sameAs: ["https://wa.me/447459420152", GOOGLE_PROFILE_URL],
-      },
+      mainEntity: businessReference,
     },
     {
-      "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
         { "@type": "ListItem", position: 2, name: "About", item: PAGE_URL },
       ],
     },
-  ]
+  ])
 
   return (
     <script
@@ -74,6 +51,7 @@ const areaLinks = [
 
 const facts = [
   ["Owner", "Gary Crawford"],
+  ["Business", "Independent and owner-run"],
   ["Based in", "Banknock, near Falkirk"],
   ["Trading since", "2025"],
   ["Services", "Probate, executry and house clearance"],
@@ -95,7 +73,7 @@ export default function About() {
         breadcrumbLabel="About"
         eyebrow="Who we are"
         title="About Crawford House Clearance"
-        introduction="Crawford House Clearance is a house clearance business run by Gary Crawford from Banknock, near Falkirk. Most of the work is helping families, executors and solicitors clear a family home after a bereavement. When you call or message, you speak to Gary."
+        introduction="Crawford House Clearance is an independent house clearance business run by Gary Crawford from Banknock, near Falkirk. Gary helps families, executors and solicitors clear a family home after a bereavement, and clears houses, flats, lofts and garages. When you call or message, you speak to Gary."
         imageSrc="/images/web/about_gary_portrait.webp"
         imageAlt="Gary Crawford, owner of Crawford House Clearance"
         imagePosition="object-top"
@@ -176,11 +154,11 @@ export default function About() {
                 stays and the price.
               </p>
               <p className="mt-5 leading-relaxed text-text-muted">
-                Typical prices are shown on the{" "}
-                <a href="/#prices" className={LINK_CLASS}>
-                  home page
-                </a>
-                . Every clearance is quoted individually.
+                Typical prices, and what affects them, are on our{" "}
+                <a href={PRICES_PATH} className={LINK_CLASS}>
+                  house clearance prices
+                </a>{" "}
+                page. Every clearance is quoted individually.
               </p>
             </div>
           </div>
@@ -223,6 +201,12 @@ export default function About() {
                 </a>
                 . Send the property postcode and photos by WhatsApp for a
                 quote, or use the form below.
+              </p>
+              <p className="mt-5 leading-relaxed text-text-muted">
+                Crawford House Clearance is not part of, or connected with, any
+                other clearance or removals company. If you want to check you
+                have the right business, our phone number is 07459 420152
+                and our website is crawfordhouseclearance.co.uk.
               </p>
             </div>
           </div>

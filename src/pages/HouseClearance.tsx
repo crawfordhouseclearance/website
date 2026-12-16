@@ -1,6 +1,7 @@
 import { useEffect } from "react"
 import ServicePageLayout from "../components/ServicePageLayout"
 import PriceGuide from "../sections/PriceGuide"
+import { businessSummary, faqPageJsonLd } from "../seo/business"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL = "https://www.crawfordhouseclearance.co.uk/house-clearance"
@@ -16,12 +17,7 @@ function HouseClearanceJsonLd() {
       description:
         "Full and partial house clearance, from whole homes to single rooms, lofts, garages and sheds, across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow.",
       areaServed: ["Falkirk", "Stirling", "Cumbernauld", "Larbert", "Grangemouth", "Denny", "Bonnybridge", "Kilsyth", "Kirkintilloch", "Bishopbriggs", "Bearsden", "Airdrie", "Central Scotland"],
-      provider: {
-        "@type": "LocalBusiness",
-        name: "Crawford House Clearance",
-        url: "https://www.crawfordhouseclearance.co.uk/",
-        telephone: "+447459420152",
-      },
+      provider: businessSummary,
     },
     {
       "@context": "https://schema.org",
@@ -41,6 +37,7 @@ function HouseClearanceJsonLd() {
         },
       ],
     },
+    faqPageJsonLd(faqs),
   ]
 
   return (

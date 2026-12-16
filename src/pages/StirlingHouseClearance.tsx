@@ -1,5 +1,9 @@
 import { useEffect } from "react"
+import LocalAreaNotes from "../components/LocalAreaNotes"
 import ServicePageLayout from "../components/ServicePageLayout"
+import TownPrices from "../components/TownPrices"
+import { councils } from "../data/councils"
+import { businessSummary, faqPageJsonLd } from "../seo/business"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL =
@@ -16,12 +20,7 @@ function StirlingServiceJsonLd() {
       description:
         "House clearance in Stirling, Bannockburn and Alloa. We handle probate and executry clearances and clear whole homes, single rooms, lofts and garages.",
       areaServed: ["Stirling", "Bannockburn", "Alloa", "Central Scotland"],
-      provider: {
-        "@type": "LocalBusiness",
-        name: "Crawford House Clearance",
-        url: "https://www.crawfordhouseclearance.co.uk/",
-        telephone: "+447459420152",
-      },
+      provider: businessSummary,
     },
     {
       "@context": "https://schema.org",
@@ -41,6 +40,7 @@ function StirlingServiceJsonLd() {
         },
       ],
     },
+    faqPageJsonLd(faqs),
   ]
 
   return (
@@ -87,9 +87,29 @@ const faqs = [
       "Yes. We clear single rooms, lofts, garages and sheds as well as whole houses. As a guide, a single room, loft or garage starts from £150, and every job is quoted individually.",
   },
   {
+    question: "Do you cover Alloa?",
+    answer:
+      "Yes. We cover Alloa as well as Stirling and Bannockburn. Send the postcode and a few photos, and we will confirm and quote.",
+  },
+  {
     question: "Are you registered to carry waste from the property?",
     answer:
       "Yes. Crawford House Clearance is a SEPA-registered waste carrier, registration WCR/R/3023449, with £2 million public liability insurance. Good items go to local charities, waste goes to licensed sites and you get a waste transfer note.",
+  },
+] as const
+
+const localAreas = [
+  {
+    title: "Stirling and Bannockburn",
+    text: "Both are in the Stirling Council area. If you only have one or two large items, Stirling Council's special uplift may be enough.",
+  },
+  {
+    title: "Alloa",
+    text: "Alloa is in Clackmannanshire, so bulky uplifts there are booked through Clackmannanshire Council rather than Stirling Council. We clear houses in Alloa in the same way as in Stirling.",
+  },
+  {
+    title: "Homes outside the towns",
+    text: "For a cottage or house outside town, tell us about the track, gates and turning space for a van, and any outbuildings you'd like cleared as well.",
   },
 ] as const
 
@@ -105,7 +125,7 @@ export default function StirlingHouseClearance() {
       <ServicePageLayout
         breadcrumbLabel="House clearance in Stirling"
         eyebrow="Stirling, Bannockburn and Alloa"
-        title="House clearance in Stirling"
+        title="House clearance in Stirling and Alloa"
         introduction="We offer house clearance in Stirling, Bannockburn and Alloa. We handle probate and executry clearances and clear whole homes, single rooms, lofts and garages. You speak to Gary, the owner, and get a written quote before we start."
         imageSrc="/images/web/case_probate_room_before_full.webp"
         imageAlt="Living room before a house clearance in Stirling"
@@ -219,6 +239,15 @@ export default function StirlingHouseClearance() {
             </aside>
           </div>
         </section>
+
+        <TownPrices town="Stirling and Alloa" councils={[councils.stirling, councils.clackmannanshire]} surface />
+
+        <LocalAreaNotes
+          heading="Clearing a house around Stirling"
+          introduction="Stirling is a short drive up the M80 from our base in Banknock. A few local points are worth knowing when you plan a clearance."
+          areas={localAreas}
+          note="If the property is a flat, tell us the floor, whether there is a lift and how the stair or close is reached. Tell us where a van can stop too, because loading takes longer on busy or narrow streets."
+        />
 
         <section className="section-surface section-divider py-20 md:py-24">
           <div className="max-w-4xl mx-auto px-6">

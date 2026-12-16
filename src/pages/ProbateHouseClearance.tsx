@@ -2,6 +2,7 @@ import { useEffect } from "react"
 import ServicePageLayout from "../components/ServicePageLayout"
 import MeetGary from "../sections/MeetGary"
 import PriceGuide from "../sections/PriceGuide"
+import { businessSummary, faqPageJsonLd } from "../seo/business"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL =
@@ -18,12 +19,7 @@ function ProbateServiceJsonLd() {
       description:
         "Probate and executry house clearance for families, executors and solicitors across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow.",
       areaServed: ["Falkirk", "Stirling", "Cumbernauld", "Larbert", "Grangemouth", "Denny", "Kilsyth", "Kirkintilloch", "Bearsden", "Airdrie", "Central Scotland"],
-      provider: {
-        "@type": "LocalBusiness",
-        name: "Crawford House Clearance",
-        url: "https://www.crawfordhouseclearance.co.uk/",
-        telephone: "+447459420152",
-      },
+      provider: businessSummary,
     },
     {
       "@context": "https://schema.org",
@@ -43,6 +39,7 @@ function ProbateServiceJsonLd() {
         },
       ],
     },
+    faqPageJsonLd(faqs),
   ]
 
   return (
@@ -130,7 +127,7 @@ export default function ProbateHouseClearance() {
           <div className="max-w-6xl mx-auto px-6">
             <div className="max-w-3xl">
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-stone-300">
-                How it works
+                After a bereavement
               </p>
               <h2 className="text-3xl font-semibold text-white">
                 What would you like to keep?

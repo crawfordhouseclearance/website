@@ -105,6 +105,12 @@ export default function Services() {
               Probate &amp; executry clearance
             </a>
 
+            <p className="mt-4 text-sm text-text-main/80">
+              <a href="/executry-house-clearance-guide" className="text-white underline underline-offset-4 hover:text-cta">
+                Checklist for clearing a family home during executry
+              </a>
+            </p>
+
           </div>
 
         </article>

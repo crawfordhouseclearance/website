@@ -1,5 +1,6 @@
 import { useEffect } from "react"
 import ServicePageLayout from "../components/ServicePageLayout"
+import { businessSummary, faqPageJsonLd } from "../seo/business"
 import { applyPageMeta } from "../seo/pageMeta"
 
 const PAGE_URL =
@@ -16,12 +17,7 @@ function LandlordClearanceJsonLd() {
       description:
         "End-of-tenancy clearance of furniture and belongings for landlords, letting agents and tenants across Falkirk, Stirling, Cumbernauld and the outskirts of Glasgow.",
       areaServed: ["Falkirk", "Stirling", "Cumbernauld", "Larbert", "Grangemouth", "Denny", "Kilsyth", "Kirkintilloch", "Bishopbriggs", "Airdrie", "Coatbridge", "Central Scotland"],
-      provider: {
-        "@type": "LocalBusiness",
-        name: "Crawford House Clearance",
-        url: "https://www.crawfordhouseclearance.co.uk/",
-        telephone: "+447459420152",
-      },
+      provider: businessSummary,
     },
     {
       "@context": "https://schema.org",
@@ -41,6 +37,7 @@ function LandlordClearanceJsonLd() {
         },
       ],
     },
+    faqPageJsonLd(faqs),
   ]
 
   return (
@@ -203,6 +200,12 @@ export default function LandlordEndOfTenancyClearance() {
                 className="mt-6 inline-block text-sm text-stone-200 underline underline-offset-4 hover:text-white"
               >
                 Information for letting agents and property professionals
+              </a>
+              <a
+                href="/house-clearance-prices"
+                className="mt-3 block text-sm text-stone-200 underline underline-offset-4 hover:text-white"
+              >
+                Typical clearance prices and what affects them
               </a>
             </div>
 

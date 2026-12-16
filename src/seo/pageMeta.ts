@@ -1,4 +1,4 @@
-const SITE_ORIGIN = "https://www.crawfordhouseclearance.co.uk"
+import { SITE_ORIGIN } from "./business"
 
 export type PageMeta = {
   title: string
@@ -28,7 +28,7 @@ const privacy: PageMeta = {
 const probateHouseClearance: PageMeta = {
   title: "Probate & Executry House Clearance | Falkirk & Stirling",
   description:
-    "Probate and executry house clearance for families, executors and solicitors in Falkirk, Stirling, Cumbernauld and outer Glasgow. Typical prices and free quotes.",
+    "Probate and executry house clearance after a bereavement, for families, executors and solicitors across Falkirk, Stirling and Cumbernauld. Free written quotes.",
   path: "/probate-house-clearance",
 }
 
@@ -40,23 +40,23 @@ const houseClearance: PageMeta = {
 }
 
 const falkirkHouseClearance: PageMeta = {
-  title: "House Clearance Falkirk | Crawford House Clearance",
+  title: "House Clearance Falkirk, Larbert & Linlithgow | Crawford",
   description:
-    "House clearance in Falkirk, Larbert, Denny, Grangemouth, Bo'ness and Linlithgow. Probate and executry, whole homes, rooms and lofts. Free quotes from photos.",
+    "House clearance in Falkirk, Camelon, Larbert, Stenhousemuir, Grangemouth, Bo'ness and Linlithgow. Probate and executry clearance. Typical prices from £150.",
   path: "/house-clearance-falkirk",
 }
 
 const stirlingHouseClearance: PageMeta = {
-  title: "House & Probate Clearance Stirling | Crawford",
+  title: "House & Probate Clearance Stirling & Alloa | Crawford",
   description:
-    "House clearance in Stirling, Bannockburn and Alloa. Probate and executry, whole homes, single rooms, lofts and garages. Free quotes from photos.",
+    "House clearance in Stirling, Bannockburn and Alloa. Probate and executry, whole homes, single rooms, lofts and garages. Prices from £150 and free quotes.",
   path: "/house-clearance-stirling",
 }
 
 const cumbernauldHouseClearance: PageMeta = {
   title: "House Clearance Cumbernauld & Kilsyth | Crawford",
   description:
-    "House clearance in Cumbernauld, Kilsyth, Condorrat and Croy. Probate and executry, whole homes, rooms, lofts and garages. Free quotes.",
+    "House clearance in Cumbernauld, Kilsyth, Condorrat, Croy and Mollinsburn. Probate and executry, whole homes, rooms, lofts and garages. Prices from £150.",
   path: "/house-clearance-cumbernauld",
 }
 
@@ -65,6 +65,13 @@ const coatbridgeHouseClearance: PageMeta = {
   description:
     "Probate, executry and house clearance in Coatbridge, Airdrie, Chryston, Stepps and Moodiesburn. Lofts, garages and rented homes too. Free quotes from photos.",
   path: "/house-clearance-coatbridge",
+}
+
+const houseClearancePrices: PageMeta = {
+  title: "House Clearance Prices | Falkirk, Stirling & Cumbernauld",
+  description:
+    "Typical house clearance prices from £150 for a room, loft or garage. What affects the cost, full or partial clearance, and when a skip or council uplift suits.",
+  path: "/house-clearance-prices",
 }
 
 const about: PageMeta = {
@@ -77,7 +84,7 @@ const about: PageMeta = {
 const executryHouseClearanceGuide: PageMeta = {
   title: "Clearing a House During Executry in Scotland | Crawford",
   description:
-    "Getting a family home ready for clearance during executry in Scotland? Use this checklist to agree what to keep, find important papers and plan key dates.",
+    "Clearing a family home after a bereavement in Scotland? A practical checklist for families and executors, including those who live far from the house.",
   path: "/executry-house-clearance-guide",
 }
 
@@ -159,6 +166,7 @@ export type PublicPageMetaKey =
   | "house-clearance-cumbernauld"
   | "house-clearance-coatbridge"
   | "executry-house-clearance-guide"
+  | "house-clearance-prices"
   | "about"
   | "house-clearance-kirkintilloch"
   | "commercial-clearance"
@@ -180,6 +188,7 @@ const byKey: Record<PublicPageMetaKey, PageMeta> = {
   "house-clearance-cumbernauld": cumbernauldHouseClearance,
   "house-clearance-coatbridge": coatbridgeHouseClearance,
   "executry-house-clearance-guide": executryHouseClearanceGuide,
+  "house-clearance-prices": houseClearancePrices,
   about,
   "house-clearance-kirkintilloch": kirkintillochHouseClearance,
   "commercial-clearance": commercialClearance,
