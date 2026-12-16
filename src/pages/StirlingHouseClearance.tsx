@@ -172,9 +172,9 @@ export default function StirlingHouseClearance() {
                   Full probate house clearance
                 </h2>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  We arranged access and handover around probate and executry,
-                  then cleared this Stirling house room by room. We set aside
-                  usable items and took the waste to licensed sites.
+                  We cleared this Stirling house with care. We kept back the
+                  items that had been agreed and removed the remaining contents
+                  responsibly.
                 </p>
                 <a
                   href="/probate-house-clearance"

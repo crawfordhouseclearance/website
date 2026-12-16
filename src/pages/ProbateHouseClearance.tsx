@@ -226,9 +226,9 @@ export default function ProbateHouseClearance() {
                   Probate clearance in Stirling
                 </h2>
                 <p className="mt-5 leading-relaxed text-text-muted">
-                  We cleared this house room by room during probate. We set
-                  aside suitable items for reuse, took the waste to licensed
-                  sites and left the house ready for handover.
+                  We cleared this house with care. We kept back the items that
+                  had been agreed and removed the remaining contents
+                  responsibly.
                 </p>
                 <p className="mt-5 leading-relaxed text-text-muted">
                   We do the same for estates and family homes in{" "}
