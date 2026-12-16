@@ -269,6 +269,34 @@ test('approved UTMs carry across navigations, while unsupported values and raw p
   } finally { await unrecognised.context.close(); }
 });
 
+test('the live LinkedIn Company Page website link is attributed to its lead', async () => {
+  // Exact URL saved on the LinkedIn Company Page, read back signed out on 16 Dec 2026.
+  const linkedInBio = '/?utm_source=linkedin&utm_medium=organic_social&utm_campaign=organic_visibility&utm_content=page_bio';
+  const s = await session();
+  try {
+    await s.page.goto(origin + linkedInBio);
+    await accept(s.page);
+    assert.equal(new URL(s.page.url()).search, linkedInBio.slice(1));
+    await s.page.goto(origin + '/ad-contact');
+    await s.page.waitForFunction(() => window.dataLayer?.some(e => e[0] === 'config'));
+    await fill(s.page);
+    await s.page.locator('form button[type="submit"]').click();
+    await s.page.waitForURL('**/ad-contact/thanks');
+    assert.deepEqual(only(await commands(s.page), 'generate_lead')[0][2], {
+      send_to: 'G-ESDPSCP5QB', enquiry_surface: 'ad_contact',
+      chc_utm_source: 'linkedin', chc_utm_medium: 'organic_social',
+      chc_utm_campaign: 'organic_visibility', chc_utm_content: 'page_bio',
+    });
+  } finally { await s.context.close(); }
+
+  const wrongMedium = await session();
+  try {
+    await wrongMedium.page.goto(origin + '/?utm_source=linkedin&utm_medium=social&utm_campaign=organic_visibility&utm_content=page_bio');
+    await accept(wrongMedium.page);
+    assert.equal(new URL(wrongMedium.page.url()).search, '');
+  } finally { await wrongMedium.context.close(); }
+});
+
 test('contact links record intent only, never an enquiry or Ads conversion', async () => {
   const s = await session();
   try {

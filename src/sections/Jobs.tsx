@@ -18,10 +18,10 @@ export default function Jobs() {
       jobType: "Probate clearance",
       category: "Probate",
       context:
-        "We cleared the whole house in Stirling.\nWe set items aside for donation and recycling.\nThe house was ready for handover.",
+        "We cleared the whole house in Stirling.\nWhere suitable, we set aside usable items for reuse or donation.\nThe house was ready for handover.",
       description: "",
       details:
-        "We arranged access and handover around probate and cleared the house room by room. We set aside suitable items for donation and recycling, then took the waste to licensed sites.",
+        "We arranged access and handover around probate and cleared the house room by room. Where suitable, we set aside usable items for reuse or donation. The waste went to licensed sites.",
       previews: [
         "/images/web/case_probate_room_before.webp",
         "/images/web/case_probate_room_after.webp",

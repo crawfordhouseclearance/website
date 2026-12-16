@@ -93,6 +93,7 @@ test("all business references share one @id, and the full entity is on / and /ab
     assert.equal(entity.identifier.value, "WCR/R/3023449")
     assert.ok(entity.areaServed.includes("Alloa") && entity.areaServed.includes("Camelon"))
     assert.ok(entity.sameAs.length >= 4)
+    assert.ok(entity.sameAs.includes("https://www.linkedin.com/company/crawford-house-clearance/"), `LinkedIn sameAs on ${loc}`)
   }
 })
 

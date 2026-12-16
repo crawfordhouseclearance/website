@@ -3,6 +3,7 @@ const media = {
   facebook: "organic_social",
   instagram: "organic_social",
   nextdoor: "organic_social",
+  linkedin: "organic_social",
   google: "organic",
   chc_outreach: "email",
 } as const
@@ -10,6 +11,7 @@ const placements = {
   facebook: /^(?:page_post\d{2}|page_bio|group_[a-z_]{2,40}_post\d{2})$/,
   instagram: /^(?:bio|story\d{2}|post\d{2})$/,
   nextdoor: /^(?:business_profile|business_post\d{2})$/,
+  linkedin: /^page_bio$/,
   google: /^(?:gbp_website|gbp_post\d{2})$/,
   chc_outreach: /^(?:solicitor|funeral_director|estate_agent|letting_agent|charity|housing_association)_(?:initial|follow_up)$/,
 } as const

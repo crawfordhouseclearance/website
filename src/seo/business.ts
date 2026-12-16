@@ -21,6 +21,7 @@ export const verifiedProfiles = [
   "https://www.facebook.com/CrawfordHouseClearance/",
   "https://www.instagram.com/crawford_house_clearance/",
   "https://nextdoor.co.uk/pages/crawford-house-clearance-banknockbonnybridge-scotland/",
+  "https://www.linkedin.com/company/crawford-house-clearance/",
 ] as const
 
 /** Towns and areas Gary has approved for the site and Google Business Profile. */
