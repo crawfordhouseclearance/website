@@ -3,6 +3,18 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/chp/static/:path(.*)",
+      "destination": "https://eu-assets.i.posthog.com/static/:path"
+    },
+    {
+      "source": "/chp/array/:path(.*)",
+      "destination": "https://eu-assets.i.posthog.com/array/:path"
+    },
+    {
+      "source": "/chp/:path(.*)",
+      "destination": "https://eu.i.posthog.com/:path"
+    },
+    {
       "source": "/privacy",
       "destination": "/privacy.html"
     },

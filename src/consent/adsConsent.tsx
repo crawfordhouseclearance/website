@@ -1,8 +1,9 @@
 import {
   createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode,
 } from "react"
-import { clearOrganicAttribution } from "../analytics/attribution"
-import { startGoogleMeasurement, stopGoogleMeasurement, trackContactIntent } from "../analytics/google"
+import { clearOrganicAttribution, prepareAnalyticsLocation } from "../analytics/attribution"
+import { trackContactIntent } from "../analytics/contactIntent"
+import { isMeasurementPage, startGoogleMeasurement, stopGoogleMeasurement } from "../analytics/google"
 import { denyPostHogMeasurement, ensurePostHogMeasurement } from "../analytics/posthog"
 import { clearGoogleCookies, getStoredConsent, hasAcceptedAdsConsent, storeConsent, type AdsConsentState } from "./preferences"
 
@@ -41,7 +42,10 @@ export function AdsConsentProvider({ children }: { children: ReactNode }) {
   }, [])
 
   useEffect(() => {
-    if (consent !== "accepted" || !startGoogleMeasurement()) return
+    if (consent !== "accepted" || !hasAcceptedAdsConsent() || !isMeasurementPage()) return
+    // Clean the landing URL first; each SDK then starts on its own, so neither depends on the other loading.
+    prepareAnalyticsLocation()
+    startGoogleMeasurement()
     void ensurePostHogMeasurement().catch(() => { /* Optional SDK failure must not affect the site. */ })
     const checkWithdrawal = () => {
       if (!hasAcceptedAdsConsent()) retireMeasuredDocument()

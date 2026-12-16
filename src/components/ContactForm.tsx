@@ -1,4 +1,5 @@
 import { useRef, useState, type FormEvent } from "react"
+import { organicLeadParameters } from "../analytics/attribution"
 import { capturePostHog } from "../analytics/posthog"
 import { trackAcceptedEnquiry, type EnquirySurface } from "../analytics/google"
 import { hasAcceptedAdsConsent } from "../consent/preferences"
@@ -48,7 +49,16 @@ export default function ContactForm({ onSuccess, surface = "website" }: ContactF
   function handleInteraction() {
     if (formStarted.current) return
     formStarted.current = true
-    capturePostHog("quote_form_started")
+    capturePostHog("quote_form_started", { enquiry_surface: surface })
+  }
+
+  // Why a submission did not go through. No form values are ever sent.
+  function trackFailure(reason: "validation" | "rejected" | "network", status?: number) {
+    capturePostHog("quote_form_submit_failed", {
+      enquiry_surface: surface,
+      reason,
+      ...(status ? { status_code: status } : {}),
+    })
   }
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -75,6 +85,7 @@ export default function ContactForm({ onSuccess, surface = "website" }: ContactF
     ) {
       setErrorMessage("Please enter your name, email, property town or postcode and details of the clearance.")
       setStatus("error")
+      trackFailure("validation")
       return
     }
 
@@ -96,6 +107,7 @@ export default function ContactForm({ onSuccess, surface = "website" }: ContactF
           typeof data?.error === "string" ? data.error : "We couldn't send your enquiry. Please try again or call us.",
         )
         setStatus("error")
+        trackFailure("rejected", r.status)
         return
       }
 
@@ -103,7 +115,7 @@ export default function ContactForm({ onSuccess, surface = "website" }: ContactF
       if (consentedAtSubmit && hasAcceptedAdsConsent()) {
         try {
           trackAcceptedEnquiry(surface)
-          capturePostHog("quote_form_submitted")
+          capturePostHog("quote_form_submitted", { enquiry_surface: surface, ...organicLeadParameters() })
         } catch { /* Optional measurement must never turn an accepted enquiry into a retry. */ }
       }
 
@@ -117,6 +129,7 @@ export default function ContactForm({ onSuccess, surface = "website" }: ContactF
         "We couldn't send your enquiry. Please try again or call us.",
       )
       setStatus("error")
+      trackFailure("network")
     } finally {
       submitInFlight.current = false
     }

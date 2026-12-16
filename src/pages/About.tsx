@@ -1,5 +1,4 @@
 import { useEffect } from "react"
-import { capturePostHog } from "../analytics/posthog"
 import ServicePageLayout from "../components/ServicePageLayout"
 import { PRICES_PATH } from "../data/prices"
 import {
@@ -194,7 +193,6 @@ export default function About() {
                 Call or WhatsApp Gary Crawford on{" "}
                 <a
                   href="tel:07459420152"
-                  onClick={() => capturePostHog("phone_clicked", { source: "about_page" })}
                   className={LINK_CLASS}
                 >
                   07459 420152

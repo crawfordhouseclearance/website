@@ -9,7 +9,9 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "test:journey": "node --test tests/enquiry-journey.test.mjs",
-    "test:seo": "node --test tests/seo-build.test.mjs"
+    "test:seo": "node --test tests/seo-build.test.mjs",
+    "test:posthog": "node --test tests/posthog.test.mjs",
+    "probe:posthog": "node scripts/posthog-probe.mjs"
   },
   "dependencies": {
     "posthog-js": "^1.435.1",

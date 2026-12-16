@@ -22,8 +22,16 @@ Historical implementation log. For current coding-agent operating rules, see
 - PostHog only starts after the existing optional-cookie consent is accepted; rejection stops/opts out PostHog capture.
 - Production-only browser capture is restricted to the Crawford House Clearance domain. IP addresses are anonymised in PostHog project settings.
 - Session replay and heatmaps are enabled; replay masks all form inputs and no visitor name/email identification is performed.
-- Explicit lead events: `quote_cta_clicked`, `quote_form_started`, `quote_form_submitted`, `phone_clicked`, and `whatsapp_clicked`.
 - PostHog is loaded lazily so visitors who do not consent do not download the analytics SDK.
+
+### December 2026 rework
+
+- Delivery is first-party: the SDK uses `api_host: "/chp"`, and `vercel.json` rewrites `/chp/*` to `eu.i.posthog.com` and `eu-assets.i.posthog.com` (the `static` and `array` rules must stay above the catch-all). Common blocklists name PostHog's domains (AdGuard blocks `||i.posthog.com^`). Replay can still be blocked: EasyPrivacy (Brave's default) blocks any `/posthog-recorder.js`, and we do not rename it to evade blockers.
+- PostHog's remote config only enables replay for requests whose `Origin` is an authorised domain in the project, so the proxy must pass the browser's `Origin` through.
+- Events. Only `quote_form_submitted` (after `ok:true`) is an enquiry. `quote_cta_clicked`, `phone_clicked`, `whatsapp_clicked` and `email_clicked` are interest, sent from one delegated listener (`src/analytics/contactIntent.ts`) with `placement` (header/footer/contact/main/other) and `area` (`data-cta-area` or the section id); do not add per-link `onClick` tracking. Form events carry `enquiry_surface`; `quote_form_submit_failed` has `reason` (validation, rejected, network). The submitted event also carries the approved `chc_utm_*` attribution.
+- Test traffic: open any page with `?chc_test=1` after accepting optional cookies to mark that browser (`?chc_test=0` clears it). A marked browser loads no Google tag, and its PostHog events carry `chc_test_traffic=true`, which the project's test-account filter removes. Mark every device used for checks.
+- Replay's network timing keeps only origin and path of each request, because the browser's navigation entry still holds the original landing query string.
+- Testing: `npm run test:posthog` (offline, headless, PostHog bot filter neutralised). `npm run probe:posthog [-- --local]` drives a headed browser and records what the SDK really sends, including unload beacons and replay, without ingesting anything. Headless browsers and `navigator.webdriver` are dropped by PostHog itself, so a test that "sends nothing" from an automated browser proves nothing.
 
 ## Probate-first restructure (15 December 2026)
 

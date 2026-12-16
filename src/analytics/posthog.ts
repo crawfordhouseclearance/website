@@ -1,35 +1,40 @@
 import { referrerOrigin } from "./attribution"
+import { isTestTraffic } from "./testTraffic"
 import { hasAcceptedAdsConsent } from "../consent/preferences"
 
 type PostHogClient = (typeof import("posthog-js"))["default"]
+type Properties = Record<string, string | number | boolean>
 
 const POSTHOG_TOKEN = "phc_m0oQNs7i5oTnuIlggVDeU9dXSdB5wvlEeumjHXuXuQI"
-const POSTHOG_HOST = "https://eu.i.posthog.com"
+// First-party path: vercel.json rewrites /chp/* to PostHog's EU ingestion and asset hosts.
+// It keeps measurement working where a blocklist names PostHog's own domains.
+const POSTHOG_API_PATH = "/chp"
 const POSTHOG_HOSTNAMES = new Set([
   "www.crawfordhouseclearance.co.uk",
   "crawfordhouseclearance.co.uk",
 ])
 
+let loading: Promise<PostHogClient> | undefined
 let client: PostHogClient | undefined
-let clientPromise: Promise<PostHogClient> | undefined
-let initialised = false
 
-async function getPostHog() {
-  if (client) return client
-  clientPromise ??= import("posthog-js").then((module) => module.default)
-  client = await clientPromise
-  return client
+function withoutQuery(value: string) {
+  try {
+    const url = new URL(value, window.location.href)
+    return url.origin + url.pathname
+  } catch { return "" }
 }
 
+const canMeasure = () => hasAcceptedAdsConsent() && POSTHOG_HOSTNAMES.has(window.location.hostname)
+
 export async function ensurePostHogMeasurement() {
-  if (!hasAcceptedAdsConsent() || !POSTHOG_HOSTNAMES.has(window.location.hostname)) return
+  if (!canMeasure()) return
+  loading ??= import("posthog-js").then((module) => module.default)
+  const posthog = await loading
+  if (!canMeasure()) return
 
-  const posthog = await getPostHog()
-  if (!hasAcceptedAdsConsent()) return
-
-  if (!initialised) {
+  if (!client) {
     posthog.init(POSTHOG_TOKEN, {
-      api_host: POSTHOG_HOST,
+      api_host: POSTHOG_API_PATH,
       ui_host: "https://eu.posthog.com",
       defaults: "2026-05-30",
       person_profiles: "identified_only",
@@ -46,32 +51,37 @@ export async function ensurePostHogMeasurement() {
             if (typeof value === "string") properties[key] = referrerOrigin(value)
           }
         }
+        if (isTestTraffic() && event.properties) event.properties.chc_test_traffic = true
         return event
       },
       session_recording: {
         maskAllInputs: true,
+        // Replay's network timing would otherwise keep the browser's original landing URL,
+        // query string included, after the visible URL has been cleaned. Keep origin and path only.
+        maskCapturedNetworkRequestFn: (request) => {
+          request.name = withoutQuery(request.name)
+          return request
+        },
       },
     })
-    initialised = true
+    client = posthog
   }
 
-  if (posthog.has_opted_out_capturing()) {
-    posthog.opt_in_capturing({ captureEventName: null })
-    posthog.startSessionRecording()
-  }
+  // A visitor who withdrew in an earlier visit is still opted out in PostHog's storage.
+  // Opting in again captures the initial pageview and restarts replay if it is enabled.
+  if (posthog.has_opted_out_capturing()) posthog.opt_in_capturing({ captureEventName: null })
 }
 
 export function denyPostHogMeasurement() {
-  if (typeof window === "undefined" || !initialised || !client) return
-
+  if (!client) return
   client.stopSessionRecording()
   client.opt_out_capturing()
 }
 
-export function capturePostHog(
-  event: string,
-  properties?: Record<string, string | number | boolean>,
-) {
-  if (!hasAcceptedAdsConsent() || !initialised || !client) return
-  client.capture(event, properties)
+/** Best effort: waits for the SDK if it is still loading, never throws. */
+export function capturePostHog(event: string, properties?: Properties) {
+  if (!loading || !hasAcceptedAdsConsent()) return
+  void loading.then((posthog) => {
+    if (client && hasAcceptedAdsConsent()) posthog.capture(event, properties)
+  }).catch(() => { /* Optional measurement must never affect the page. */ })
 }

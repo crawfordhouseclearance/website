@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState, type MouseEvent } from "react"
 import { useLocation } from "react-router-dom"
-import { capturePostHog } from "../analytics/posthog"
 import { PhoneIcon, WhatsAppIcon } from "./ContactIcons"
 
 const navigationItems = [
@@ -110,7 +109,6 @@ export default function Header() {
 
           <a
             href="tel:07459420152"
-            onClick={() => capturePostHog("phone_clicked", { source: "header" })}
             className="hidden shrink-0 items-center gap-2 rounded-md bg-cta px-4 py-2 text-sm font-semibold text-brand-deep transition hover:bg-cta-hover xl:inline-flex"
           >
             <PhoneIcon className="h-4 w-4" />
@@ -137,7 +135,6 @@ export default function Header() {
 
           <a
             href="https://wa.me/447459420152"
-            onClick={() => capturePostHog("whatsapp_clicked", { source: "header" })}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex shrink-0 items-center justify-center rounded-md border border-border-soft p-2 text-text-muted hover:text-white hover:border-stone-500 transition-colors"

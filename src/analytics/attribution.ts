@@ -1,3 +1,5 @@
+import { applyTestTrafficSwitch } from "./testTraffic"
+
 // Accept only CHC's campaign vocabulary, not free-text or person-specific UTMs.
 const media = {
   facebook: "organic_social",
@@ -38,10 +40,16 @@ function readCampaign(params: URLSearchParams): Attribution | undefined {
 }
 
 let attribution: Attribution | undefined
+let prepared = false
+// In-page anchors that may stay in the URL. Any other fragment is removed.
+const keptHash = /^#(?:contact|quote|services|jobs|about|top|faq|main-content)$/
 
-/** Runs only after consent, before Google or PostHog sees the landing URL. */
+/** Runs once per document, only after consent, before Google or PostHog sees the landing URL. */
 export function prepareAnalyticsLocation() {
+  if (prepared) return
+  prepared = true
   const url = new URL(window.location.href)
+  applyTestTrafficSwitch(url.searchParams)
   const campaign = readCampaign(url.searchParams)
   const clean = new URLSearchParams()
   if (campaign) {
@@ -58,8 +66,8 @@ export function prepareAnalyticsLocation() {
     if (value && /^[A-Za-z0-9_-]{10,180}$/.test(value)) clean.set(key, value)
   }
   const query = clean.toString()
-  if (url.search.slice(1) !== query || (url.hash && !/^#(?:contact|services|jobs|about|top|faq|main-content)$/.test(url.hash))) {
-    window.history.replaceState(window.history.state, "", url.pathname + (query ? "?" + query : "") + (/^#(?:contact|services|jobs|about|top|faq|main-content)$/.test(url.hash) ? url.hash : ""))
+  if (url.search.slice(1) !== query || (url.hash && !keptHash.test(url.hash))) {
+    window.history.replaceState(window.history.state, "", url.pathname + (query ? "?" + query : "") + (keptHash.test(url.hash) ? url.hash : ""))
   }
   if (campaign) attribution = campaign
   try {

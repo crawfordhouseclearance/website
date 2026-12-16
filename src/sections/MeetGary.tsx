@@ -1,4 +1,3 @@
-import { capturePostHog } from "../analytics/posthog"
 import { PhoneIcon } from "../components/ContactIcons"
 
 const credentials = [
@@ -72,7 +71,6 @@ export default function MeetGary() {
 
           <a
             href="tel:07459420152"
-            onClick={() => capturePostHog("phone_clicked", { source: "about" })}
             className="mt-7 inline-flex items-center gap-2 rounded-md bg-cta px-5 py-3 font-semibold text-brand-deep transition hover:bg-cta-hover"
           >
             <PhoneIcon className="h-4 w-4" />

@@ -1,9 +1,9 @@
-import { capturePostHog } from "../analytics/posthog"
 import { PhoneIcon } from "./ContactIcons"
 
 export default function Hero() {
   return (
     <section
+      data-cta-area="hero"
       className="relative overflow-hidden min-h-[76vh] md:min-h-0 md:h-[60vh] flex items-start md:items-center justify-center md:justify-start texture-overlay px-6 sm:px-8 md:pl-16 lg:pl-24 md:pr-10 pt-8 pb-10 md:py-0"
     >
 
@@ -35,14 +35,12 @@ export default function Hero() {
         <div className="mt-4 md:mt-7 flex flex-wrap justify-center gap-3 md:justify-start">
           <a
             href="#contact"
-            onClick={() => capturePostHog("quote_cta_clicked", { source: "hero" })}
             className="inline-block bg-cta text-brand-deep px-5 py-2 md:px-6 md:py-3 rounded-lg font-medium text-sm md:text-base shadow-xl shadow-black/50 ring-2 ring-white/35 hover:bg-cta-hover hover:shadow-2xl hover:shadow-black/60 hover:ring-white/50 transition-[background-color,box-shadow,ring-color,ring-opacity] duration-200"
           >
             Get a Quote
           </a>
           <a
             href="tel:07459420152"
-            onClick={() => capturePostHog("phone_clicked", { source: "hero" })}
             className="inline-flex items-center gap-2 rounded-lg border border-white/40 bg-black/30 px-5 py-2 md:px-6 md:py-3 text-sm md:text-base font-medium text-white backdrop-blur-sm transition-colors hover:border-white/70 hover:bg-black/40"
           >
             <PhoneIcon className="h-4 w-4" />

@@ -1,6 +1,7 @@
 import { hasAcceptedAdsConsent } from "../consent/preferences"
 import { getPageMetaForPath } from "../seo/pageMeta"
 import { organicLeadParameters, prepareAnalyticsLocation, referrerOrigin } from "./attribution"
+import { isTestTraffic } from "./testTraffic"
 
 export const GA4_ID = "G-ESDPSCP5QB"
 const ADS_ID = "AW-18178004943"
@@ -19,7 +20,7 @@ let started = false
 let blocked = false
 
 // Do not initialise SDKs on arbitrary/404 URLs or operational eBay callback pages.
-function isMeasurementPage() {
+export function isMeasurementPage() {
   const path = location.pathname.replace(/\/$/, "") || "/"
   return path !== "/404" && !path.startsWith("/ebay/auth/") && !!getPageMetaForPath(path)
 }
@@ -27,9 +28,11 @@ function isMeasurementPage() {
 export function startGoogleMeasurement() {
   if (blocked || !hasAcceptedAdsConsent() || !isMeasurementPage()) return false
   if (started) return true
+  prepareAnalyticsLocation()
+  // CHC's own test devices never load the Google tag, so tests cannot reach GA4 or Ads.
+  if (isTestTraffic()) return false
   started = true
 
-  prepareAnalyticsLocation()
   window.dataLayer = window.dataLayer ?? []
   window.gtag = function gtag() {
     // gtag.js requires native arguments objects in its queue.
@@ -89,23 +92,10 @@ export function trackAcceptedEnquiry(surface: EnquirySurface) {
   }
 }
 
-type Intent = "phone_click" | "whatsapp_click" | "email_click" | "quote_cta_click"
+export type Intent = "phone_click" | "whatsapp_click" | "email_click" | "quote_cta_click"
+export type Placement = "header" | "footer" | "contact" | "main" | "other"
 
-export function trackContactIntent(e: MouseEvent) {
-  if (!hasAcceptedAdsConsent() || !(e.target instanceof Element)) return
-  const link = e.target.closest<HTMLAnchorElement>("a[href]")
-  if (!link) return
-  const url = new URL(link.href, location.href)
-  let event: Intent | undefined
-  if (url.protocol === "tel:") event = "phone_click"
-  else if (url.protocol === "mailto:") event = "email_click"
-  else if (url.protocol === "https:" && ["wa.me", "api.whatsapp.com"].includes(url.hostname)) event = "whatsapp_click"
-  // `#contact` is the home page form; `#quote` is the form on service, town and guide pages.
-  else if (url.origin === location.origin && (url.hash === "#contact" || url.hash === "#quote" || url.pathname === "/ad-contact")) event = "quote_cta_click"
-  if (!event || !startGoogleMeasurement()) return
-  const placement = link.closest("header") ? "header"
-    : link.closest("footer") ? "footer"
-      : link.closest("#contact") ? "contact"
-        : link.closest("main") ? "main" : "other"
+export function trackGoogleIntent(event: Intent, placement: Placement) {
+  if (!startGoogleMeasurement()) return
   window.gtag?.("event", event, { send_to: GA4_ID, placement })
 }
